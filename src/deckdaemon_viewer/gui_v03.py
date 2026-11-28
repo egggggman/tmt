@@ -67,7 +67,7 @@ def build_window(snapshot_root: Path) -> tk.Tk:
     root = tk.Tk()
     root.title(TITLE)
     root.geometry("1180x820")
-    root.minsize(760, 560)
+    root.minsize(900, 700)
     root.configure(bg=INK)
 
     standard = tkfont.nametofont("TkDefaultFont").copy()
@@ -94,8 +94,12 @@ def build_window(snapshot_root: Path) -> tk.Tk:
     tk.Label(top, text="DECKDAEMON", font=heading, fg=OOZE, bg=PANEL).pack(side="left")
     right = tk.Frame(top, bg=PANEL)
     right.pack(side="right")
-    tk.Label(right, text="GATE B  /  INSPECTION ONLY", font=strong, fg=YELLOW, bg=PANEL).pack(anchor="e")
-    tk.Label(right, text="NO GAMEPLAY  •  NO DECK EDITING", font=standard, fg=MUTED, bg=PANEL).pack(anchor="e")
+    tk.Label(
+        right, text="GATE B  /  INSPECTION ONLY", font=strong, fg=YELLOW, bg=PANEL
+    ).pack(anchor="e")
+    tk.Label(
+        right, text="NO GAMEPLAY  •  NO DECK EDITING", font=standard, fg=MUTED, bg=PANEL
+    ).pack(anchor="e")
 
     content = tk.Frame(app, bg=INK)
     content.pack(fill="both", expand=True)
@@ -104,7 +108,10 @@ def build_window(snapshot_root: Path) -> tk.Tk:
     sidebar = tk.Frame(content, bg=PANEL, width=274, padx=10, pady=10)
     sidebar.grid(row=0, column=0, sticky="ns", padx=(0, 12))
     sidebar.grid_propagate(False)
-    tk.Label(sidebar, text="THE ROSTER / 10", font=subheading, fg=INK, bg=OOZE, padx=9, pady=5).pack(fill="x")
+    tk.Label(
+        sidebar, text="THE ROSTER / 10", font=subheading, fg=INK,
+        bg=OOZE, padx=9, pady=5
+    ).pack(fill="x")
     label(sidebar, "Preserved Prototype 0.1", MUTED).pack(anchor="w", pady=(8, 7))
 
     main = tk.Frame(content, bg=INK)
@@ -122,20 +129,31 @@ def build_window(snapshot_root: Path) -> tk.Tk:
     portrait_view.pack()
     title_box = tk.Frame(dossier, bg=RAISED)
     title_box.pack(side="left", fill="both", expand=True)
-    tk.Label(title_box, text="CHARACTER DOSSIER / HISTORICAL", bg=RAISED, fg=OOZE, font=strong).pack(anchor="w")
+    tk.Label(
+        title_box, text="CHARACTER DOSSIER / HISTORICAL",
+        bg=RAISED, fg=OOZE, font=strong
+    ).pack(anchor="w")
     title_var = tk.StringVar(value="CHOOSE YOUR FIGHTER")
-    tk.Label(title_box, textvariable=title_var, bg=RAISED, fg=WHITE, font=heading, anchor="w").pack(anchor="w", pady=(7, 3))
+    tk.Label(
+        title_box, textvariable=title_var, bg=RAISED, fg=WHITE, font=heading, anchor="w"
+    ).pack(anchor="w", pady=(7, 3))
     label(
         title_box, "Preserved Prototype 0.1 • Not current legality certification",
         MUTED, wraplength=490, justify="left"
     ).pack(anchor="w")
     trust_var = tk.StringVar(value="NO SOURCE LOADED")
-    trust_badge = tk.Label(title_box, textvariable=trust_var, bg=YELLOW, fg=INK, font=strong, padx=12, pady=6)
+    trust_badge = tk.Label(
+        title_box, textvariable=trust_var, bg=YELLOW, fg=INK,
+        font=strong, padx=12, pady=6
+    )
     trust_badge.pack(anchor="w", pady=(12, 0))
 
     provenance = tk.Frame(main, bg=PANEL, padx=13, pady=10)
     provenance.grid(row=1, column=0, sticky="ew", pady=(0, 11))
-    tk.Label(provenance, text="SOURCE & PROVENANCE", bg=TEAL, fg=INK, font=strong, padx=8, pady=4).pack(anchor="w")
+    tk.Label(
+        provenance, text="SOURCE & PROVENANCE", bg=TEAL,
+        fg=INK, font=strong, padx=8, pady=4
+    ).pack(anchor="w")
     path_var = tk.StringVar(value="Choose a preserved deck or Historical Baseline 005.")
     label(provenance, "", WHITE, textvariable=path_var, anchor="w").pack(fill="x", pady=(8, 2))
     digest_var = tk.StringVar(value="Observed SHA-256: not available")
@@ -144,8 +162,14 @@ def build_window(snapshot_root: Path) -> tk.Tk:
 
     document = tk.Frame(main, bg=PANEL, padx=10, pady=9)
     document.grid(row=2, column=0, sticky="nsew")
-    tk.Label(document, text="EVIDENCE  /  READ ONLY", bg=PANEL, fg=WHITE, font=subheading).pack(anchor="w")
-    tk.Label(document, text="UTF-8  /  LOCAL SOURCE  /  INERT TEXT", bg=PANEL, fg=TEAL, font=standard).pack(anchor="w", pady=(3, 6))
+    tk.Label(
+        document, text="EVIDENCE  /  READ ONLY",
+        bg=PANEL, fg=WHITE, font=subheading
+    ).pack(anchor="w")
+    tk.Label(
+        document, text="UTF-8  /  LOCAL SOURCE  /  INERT TEXT",
+        bg=PANEL, fg=TEAL, font=standard
+    ).pack(anchor="w", pady=(3, 6))
     text_container = tk.Frame(document, bg=PAPER)
     text_container.pack(fill="both", expand=True)
     text_container.grid_columnconfigure(0, weight=1)
@@ -164,7 +188,10 @@ def build_window(snapshot_root: Path) -> tk.Tk:
 
     foot = tk.Frame(app, bg=RAISED, padx=12, pady=7)
     foot.pack(fill="x", pady=(12, 0))
-    tk.Label(foot, text="INSPECTION ONLY — NO GAMEPLAY", fg=YELLOW, bg=RAISED, font=strong).pack(side="left")
+    tk.Label(
+        foot, text="INSPECTION ONLY — NO GAMEPLAY",
+        fg=YELLOW, bg=RAISED, font=strong
+    ).pack(side="left")
     status_var = tk.StringVar(value="Ready — select a preserved deck or Historical Baseline 005.")
     tk.Label(foot, textvariable=status_var, fg=MUTED, bg=RAISED, font=standard).pack(side="right")
 
@@ -204,7 +231,10 @@ def build_window(snapshot_root: Path) -> tk.Tk:
             return
         status, body = result
         trust_var.set(status)
-        trust_badge.configure(bg=TEAL if status == "VERIFIED AGAINST SUPPLIED DIGEST" else YELLOW, fg=INK)
+        trust_badge.configure(
+            bg=TEAL if status == "VERIFIED AGAINST SUPPLIED DIGEST" else YELLOW,
+            fg=INK,
+        )
         path, digest = _evidence_fields(body)
         path_var.set(path or "Source path unavailable")
         digest_var.set("Observed SHA-256: " + (digest or "not available"))
@@ -212,8 +242,8 @@ def build_window(snapshot_root: Path) -> tk.Tk:
         status_var.set(status)
 
     for slug in ROSTER:
-        entry = tk.Frame(sidebar, bg=RAISED, height=39)
-        entry.pack(fill="x", pady=2)
+        entry = tk.Frame(sidebar, bg=RAISED, height=37)
+        entry.pack(fill="x", pady=1)
         entry.pack_propagate(False)
         icon = _portrait(root, slug)
         if icon is not None:
