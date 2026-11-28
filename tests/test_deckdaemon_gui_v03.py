@@ -6,17 +6,21 @@ import base64
 
 import pytest
 
-pytest.importorskip("tkinter")
-
 from deckdaemon_viewer.gui_portraits import PORTRAIT_PNG_BASE64
-from deckdaemon_viewer.gui_v03 import DECK_NAMES, _evidence_fields
 from deckdaemon_viewer.presentation import ROSTER
 from deckdaemon_viewer.reader import DECK_SLUGS
 
 
+def _gui():
+    pytest.importorskip("tkinter")
+    from deckdaemon_viewer import gui_v03
+
+    return gui_v03
+
+
 def test_visual_roster_stays_within_gate_a_fixed_allowlist() -> None:
-    assert set(DECK_NAMES) == set(ROSTER) == DECK_SLUGS
-    assert len(DECK_NAMES) == 10
+    assert set(_gui().DECK_NAMES) == set(ROSTER) == DECK_SLUGS
+    assert len(_gui().DECK_NAMES) == 10
 
 
 def test_all_embedded_character_portraits_are_inert_pngs() -> None:
@@ -35,12 +39,12 @@ def test_metadata_only_displays_observed_reader_output() -> None:
         "Trust: UNVERIFIED LOCAL SNAPSHOT\n\n"
         "4 Real Card\n"
     )
-    assert _evidence_fields(body) == (
+    assert _gui()._evidence_fields(body) == (
         "decks/leonardo/PROTOTYPE_0.1.txt",
         "a" * 64,
     )
 
 
 def test_no_missing_source_metadata_is_invented() -> None:
-    assert _evidence_fields("REJECTED / NOT AVAILABLE\nmissing") == ("", "")
-    assert _evidence_fields("nothing here") == ("", "")
+    assert _gui()._evidence_fields("REJECTED / NOT AVAILABLE\nmissing") == ("", "")
+    assert _gui()._evidence_fields("nothing here") == ("", "")
