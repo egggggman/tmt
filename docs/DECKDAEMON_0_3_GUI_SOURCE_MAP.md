@@ -14,7 +14,7 @@ runtime assertions.
 | Full desktop inspector, node `8:114` | Selected deck identity, status, source path, explicit snapshot root and reader text |
 | [Compact desktop v0.3](https://www.figma.com/design/qToGMEZKe2X74Yu6ba0eJ7?node-id=8-150) — 1100 × 720 | Same grid layout contracts at the compact window size; content columns expand with window resizing |
 | Character dossier and artwork slot, nodes `8:115` / `8:116` | Per-selection identity view; Leonardo uses the larger approved Field Guide art, other characters use their approved roster portraits |
-| Evidence reader | Existing `InspectionSession.deck()` and `.baseline()`; reader status and metadata remain in the returned inert text |
+| Evidence reader | `gui.py` calls `InspectionSession.inspect_deck()` or `.inspect_baseline()` to receive the Gate A `InspectedEvidence` record. It formats status and inert document text with `describe(record)`, and displays the returned `relative_path` and `provenance` in the provenance panel. |
 
 The display order follows the design. The Gate A reader retains its existing
 canonical allowlist and fixed reader calls. No visual type, color label, or
