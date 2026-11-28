@@ -14,7 +14,19 @@ from .reader import (
 )
 
 ROSTER = tuple(sorted(DECK_SLUGS))
-TITLE = "DECKDAEMON 0.1 — INSPECTION ONLY — NO GAMEPLAY"
+DISPLAY_ROSTER = (
+    "april_oneil",
+    "bebop_rocksteady",
+    "casey_jones",
+    "donatello",
+    "krang",
+    "leonardo",
+    "michelangelo",
+    "raphael",
+    "shredder",
+    "splinter",
+)
+TITLE = "DECKDAEMON 0.3 - INSPECTION ONLY - NO GAMEPLAY"
 
 
 def describe(evidence: InspectedEvidence) -> tuple[str, str]:
@@ -48,4 +60,11 @@ class InspectionSession:
         return describe(read_baseline_005(self.snapshot_root))
 
 
-__all__ = ["BASELINE_PATH", "ROSTER", "TITLE", "InspectionSession", "describe"]
+__all__ = [
+    "BASELINE_PATH",
+    "DISPLAY_ROSTER",
+    "ROSTER",
+    "TITLE",
+    "InspectionSession",
+    "describe",
+]
