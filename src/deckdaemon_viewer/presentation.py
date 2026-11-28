@@ -52,12 +52,20 @@ class InspectionSession:
         self.snapshot_root = Path(snapshot_root)
 
     def deck(self, slug: str) -> tuple[str, str]:
+        return describe(self.inspect_deck(slug))
+
+    def inspect_deck(self, slug: str) -> InspectedEvidence:
+        """Return the authoritative reader record for an allowlisted deck."""
         if slug not in DECK_SLUGS:
             raise EvidenceReadError("deck not in frozen allowlist")
-        return describe(read_prototype_01(self.snapshot_root, slug))
+        return read_prototype_01(self.snapshot_root, slug)
 
     def baseline(self) -> tuple[str, str]:
-        return describe(read_baseline_005(self.snapshot_root))
+        return describe(self.inspect_baseline())
+
+    def inspect_baseline(self) -> InspectedEvidence:
+        """Return the authoritative reader record for the existing baseline."""
+        return read_baseline_005(self.snapshot_root)
 
 
 __all__ = [

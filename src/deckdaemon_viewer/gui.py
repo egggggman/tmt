@@ -12,7 +12,7 @@ import tkinter as tk
 from pathlib import Path
 from tkinter import ttk
 
-from .presentation import DISPLAY_ROSTER, ROSTER, InspectionSession
+from .presentation import DISPLAY_ROSTER, ROSTER, InspectionSession, describe
 from .reader import BASELINE_PATH, EvidenceReadError
 
 _INK = "#0b151a"
@@ -263,15 +263,24 @@ def build_window(snapshot_root: Path) -> tk.Tk:
         foreground=_INK,
         font=("Segoe UI", 9, "bold"),
     ).grid(row=0, column=0, sticky="ew")
-    source_path = tk.Label(
+    requested_source = tk.Label(
         provenance,
-        text="Choose one of the ten fixed historical decks.",
+        text="Requested source: none",
         anchor="w",
         background=_PANEL,
         foreground=_PRIMARY,
         font=("Segoe UI", 10),
     )
-    source_path.grid(row=1, column=0, sticky="ew", pady=(7, 2))
+    requested_source.grid(row=1, column=0, sticky="ew", pady=(7, 2))
+    inspected_source = tk.Label(
+        provenance,
+        text="Inspected source: none",
+        anchor="w",
+        background=_PANEL,
+        foreground=_SECONDARY,
+        font=("Segoe UI", 9),
+    )
+    inspected_source.grid(row=2, column=0, sticky="ew")
     root_label = tk.Label(
         provenance,
         text=f"Explicit snapshot root  /  {snapshot_root}",
@@ -280,7 +289,7 @@ def build_window(snapshot_root: Path) -> tk.Tk:
         foreground=_SECONDARY,
         font=("Segoe UI", 9),
     )
-    root_label.grid(row=2, column=0, sticky="ew")
+    root_label.grid(row=3, column=0, sticky="ew")
     provenance_note = tk.Label(
         provenance,
         text="Observed SHA-256 and trust classification appear in the reader record below.",
@@ -289,7 +298,7 @@ def build_window(snapshot_root: Path) -> tk.Tk:
         foreground=_WARNING,
         font=("Segoe UI", 9),
     )
-    provenance_note.grid(row=3, column=0, sticky="ew", pady=(2, 0))
+    provenance_note.grid(row=4, column=0, sticky="ew", pady=(2, 0))
 
     evidence = tk.Frame(
         detail,
@@ -340,12 +349,14 @@ def build_window(snapshot_root: Path) -> tk.Tk:
         selectbackground="#c7d879",
         font=("Consolas", 10),
         takefocus=True,
+        state="disabled",
     )
     scrollbar = ttk.Scrollbar(text_frame, orient="vertical", command=view.yview)
     view.configure(yscrollcommand=scrollbar.set)
     view.grid(row=0, column=0, sticky="nsew")
     scrollbar.grid(row=0, column=1, sticky="ns")
     _configure_text_read_only(view)
+    view.configure(state="normal")
     view.insert(
         "1.0",
         "DESIGN PREVIEW - NO LOCAL SNAPSHOT LOADED\n\n"
@@ -355,6 +366,7 @@ def build_window(snapshot_root: Path) -> tk.Tk:
         "INSPECTION ONLY - NO GAMEPLAY",
     )
     view.edit_modified(False)
+    view.configure(state="disabled")
 
     tk.Label(
         shell,
@@ -383,13 +395,17 @@ def build_window(snapshot_root: Path) -> tk.Tk:
 
     def set_text(body: str) -> None:
         view.configure(state="normal")
-        view.delete("1.0", "end")
-        view.insert("1.0", body)
-        view.edit_modified(False)
-        view.yview_moveto(0)
+        try:
+            view.delete("1.0", "end")
+            view.insert("1.0", body)
+            view.edit_modified(False)
+            view.yview_moveto(0)
+        finally:
+            view.configure(state="disabled")
 
     def show_error(error: EvidenceReadError) -> None:
         set_text(f"REJECTED - EVIDENCE NOT VERIFIED\n\n{error}")
+        inspected_source.configure(text="Inspected source: none (reader rejected request)")
         trust.configure(text="REJECTED / NOT VERIFIED", background=_REJECTED)
         loaded_status.configure(text="SOURCE REJECTED", foreground=_REJECTED)
         provenance_note.configure(text="No fallback, repair, or trust promotion was applied.")
@@ -416,19 +432,19 @@ def build_window(snapshot_root: Path) -> tk.Tk:
             photos.get("leonardo_master") if slug == "leonardo" else photos.get(f"{slug}_large")
         )
         art_image.configure(image=portrait or "")
+        requested_source.configure(text=f"Requested source: decks/{slug}/PROTOTYPE_0.1.txt")
+        inspected_source.configure(text="Inspected source: none (waiting for reader)")
         try:
-            label, body = session.deck(slug)
+            evidence_record = session.inspect_deck(slug)
         except EvidenceReadError as error:
-            source_path.configure(text=f"Source path  /  decks/{slug}/PROTOTYPE_0.1.txt")
             show_error(error)
             return
+        label, body = describe(evidence_record)
         set_text(body)
-        source_path.configure(text=f"Source path  /  decks/{slug}/PROTOTYPE_0.1.txt")
+        inspected_source.configure(text=f"Inspected source: {evidence_record.relative_path}")
         trust.configure(text=label, background=_WARNING if "UNVERIFIED" in label else _TEAL)
         loaded_status.configure(text="SOURCE LOADED", foreground=_TEAL)
-        provenance_note.configure(
-            text="Historical document only  /  no current legality or gameplay claim"
-        )
+        provenance_note.configure(text=f"Reader provenance: {evidence_record.provenance}")
 
     for row, slug in enumerate(DISPLAY_ROSTER):
         photo = photos.get(slug)
@@ -480,17 +496,20 @@ def build_window(snapshot_root: Path) -> tk.Tk:
         selection["button"] = None
         character_name.configure(text="HISTORICAL BASELINE 005")
         identity.winfo_children()[0].configure(text="HISTORICAL MANIFEST / NOT LIVE RESULTS")
-        source_path.configure(text=f"Source path  /  {BASELINE_PATH}")
+        requested_source.configure(text=f"Requested source: {BASELINE_PATH}")
+        inspected_source.configure(text="Inspected source: none (waiting for reader)")
         art_image.configure(image="")
         try:
-            label, body = session.baseline()
+            evidence_record = session.inspect_baseline()
         except EvidenceReadError as error:
             show_error(error)
             return
+        label, body = describe(evidence_record)
         set_text(body)
+        inspected_source.configure(text=f"Inspected source: {evidence_record.relative_path}")
         trust.configure(text=label, background=_WARNING if "UNVERIFIED" in label else _TEAL)
         loaded_status.configure(text="HISTORICAL / NOT LIVE", foreground=_TEAL)
-        provenance_note.configure(text="Existing Baseline 005 manifest  /  not live results")
+        provenance_note.configure(text=f"Reader provenance: {evidence_record.provenance}")
 
     baseline_button = tk.Button(
         navigator,
@@ -539,7 +558,8 @@ def build_window(snapshot_root: Path) -> tk.Tk:
         "scrollbar": scrollbar,
         "trust": trust,
         "status": loaded_status,
-        "source": source_path,
+        "requested_source": requested_source,
+        "inspected_source": inspected_source,
         "navigator": navigator,
         "detail": detail,
         "selection": selection,

@@ -9,8 +9,19 @@ from pathlib import Path
 import pytest
 
 from deckdaemon_viewer import gui
-from deckdaemon_viewer.presentation import DISPLAY_ROSTER, ROSTER
-from deckdaemon_viewer.reader import EvidenceReadError
+from deckdaemon_viewer.presentation import BASELINE_PATH, DISPLAY_ROSTER, ROSTER
+from deckdaemon_viewer.reader import EvidenceReadError, InspectedEvidence
+
+
+def _reader_record(relative_path: str) -> InspectedEvidence:
+    return InspectedEvidence(
+        relative_path=relative_path,
+        content="Reader-returned source contents\n",
+        observed_sha256="a" * 64,
+        verified=False,
+        provenance="unverified local snapshot",
+        classification="Preserved Prototype 0.1",
+    )
 
 
 def _build(monkeypatch: pytest.MonkeyPatch, *, broken: bool = False) -> tk.Tk:
@@ -18,15 +29,15 @@ def _build(monkeypatch: pytest.MonkeyPatch, *, broken: bool = False) -> tk.Tk:
         def __init__(self, _snapshot_root):
             pass
 
-        def deck(self, slug: str) -> tuple[str, str]:
+        def inspect_deck(self, slug: str) -> InspectedEvidence:
             if broken:
                 raise EvidenceReadError("evidence cannot be read")
-            return "UNVERIFIED LOCAL SNAPSHOT", f"Path: decks/{slug}/PROTOTYPE_0.1.txt\n"
+            return _reader_record(f"reader-returned/{slug}/PROTOTYPE_0.1.txt")
 
-        def baseline(self) -> tuple[str, str]:
+        def inspect_baseline(self) -> InspectedEvidence:
             if broken:
                 raise EvidenceReadError("baseline cannot be read")
-            return "UNVERIFIED LOCAL SNAPSHOT", "Historical Baseline 005 manifest"
+            return _reader_record("reader-returned/OBL_BASELINE_005_MANIFEST.json")
 
     monkeypatch.setattr(gui, "InspectionSession", Session)
     try:
@@ -78,14 +89,24 @@ def test_deck_and_baseline_render_read_only_metadata_and_rejections(
         widgets = root._deckdaemon
         widgets["roster"]["leonardo"].invoke()
         root.update_idletasks()
-        assert "decks/leonardo/PROTOTYPE_0.1.txt" in widgets["source"].cget("text")
-        assert "decks/leonardo/PROTOTYPE_0.1.txt" in widgets["text"].get("1.0", "end")
+        assert widgets["requested_source"].cget("text") == (
+            "Requested source: decks/leonardo/PROTOTYPE_0.1.txt"
+        )
+        assert "reader-returned/leonardo/PROTOTYPE_0.1.txt" in widgets["inspected_source"].cget(
+            "text"
+        )
+        assert "reader-returned/leonardo/PROTOTYPE_0.1.txt" in widgets["text"].get("1.0", "end")
         assert widgets["text"].cget("wrap") == "word"
+        assert widgets["text"].cget("state") == "disabled"
 
         widgets["baseline"].invoke()
         root.update_idletasks()
-        assert "OBL_BASELINE_005_MANIFEST.json" in widgets["source"].cget("text")
-        assert "Historical Baseline 005" in widgets["text"].get("1.0", "end")
+        assert f"Requested source: {BASELINE_PATH}" == widgets["requested_source"].cget("text")
+        assert "reader-returned/OBL_BASELINE_005_MANIFEST.json" in widgets["inspected_source"].cget(
+            "text"
+        )
+        assert "reader-returned/OBL_BASELINE_005_MANIFEST.json" in widgets["text"].get("1.0", "end")
+        assert widgets["text"].cget("state") == "disabled"
         assert widgets["trust"].cget("text") == "UNVERIFIED LOCAL SNAPSHOT"
         assert widgets["status"].cget("text") == "HISTORICAL / NOT LIVE"
 
@@ -95,6 +116,15 @@ def test_deck_and_baseline_render_read_only_metadata_and_rejections(
         widgets["roster"]["casey_jones"].invoke()
         assert "REJECTED" in widgets["text"].get("1.0", "end")
         assert "REJECTED" in widgets["status"].cget("text")
+        assert widgets["text"].cget("state") == "disabled"
+        assert widgets["requested_source"].cget("text") == (
+            "Requested source: decks/casey_jones/PROTOTYPE_0.1.txt"
+        )
+        assert widgets["inspected_source"].cget("text") == (
+            "Inspected source: none (reader rejected request)"
+        )
+        assert "SOURCE LOADED" not in widgets["status"].cget("text")
+        assert widgets["trust"].cget("text") == "REJECTED / NOT VERIFIED"
     finally:
         with suppress(tk.TclError):
             root.destroy()
@@ -108,6 +138,12 @@ def test_gui_uses_real_gate_a_reader_for_fixed_deck() -> None:
         widgets["roster"]["leonardo"].invoke()
         body = widgets["text"].get("1.0", "end")
         assert "decks/leonardo/PROTOTYPE_0.1.txt" in body
+        assert widgets["inspected_source"].cget("text") == (
+            "Inspected source: decks/leonardo/PROTOTYPE_0.1.txt"
+        )
+        assert widgets["requested_source"].cget("text") == (
+            "Requested source: decks/leonardo/PROTOTYPE_0.1.txt"
+        )
         assert "Observed SHA-256:" in body
         assert "UNVERIFIED LOCAL SNAPSHOT" in body
         assert "NO GAMEPLAY" in root.title()
@@ -119,11 +155,28 @@ def test_evidence_reader_blocks_keyboard_edits(monkeypatch: pytest.MonkeyPatch) 
     root = _build(monkeypatch)
     try:
         view = root._deckdaemon["text"]
+        root.deiconify()
+        root.update()
+        assert view.cget("state") == "disabled"
+        view.configure(state="normal")
+        view.delete("1.0", "end")
+        view.insert("1.0", "\n".join(f"reader line {line}" for line in range(100)))
+        view.configure(state="disabled")
+        root.update()
+        view.tag_add("sel", "1.0", "1.5")
+        assert view.tag_ranges("sel")
+        view.yview_moveto(1.0)
+        assert view.yview()[0] > 0
+        view.yview_moveto(0.0)
+        view.mark_set("insert", "1.0")
         before = view.get("1.0", "end")
         view.focus_force()
         view.event_generate("<KeyPress-a>")
+        view.event_generate("<KeyPress-Down>")
         root.update()
         assert view.get("1.0", "end") == before
+        assert view.index("insert") != "1.0"
+        assert view.cget("state") == "disabled"
     finally:
         root.destroy()
 
