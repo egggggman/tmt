@@ -14,13 +14,32 @@ tests.
 - token cards;
 - damage and counter tokens;
 - a life counter;
-- Field Manual;
+- Field Manual / New Player Field Guide — Prototype 0.4 physically printed and accepted as a strong friends-playtest prototype; paused for now, not production-final;
 - quick-reference cards;
 - matchup tracker;
 - first-player token;
 - character and art cards;
 - promotional and membership materials.
 
+
+## New Player Field Guide Prototype 0.4 checkpoint
+
+The **New Player Field Guide 0.4** is accepted as a strong physical prototype and is **done for now**.
+
+Accepted checkpoint:
+- 16-page guide;
+- finished page size **5.5 in × 8.5 in portrait**;
+- approved 16-page reading order and beginner content;
+- separate US Letter landscape saddle-stitch booklet imposition;
+- booklet print configuration: duplex, 100% / Actual Size, flip on short edge;
+- physical prototype printed successfully and judged visually strong enough for the current stage.
+
+The physical booklet print is now the evidence checkpoint for future refinement. Preserve the approved
+0.4 master and booklet-print artifact unchanged. Any later revision must become a new prototype rather
+than overwriting 0.4.
+
+This is **not a production-final claim**. Future work resumes only when human friends-playtest evidence,
+physical handling experience, or a specific production requirement justifies another revision.
 
 ## Master collector / transport case prototype checkpoint
 
