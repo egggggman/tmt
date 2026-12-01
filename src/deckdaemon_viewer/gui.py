@@ -1,4 +1,4 @@
-"""DECKDAEMON Gate B visual candidate: read-only Windows Tkinter viewer.
+"""DECKDAEMON Gate B read-only Windows Tkinter viewer with bounded v0.4 roster.
 
 Launch with: python -m deckdaemon_viewer.gui --snapshot-root PATH
 The interface reads only the fixed Gate A evidence APIs and has no gameplay,
@@ -161,9 +161,56 @@ def build_window(snapshot_root: Path) -> tk.Tk:
         font=("Segoe UI", 9),
     ).grid(row=1, column=0, sticky="ew", pady=(0, 7))
 
-    roster_frame = tk.Frame(navigator, background=_PANEL)
-    roster_frame.grid(row=2, column=0, sticky="nsew")
+    # A bounded viewport keeps Splinter reachable when the window is short.
+    # The separate baseline action below never overlaps or scrolls with the roster.
+    roster_viewport = tk.Frame(navigator, background=_PANEL)
+    roster_viewport.grid(row=2, column=0, sticky="nsew")
+    roster_viewport.grid_rowconfigure(0, weight=1)
+    roster_viewport.grid_columnconfigure(0, weight=1)
+    roster_canvas = tk.Canvas(
+        roster_viewport, background=_PANEL, borderwidth=0, highlightthickness=0,
+        takefocus=False,
+    )
+    roster_canvas.grid(row=0, column=0, sticky="nsew")
+    roster_scrollbar = ttk.Scrollbar(
+        roster_viewport, orient="vertical", command=roster_canvas.yview,
+    )
+    roster_scrollbar.grid(row=0, column=1, sticky="ns")
+    roster_canvas.configure(yscrollcommand=roster_scrollbar.set)
+    roster_frame = tk.Frame(roster_canvas, background=_PANEL)
     roster_frame.grid_columnconfigure(0, weight=1)
+    roster_window = roster_canvas.create_window((0, 0), window=roster_frame, anchor="nw")
+
+    def resize_roster(_event: tk.Event[tk.Misc] | None = None) -> None:
+        roster_canvas.itemconfigure(roster_window, width=roster_canvas.winfo_width())
+        roster_canvas.configure(scrollregion=roster_canvas.bbox("all"))
+
+    roster_frame.bind("<Configure>", resize_roster)
+    roster_canvas.bind("<Configure>", resize_roster)
+
+    def scroll_to_roster(slug: str) -> None:
+        button = roster_buttons[slug]
+        roster_canvas.update_idletasks()
+        # Scroll just far enough to bring the keyboard-focused row fully into view.
+        top = button.winfo_y()
+        bottom = top + button.winfo_height()
+        visible_top = roster_canvas.canvasy(0)
+        visible_bottom = visible_top + roster_canvas.winfo_height()
+        content_height = max(roster_frame.winfo_height(), 1)
+        if top < visible_top:
+            roster_canvas.yview_moveto(top / content_height)
+        elif bottom > visible_bottom:
+            roster_canvas.yview_moveto((bottom - roster_canvas.winfo_height()) / content_height)
+
+    def focus_roster(slug: str) -> str:
+        roster_buttons[slug].focus_set()
+        scroll_to_roster(slug)
+        return "break"
+
+    def wheel_roster(event: tk.Event[tk.Misc]) -> str:
+        if event.delta:
+            roster_canvas.yview_scroll(-int(event.delta / 120) or (-1 if event.delta > 0 else 1), "units")
+        return "break"
 
     detail = tk.Frame(workspace, background=_INK)
     detail.grid(row=0, column=1, sticky="nsew")
@@ -472,16 +519,21 @@ def build_window(snapshot_root: Path) -> tk.Tk:
         button.grid(row=row, column=0, sticky="ew", pady=2)
         roster_buttons[slug] = button
         button.bind(
-            "<Up>", lambda _event, i=row: roster_buttons[DISPLAY_ROSTER[max(i - 1, 0)]].focus_set()
+            "<Up>", lambda _event, i=row: focus_roster(DISPLAY_ROSTER[max(i - 1, 0)])
         )
         button.bind(
-            "<Down>",
-            lambda _event, i=row: roster_buttons[
+            "<Down>", lambda _event, i=row: focus_roster(
                 DISPLAY_ROSTER[min(i + 1, len(DISPLAY_ROSTER) - 1)]
-            ].focus_set(),
+            ),
         )
+        button.bind("<Home>", lambda _event: focus_roster(DISPLAY_ROSTER[0]))
+        button.bind("<End>", lambda _event: focus_roster(DISPLAY_ROSTER[-1]))
+        button.bind("<FocusIn>", lambda _event, selected=slug: scroll_to_roster(selected))
+        button.bind("<MouseWheel>", wheel_roster)
         button.bind("<Return>", lambda _event, selected=slug: choose_deck(selected))
         button.bind("<space>", lambda _event, selected=slug: choose_deck(selected))
+    roster_canvas.bind("<MouseWheel>", wheel_roster)
+    resize_roster()
 
     def show_baseline() -> None:
         previous = selection["button"]
@@ -561,6 +613,9 @@ def build_window(snapshot_root: Path) -> tk.Tk:
         "requested_source": requested_source,
         "inspected_source": inspected_source,
         "navigator": navigator,
+        "roster_canvas": roster_canvas,
+        "roster_scrollbar": roster_scrollbar,
+        "scroll_to_roster": scroll_to_roster,
         "detail": detail,
         "selection": selection,
         "photos": photos,
