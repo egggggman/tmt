@@ -263,14 +263,15 @@ def build_window(snapshot_root: Path) -> tk.Tk:
         font=("Segoe UI", 25, "bold"),
     )
     character_name.grid(row=1, column=0, sticky="ew", padx=10)
-    tk.Label(
+    document_class = tk.Label(
         identity,
         text="Preserved Prototype 0.1  /  Historical deck document only",
         anchor="w",
         background=_RAISED,
         foreground=_SECONDARY,
         font=("Segoe UI", 10),
-    ).grid(row=2, column=0, sticky="ew", padx=10, pady=(3, 10))
+    )
+    document_class.grid(row=2, column=0, sticky="ew", padx=10, pady=(3, 10))
     trust = tk.Label(
         identity,
         text="LOCAL SNAPSHOT / NOT LOADED",
@@ -428,8 +429,12 @@ def build_window(snapshot_root: Path) -> tk.Tk:
     photos: dict[str, tk.PhotoImage] = {}
     for slug in DISPLAY_ROSTER:
         try:
-            photos[slug] = tk.PhotoImage(file=str(_asset_file(f"{slug}.png")))
-            photos[f"{slug}_large"] = photos[slug].zoom(4, 4)
+            source = tk.PhotoImage(file=str(_asset_file(f"{slug}.png")))
+            # Existing roster files are only 68x68. Nearest-neighbor zoom(4)
+            # made blocky 272x272 portraits and oversized/clipped roster rows.
+            # Keep the native image in the dossier; the 34x34 icon is reduced.
+            photos[f"{slug}_large"] = source
+            photos[slug] = source.subsample(2, 2)
         except tk.TclError:
             continue
     try:
@@ -456,6 +461,7 @@ def build_window(snapshot_root: Path) -> tk.Tk:
         inspected_source.configure(text="Inspected source: none (reader rejected request)")
         trust.configure(text="REJECTED / NOT VERIFIED", background=_REJECTED)
         loaded_status.configure(text="SOURCE REJECTED", foreground=_REJECTED)
+        archive_indicator.configure(text="LOCAL SOURCE / REJECTED", foreground=_REJECTED)
         provenance_note.configure(text="No fallback, repair, or trust promotion was applied.")
 
     def choose_deck(slug: str) -> None:
@@ -475,6 +481,7 @@ def build_window(snapshot_root: Path) -> tk.Tk:
         selection["button"] = button
         index = DISPLAY_ROSTER.index(slug) + 1
         character_name.configure(text=_CHARACTERS[slug])
+        document_class.configure(text="Preserved Prototype 0.1  /  Historical deck document only")
         identity.winfo_children()[0].configure(text=f"CHARACTER DOSSIER / {index:02d} OF 10")
         portrait = (
             photos.get("leonardo_master") if slug == "leonardo" else photos.get(f"{slug}_large")
@@ -492,6 +499,7 @@ def build_window(snapshot_root: Path) -> tk.Tk:
         inspected_source.configure(text=f"Inspected source: {evidence_record.relative_path}")
         trust.configure(text=label, background=_WARNING if "UNVERIFIED" in label else _TEAL)
         loaded_status.configure(text="SOURCE LOADED", foreground=_TEAL)
+        archive_indicator.configure(text="LOCAL SOURCE / LOADED — UNVERIFIED", foreground=_WARNING)
         provenance_note.configure(text=f"Reader provenance: {evidence_record.provenance}")
 
     for row, slug in enumerate(DISPLAY_ROSTER):
@@ -548,6 +556,7 @@ def build_window(snapshot_root: Path) -> tk.Tk:
         selection["slug"] = None
         selection["button"] = None
         character_name.configure(text="HISTORICAL BASELINE 005")
+        document_class.configure(text="Historical Baseline 005  /  Preserved manifest, not live results")
         identity.winfo_children()[0].configure(text="HISTORICAL MANIFEST / NOT LIVE RESULTS")
         requested_source.configure(text=f"Requested source: {BASELINE_PATH}")
         inspected_source.configure(text="Inspected source: none (waiting for reader)")
@@ -562,6 +571,7 @@ def build_window(snapshot_root: Path) -> tk.Tk:
         inspected_source.configure(text=f"Inspected source: {evidence_record.relative_path}")
         trust.configure(text=label, background=_WARNING if "UNVERIFIED" in label else _TEAL)
         loaded_status.configure(text="HISTORICAL / NOT LIVE", foreground=_TEAL)
+        archive_indicator.configure(text="LOCAL SOURCE / LOADED — UNVERIFIED", foreground=_WARNING)
         provenance_note.configure(text=f"Reader provenance: {evidence_record.provenance}")
 
     baseline_button = tk.Button(
@@ -587,17 +597,18 @@ def build_window(snapshot_root: Path) -> tk.Tk:
 
     archive_state = tk.Frame(navigator, background=_INK, padx=9, pady=7)
     archive_state.grid(row=4, column=0, sticky="ew", pady=(10, 0))
-    tk.Label(
+    archive_indicator = tk.Label(
         archive_state,
-        text="LOCAL ARCHIVE / NOT LOADED",
+        text="LOCAL SOURCE / NOT LOADED",
         anchor="w",
         background=_INK,
         foreground=_WARNING,
         font=("Segoe UI", 8, "bold"),
-    ).pack(fill="x")
+    )
+    archive_indicator.pack(fill="x")
     tk.Label(
         archive_state,
-        text="Explicit snapshot root required at launch",
+        text="Explicit snapshot root supplied at launch",
         anchor="w",
         background=_INK,
         foreground=_SECONDARY,
@@ -620,6 +631,8 @@ def build_window(snapshot_root: Path) -> tk.Tk:
         "detail": detail,
         "selection": selection,
         "photos": photos,
+        "archive_indicator": archive_indicator,
+        "document_class": document_class,
     }
     if set(DISPLAY_ROSTER) != set(ROSTER):
         root.destroy()
