@@ -181,6 +181,33 @@ def test_evidence_reader_blocks_keyboard_edits(monkeypatch: pytest.MonkeyPatch) 
         root.destroy()
 
 
+def test_v04_uses_native_roster_art_and_truthful_loaded_labels(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    root = _build(monkeypatch)
+    try:
+        widgets = root._deckdaemon
+        photos = widgets["photos"]
+        for slug in DISPLAY_ROSTER:
+            if slug in photos:
+                assert photos[slug].width() == 34
+                assert photos[slug].height() == 34
+                assert photos[f"{slug}_large"].width() == 68
+                assert photos[f"{slug}_large"].height() == 68
+
+        assert widgets["archive_indicator"].cget("text") == "LOCAL SOURCE / NOT LOADED"
+        widgets["roster"]["casey_jones"].invoke()
+        assert "LOADED" in widgets["archive_indicator"].cget("text")
+        assert "UNVERIFIED" in widgets["archive_indicator"].cget("text")
+        assert "Prototype 0.1" in widgets["document_class"].cget("text")
+
+        widgets["baseline"].invoke()
+        assert widgets["document_class"].cget("text").startswith("Historical Baseline 005")
+        assert "NOT LIVE" in widgets["status"].cget("text")
+    finally:
+        root.destroy()
+
+
 def test_v04_roster_stays_bounded_and_splinter_can_scroll_into_view(
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
