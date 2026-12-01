@@ -209,7 +209,8 @@ def build_window(snapshot_root: Path) -> tk.Tk:
 
     def wheel_roster(event: tk.Event[tk.Misc]) -> str:
         if event.delta:
-            roster_canvas.yview_scroll(-int(event.delta / 120) or (-1 if event.delta > 0 else 1), "units")
+            steps = -int(event.delta / 120) or (-1 if event.delta > 0 else 1)
+            roster_canvas.yview_scroll(steps, "units")
         return "break"
 
     detail = tk.Frame(workspace, background=_INK)
