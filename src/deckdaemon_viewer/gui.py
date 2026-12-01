@@ -435,10 +435,6 @@ def build_window(snapshot_root: Path) -> tk.Tk:
             )
         except tk.TclError:
             continue
-    try:
-        photos["leonardo_master"] = photos["leonardo_large"]
-    except tk.TclError:
-        pass
 
     selection: dict[str, object] = {"slug": None, "button": None}
     roster_buttons: dict[str, tk.Button] = {}
@@ -480,9 +476,7 @@ def build_window(snapshot_root: Path) -> tk.Tk:
         character_name.configure(text=_CHARACTERS[slug])
         document_class.configure(text="Preserved Prototype 0.1  /  Historical deck document only")
         identity.winfo_children()[0].configure(text=f"CHARACTER DOSSIER / {index:02d} OF 10")
-        portrait = (
-            photos.get("leonardo_master") if slug == "leonardo" else photos.get(f"{slug}_large")
-        )
+        portrait = photos.get(f"{slug}_large")
         art_image.configure(image=portrait or "")
         requested_source.configure(text=f"Requested source: decks/{slug}/PROTOTYPE_0.1.txt")
         inspected_source.configure(text="Inspected source: none (waiting for reader)")

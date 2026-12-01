@@ -5,7 +5,7 @@
   "source_archive_sha256": "d3edec2ff681ce8c2e2fa425b3a4f5bf0948621bfc7ebc29dba77c563eb08f8a",
   "source_resolution_assertion": "All ten original PNG files decoded as 1024x1024; this does not certify copyright provenance or photographic/artistic native detail.",
   "resampling": "Pillow LANCZOS; pre-rendered at build time (not needed to run DECKDAEMON)",
-  "github_status": "Not committed; local testing/review overlay only",
+  "github_status": "Preserved in draft PR #449; pending acceptance and distribution clearance",
   "characters": {
     "april_oneil": {
       "uploaded_name": "April O'Neil.png",

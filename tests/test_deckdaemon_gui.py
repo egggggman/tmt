@@ -189,11 +189,12 @@ def test_v04_uses_native_roster_art_and_truthful_loaded_labels(
         widgets = root._deckdaemon
         photos = widgets["photos"]
         for slug in DISPLAY_ROSTER:
-            if slug in photos:
-                assert photos[slug].width() == 34
-                assert photos[slug].height() == 34
-                assert photos[f"{slug}_large"].width() == 176
-                assert photos[f"{slug}_large"].height() == 176
+            assert slug in photos
+            assert f"{slug}_large" in photos
+            assert photos[slug].width() == 34
+            assert photos[slug].height() == 34
+            assert photos[f"{slug}_large"].width() == 176
+            assert photos[f"{slug}_large"].height() == 176
 
         assert widgets["archive_indicator"].cget("text") == "LOCAL SOURCE / NOT LOADED"
         widgets["roster"]["casey_jones"].invoke()
@@ -204,6 +205,29 @@ def test_v04_uses_native_roster_art_and_truthful_loaded_labels(
         widgets["baseline"].invoke()
         assert widgets["document_class"].cget("text").startswith("Historical Baseline 005")
         assert "NOT LIVE" in widgets["status"].cget("text")
+    finally:
+        root.destroy()
+
+
+def test_v04_missing_leonardo_dossier_does_not_block_evidence(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    asset_file = gui._asset_file
+
+    def missing_dossier(name: str) -> Path:
+        if name == "gui_v04/leonardo_dossier.png":
+            return asset_file("gui_v04/nonexistent-leonardo-test.png")
+        return asset_file(name)
+
+    monkeypatch.setattr(gui, "_asset_file", missing_dossier)
+    root = _build(monkeypatch)
+    try:
+        widgets = root._deckdaemon
+        assert "leonardo_large" not in widgets["photos"]
+        widgets["roster"]["leonardo"].invoke()
+        assert widgets["selection"]["slug"] == "leonardo"
+        assert widgets["status"].cget("text") == "SOURCE LOADED"
+        assert "reader-returned/leonardo/PROTOTYPE_0.1.txt" in widgets["text"].get("1.0", "end")
     finally:
         root.destroy()
 
