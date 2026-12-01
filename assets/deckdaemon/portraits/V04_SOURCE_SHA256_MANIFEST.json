@@ -1,0 +1,311 @@
+{
+  "project": "Mutants the Gathering",
+  "component": "DECKDAEMON v0.4 high-resolution portrait integration overlay",
+  "source": "user-uploaded deckdaemon-high-res-portraits.zip; independently decoded PNG files",
+  "source_archive_sha256": "d3edec2ff681ce8c2e2fa425b3a4f5bf0948621bfc7ebc29dba77c563eb08f8a",
+  "source_resolution_assertion": "All ten original PNG files decoded as 1024x1024; this does not certify copyright provenance or photographic/artistic native detail.",
+  "resampling": "Pillow LANCZOS; pre-rendered at build time (not needed to run DECKDAEMON)",
+  "github_status": "Not committed; local testing/review overlay only",
+  "characters": {
+    "april_oneil": {
+      "uploaded_name": "April O'Neil.png",
+      "original_path": "assets/deckdaemon/portraits/originals_1024/april_oneil.png",
+      "original_sha256": "d7759154d34315fbc910a431a7db9eb56806ee028bee284c3658d5786c1ba093",
+      "original_size": [
+        1024,
+        1024
+      ],
+      "original_bytes": 1138023,
+      "derived": {
+        "roster": {
+          "path": "assets/deckdaemon/portraits/gui_v04/april_oneil_roster.png",
+          "sha256": "c5602774a815b7bbbc0d88a88e9a6c4fc111e96a8c08ff4c2eb7a81fc4dcdac5",
+          "dimensions": [
+            34,
+            34
+          ],
+          "bytes": 3145
+        },
+        "dossier": {
+          "path": "assets/deckdaemon/portraits/gui_v04/april_oneil_dossier.png",
+          "sha256": "4e5b67ec37f873382c9733ab250131ea5a98029aa459993a2f28d759e0149679",
+          "dimensions": [
+            176,
+            176
+          ],
+          "bytes": 51593
+        }
+      }
+    },
+    "bebop_rocksteady": {
+      "uploaded_name": "Bebop & Rocksteady.png",
+      "original_path": "assets/deckdaemon/portraits/originals_1024/bebop_rocksteady.png",
+      "original_sha256": "badf824682b22094c414984c26e7d243a075c75229db358da9b8a26a5e95d264",
+      "original_size": [
+        1024,
+        1024
+      ],
+      "original_bytes": 1087256,
+      "derived": {
+        "roster": {
+          "path": "assets/deckdaemon/portraits/gui_v04/bebop_rocksteady_roster.png",
+          "sha256": "3227bdaf1544abaf2963a8e1e30ff39c794da95ad98af54cb978174479aff3b8",
+          "dimensions": [
+            34,
+            34
+          ],
+          "bytes": 3044
+        },
+        "dossier": {
+          "path": "assets/deckdaemon/portraits/gui_v04/bebop_rocksteady_dossier.png",
+          "sha256": "356e22accde77f5554ef2d755f1091e49c7079a82173113e65bf7ef3f2f9248f",
+          "dimensions": [
+            176,
+            176
+          ],
+          "bytes": 52694
+        }
+      }
+    },
+    "casey_jones": {
+      "uploaded_name": "Casey Jones.png",
+      "original_path": "assets/deckdaemon/portraits/originals_1024/casey_jones.png",
+      "original_sha256": "d8d161d86ec913e345da521ed1c35b487eb73825d613a1fb4686cc5aa8ca6a53",
+      "original_size": [
+        1024,
+        1024
+      ],
+      "original_bytes": 1121439,
+      "derived": {
+        "roster": {
+          "path": "assets/deckdaemon/portraits/gui_v04/casey_jones_roster.png",
+          "sha256": "59f006d2ffe892f4e098e7daa998df47eaca2f1f2730af6bf9d22251e76644d9",
+          "dimensions": [
+            34,
+            34
+          ],
+          "bytes": 3402
+        },
+        "dossier": {
+          "path": "assets/deckdaemon/portraits/gui_v04/casey_jones_dossier.png",
+          "sha256": "2dc87e0c256fee2d217fdcd61292b291e31df487a5106dd9fc29342ab97fa905",
+          "dimensions": [
+            176,
+            176
+          ],
+          "bytes": 56275
+        }
+      }
+    },
+    "donatello": {
+      "uploaded_name": "Donatello.png",
+      "original_path": "assets/deckdaemon/portraits/originals_1024/donatello.png",
+      "original_sha256": "0bf0cee75db9e7e4d35cda24caababe3e2b040e402929d09f4414744c90453bd",
+      "original_size": [
+        1024,
+        1024
+      ],
+      "original_bytes": 1051840,
+      "derived": {
+        "roster": {
+          "path": "assets/deckdaemon/portraits/gui_v04/donatello_roster.png",
+          "sha256": "3254873022d160f9ce8928b8cf70811176578c849b5430ad470a10c95e1d5d54",
+          "dimensions": [
+            34,
+            34
+          ],
+          "bytes": 2968
+        },
+        "dossier": {
+          "path": "assets/deckdaemon/portraits/gui_v04/donatello_dossier.png",
+          "sha256": "de70ede87da11a3ce5c8b139c3772651a6f62b952e8370c8b30a93fc93f25c80",
+          "dimensions": [
+            176,
+            176
+          ],
+          "bytes": 44358
+        }
+      }
+    },
+    "krang": {
+      "uploaded_name": "Krang.png",
+      "original_path": "assets/deckdaemon/portraits/originals_1024/krang.png",
+      "original_sha256": "734130814fef06408f1edee682afc6624aca8c437bbaeeac7d638ca06b3233d9",
+      "original_size": [
+        1024,
+        1024
+      ],
+      "original_bytes": 1141795,
+      "derived": {
+        "roster": {
+          "path": "assets/deckdaemon/portraits/gui_v04/krang_roster.png",
+          "sha256": "1d3b3aa241bfa7e5d3c2c18134bf524c9adf0a05e9b28991219ec4e16983546f",
+          "dimensions": [
+            34,
+            34
+          ],
+          "bytes": 3039
+        },
+        "dossier": {
+          "path": "assets/deckdaemon/portraits/gui_v04/krang_dossier.png",
+          "sha256": "a745b6182a9a9aa5c4d092751d09191fb5905a1a63d8d3f5a7d2d5dfb9961c64",
+          "dimensions": [
+            176,
+            176
+          ],
+          "bytes": 54963
+        }
+      }
+    },
+    "leonardo": {
+      "uploaded_name": "Leonardo.png",
+      "original_path": "assets/deckdaemon/portraits/originals_1024/leonardo.png",
+      "original_sha256": "d2880b991a8a6c52dadec859d187c31b51ac5f1227b6ac78361ce0191805a1f4",
+      "original_size": [
+        1024,
+        1024
+      ],
+      "original_bytes": 1052755,
+      "derived": {
+        "roster": {
+          "path": "assets/deckdaemon/portraits/gui_v04/leonardo_roster.png",
+          "sha256": "9d3111737ba2d3abf9f1b5059dce58b891ddcc7649c821316a4530b405f3876c",
+          "dimensions": [
+            34,
+            34
+          ],
+          "bytes": 2842
+        },
+        "dossier": {
+          "path": "assets/deckdaemon/portraits/gui_v04/leonardo_dossier.png",
+          "sha256": "89763af2029043c73529ca13358afa5f54ce68af2490072c122724fdd1b91fa6",
+          "dimensions": [
+            176,
+            176
+          ],
+          "bytes": 40774
+        }
+      }
+    },
+    "michelangelo": {
+      "uploaded_name": "Michaelangelo.png",
+      "original_path": "assets/deckdaemon/portraits/originals_1024/michelangelo.png",
+      "original_sha256": "c57058e5eeb7a68c74569ebae3026eb0a66d133df9ae5a5af4d7f8547cce3d4d",
+      "original_size": [
+        1024,
+        1024
+      ],
+      "original_bytes": 1233695,
+      "derived": {
+        "roster": {
+          "path": "assets/deckdaemon/portraits/gui_v04/michelangelo_roster.png",
+          "sha256": "0b13fa57c994eb7cab9355b8d3deccc72d09f83722255a44fb39264bd522c8f8",
+          "dimensions": [
+            34,
+            34
+          ],
+          "bytes": 2992
+        },
+        "dossier": {
+          "path": "assets/deckdaemon/portraits/gui_v04/michelangelo_dossier.png",
+          "sha256": "c10544df58bd525ea29e15ec90a13889586296884b382a6ebbec217709807b32",
+          "dimensions": [
+            176,
+            176
+          ],
+          "bytes": 45799
+        }
+      }
+    },
+    "raphael": {
+      "uploaded_name": "Raphael.png",
+      "original_path": "assets/deckdaemon/portraits/originals_1024/raphael.png",
+      "original_sha256": "c71f2e14f2e27492d3c9615daed421a232f03c518150ced4b799c0b9760bb9dd",
+      "original_size": [
+        1024,
+        1024
+      ],
+      "original_bytes": 1231356,
+      "derived": {
+        "roster": {
+          "path": "assets/deckdaemon/portraits/gui_v04/raphael_roster.png",
+          "sha256": "5b2d40261dea36c5de1c7b1f72db71d11710497a3fd7df85c753efde31349bac",
+          "dimensions": [
+            34,
+            34
+          ],
+          "bytes": 2942
+        },
+        "dossier": {
+          "path": "assets/deckdaemon/portraits/gui_v04/raphael_dossier.png",
+          "sha256": "e4f6398693faaa6fc8cc313def03e11a2e1461e57a3dce477fb8341c1da983de",
+          "dimensions": [
+            176,
+            176
+          ],
+          "bytes": 45645
+        }
+      }
+    },
+    "shredder": {
+      "uploaded_name": "Shredder.png",
+      "original_path": "assets/deckdaemon/portraits/originals_1024/shredder.png",
+      "original_sha256": "af0cfdf07ba9bf46ff5e03bffe5802f88d6b9cb9968718e6302dd5ca5b0e0064",
+      "original_size": [
+        1024,
+        1024
+      ],
+      "original_bytes": 1041476,
+      "derived": {
+        "roster": {
+          "path": "assets/deckdaemon/portraits/gui_v04/shredder_roster.png",
+          "sha256": "2b4f6b3310aff9cf7d156b078f1491f184a65403c8a1336f57b3ffb757aec3e5",
+          "dimensions": [
+            34,
+            34
+          ],
+          "bytes": 2864
+        },
+        "dossier": {
+          "path": "assets/deckdaemon/portraits/gui_v04/shredder_dossier.png",
+          "sha256": "12a17eb39dddc748a8139eaaebaa2317a2b940bde61cea159e2293959d0b3a33",
+          "dimensions": [
+            176,
+            176
+          ],
+          "bytes": 45827
+        }
+      }
+    },
+    "splinter": {
+      "uploaded_name": "Splinter.png",
+      "original_path": "assets/deckdaemon/portraits/originals_1024/splinter.png",
+      "original_sha256": "a239503320bc56e1d9614bda05e6d1895c06ebd744cd32b8c3d82e93fa57b7bd",
+      "original_size": [
+        1024,
+        1024
+      ],
+      "original_bytes": 1041772,
+      "derived": {
+        "roster": {
+          "path": "assets/deckdaemon/portraits/gui_v04/splinter_roster.png",
+          "sha256": "87deeb911a2f0fa744752614b983dec8adc076e11b4c3e3aeffecfc75b268808",
+          "dimensions": [
+            34,
+            34
+          ],
+          "bytes": 2897
+        },
+        "dossier": {
+          "path": "assets/deckdaemon/portraits/gui_v04/splinter_dossier.png",
+          "sha256": "2024e6eca5d7e955832044b6e87f678b8627b53b2fdbaaf3c92d7525fedfd30d",
+          "dimensions": [
+            176,
+            176
+          ],
+          "bytes": 43904
+        }
+      }
+    }
+  }
+}

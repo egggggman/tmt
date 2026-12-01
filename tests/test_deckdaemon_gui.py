@@ -192,8 +192,8 @@ def test_v04_uses_native_roster_art_and_truthful_loaded_labels(
             if slug in photos:
                 assert photos[slug].width() == 34
                 assert photos[slug].height() == 34
-                assert photos[f"{slug}_large"].width() == 68
-                assert photos[f"{slug}_large"].height() == 68
+                assert photos[f"{slug}_large"].width() == 176
+                assert photos[f"{slug}_large"].height() == 176
 
         assert widgets["archive_indicator"].cget("text") == "LOCAL SOURCE / NOT LOADED"
         widgets["roster"]["casey_jones"].invoke()

@@ -429,17 +429,14 @@ def build_window(snapshot_root: Path) -> tk.Tk:
     photos: dict[str, tk.PhotoImage] = {}
     for slug in DISPLAY_ROSTER:
         try:
-            source = tk.PhotoImage(file=str(_asset_file(f"{slug}.png")))
-            # Existing roster files are only 68x68. Nearest-neighbor zoom(4)
-            # made blocky 272x272 portraits and oversized/clipped roster rows.
-            # Keep the native image in the dossier; the 34x34 icon is reduced.
-            photos[f"{slug}_large"] = source
-            photos[slug] = source.subsample(2, 2)
+            photos[slug] = tk.PhotoImage(file=str(_asset_file(f"gui_v04/{slug}_roster.png")))
+            photos[f"{slug}_large"] = tk.PhotoImage(
+                file=str(_asset_file(f"gui_v04/{slug}_dossier.png"))
+            )
         except tk.TclError:
             continue
     try:
-        leonardo_master = tk.PhotoImage(file=str(_asset_file("leonardo-field-guide.png")))
-        photos["leonardo_master"] = leonardo_master.subsample(2, 2)
+        photos["leonardo_master"] = photos["leonardo_large"]
     except tk.TclError:
         pass
 
