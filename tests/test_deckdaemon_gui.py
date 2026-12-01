@@ -181,6 +181,69 @@ def test_evidence_reader_blocks_keyboard_edits(monkeypatch: pytest.MonkeyPatch) 
         root.destroy()
 
 
+def test_v04_roster_stays_bounded_and_splinter_can_scroll_into_view(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    root = _build(monkeypatch)
+    try:
+        widgets = root._deckdaemon
+        root.deiconify()
+        root.geometry("1100x720")
+        root.update()
+
+        canvas = widgets["roster_canvas"]
+        baseline = widgets["baseline"]
+        splinter = widgets["roster"]["splinter"]
+        assert canvas.winfo_height() > 0
+        assert canvas.winfo_height() < splinter.winfo_y() + splinter.winfo_height()
+        # The footer is separate from the bounded scrolling roster.
+        assert baseline.master is widgets["navigator"]
+        widgets["scroll_to_roster"]("splinter")
+        root.update()
+        top = canvas.canvasy(0)
+        assert splinter.winfo_y() >= top
+        assert splinter.winfo_y() + splinter.winfo_height() <= top + canvas.winfo_height() + 2
+        assert baseline.winfo_y() >= canvas.winfo_y() + canvas.winfo_height()
+        splinter.invoke()
+        assert widgets["selection"]["slug"] == "splinter"
+
+        widgets["scroll_to_roster"](DISPLAY_ROSTER[0])
+        root.update()
+        assert canvas.canvasy(0) <= 2
+        root.geometry("1440x987")
+        root.update()
+        assert canvas.winfo_height() > 0
+        assert baseline.winfo_ismapped()
+    finally:
+        root.destroy()
+
+
+def test_v04_roster_keyboard_focus_scrolls_without_selecting(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    root = _build(monkeypatch)
+    try:
+        widgets = root._deckdaemon
+        root.deiconify()
+        root.geometry("1100x720")
+        root.update()
+        leonardo = widgets["roster"]["leonardo"]
+        leonardo.focus_force()
+        root.update()
+        before = widgets["selection"]["slug"]
+        leonardo.event_generate("<End>")
+        root.update()
+        assert root.focus_get() == widgets["roster"]["splinter"]
+        assert widgets["selection"]["slug"] == before
+
+        widgets["roster"]["splinter"].event_generate("<Home>")
+        root.update()
+        assert root.focus_get() == widgets["roster"][DISPLAY_ROSTER[0]]
+        assert widgets["selection"]["slug"] == before
+    finally:
+        root.destroy()
+
+
 def test_compact_and_full_desktop_layouts_resize_without_losing_panes(
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
