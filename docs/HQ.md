@@ -1,5 +1,7 @@
 # Mutants the Gathering HQ
 
+**Operational status:** use [HQ Current State](hq/CURRENT_STATE.md) and [Active Work](hq/ACTIVE_WORK.md) for current gates. The older master map and status narrative below are preserved historical context where superseded; do not execute their historical next moves.
+
 HQ coordinates the Mutants the Gathering project without taking work away from its specialist departments. This page is the project-level map and current-status view. It points to canonical artifacts; it does not replace their specifications or histories.
 
 For a newcomer-oriented overview, start with [Outsider Continuity](OUTSIDER_CONTINUITY.md).

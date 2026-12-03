@@ -1,60 +1,33 @@
-# HQ Current State
+# HQ Current State — continuity audit 002
 
-Last synchronized from merged GitHub evidence: **2026-09-25**
-
-This is a compact dispatch view. Historical evidence remains in its original files and PRs.
+**Evidence checked: 2026-12-03.** This dispatch is a scoped reconciliation, not a new authorization. Accepted main at audit: `ee9bafed8f0e665713b0486278220a25eb91e523`. Review branches are not accepted main. Recheck exact refs and latest decisions before acting.
 
 ## Overall
 
-**ACTIVE DEVELOPMENT**
+ACTIVE DEVELOPMENT. Ten-deck starter/battle set; Baseline 005 frozen. No deck revision, gameplay, smoke or calibration authorization follows from this page. Historic Prototype 0.1/0.2 and earlier calibration artifacts remain preserved. See [Baseline 005 review](../objective-balance-lab/BASELINE_005_REVIEW.md) and [manifest](../objective-balance-lab/baselines/OBL_BASELINE_005_MANIFEST.json); 4,500 logical outcomes are reused preserved evidence, not a fresh run or human fun certification.
 
-Current gate: **bounded candidate-packet investigation after Calibration V1 review**.
+## Department dispatch
 
-Prototype 0.2: **FROZEN**
-Prototype 0.3 design cycle: **LIMITED AUTHORIZATION**
-Prototype 0.3 deck files: **NOT YET AUTHORIZED**
-Calibration V1: **complete and AUDIT_PASS**
-Balance interpretation: **limited scope authorized for candidate packets**
+| Owner | State | Next bounded move |
+| --- | --- | --- |
+| HQ | Continuity reconciliation in review | Independent read-only handoff assessment; resolve stale status references |
+| Design Studio | Baseline 005 frozen; exploration issues #359 and #360 open, not promotion authority | Preserve prototypes; await credible Cardcade evidence and explicit revision decision |
+| Cardcade | BLOCKED for production atomic publication and gameplay | Independent decision on smallest actual-engine synthetic isolation proof; see #434, #439, #440, #387 |
+| GUI / HQ | DECKDAEMON v0.3 accepted; v0.4 draft | Exact-SHA Windows tests and independent review of #449; no release |
+| Mr. Paperback | Deck Fortress prototype proposal #441 draft | Measure actual case/tins before inserts; physical validation required |
+| Canon / Source Material | Support function; current task details not re-audited | Respond to department research requests |
+| Underground Press | Separate editorial workflow; current production details not re-audited | Inspect its own records before selecting tasks |
 
-## Authority
+## Cardcade gate
 
-- Cardcade reports evidence and hypotheses.
-- Design Studio owns deck revisions and Prototype decisions.
-- HQ owns authorization gates.
+[PR #434](https://github.com/egggggman/tmt/pull/434) at `d4ce6df95dc4f027305205d249c5c8d4612a5e0e`: original RED preserved; independent design verdict BLOCKED. [PR #439](https://github.com/egggggman/tmt/pull/439) is the blocked contract, not a production fix. [PR #440](https://github.com/egggggman/tmt/pull/440) at `308f1b73437cd068c8825972927d195317ed58ce`: disposable model only; owner reported five passing unittest tests, without exact-SHA execution receipt. Direct mutable reference bypass is demonstrated, not solved. No actual engine acceptance. [HQ #387](https://github.com/egggggman/tmt/issues/387) remains open; latest narrower gates govern. Do not run unrestricted pytest, gameplay, smoke, calibration, production keys, or write archives. Repository-wide Test workflow owner screenshot confirmed manually disabled on 2026-12-03; do not enable or dispatch workflows.
 
-## Cardcade
+## DECKDAEMON gate
 
-Engine 0.8 is the accepted architectural foundation. Banked post-foundation evidence reaches **Action #32** where repository evidence supports acceptance; Action #33 remains **NOT AUTHORIZED**.
+[PR #444](https://github.com/egggggman/tmt/pull/444) merged v0.3, main SHA above. [#445](https://github.com/egggggman/tmt/issues/445) closed: one internal unpublished Windows onedir feasibility proof accepted; not a release/security/rights/reproducibility certification. [#446](https://github.com/egggggman/tmt/issues/446) packaging checker follow-up; [#447](https://github.com/egggggman/tmt/issues/447), [#448](https://github.com/egggggman/tmt/issues/448), [#450](https://github.com/egggggman/tmt/issues/450) design/roster/artwork work.
 
-Pilot Fitness V3 is a bounded completed pass. Calibration Protocol V1 is complete and audited for run `CALIBRATION_V1_20260923T141649Z_3f838930291e`; Seed Table V2 remains frozen and immutable. The authorization record is `docs/design-studio/PROTOTYPE_0_3_LIMITED_AUTHORIZATION.md`.
-
-V16 run `CALIBRATION_V1_20260919T012117Z_65775003` reached **121,808 / 184,320 distinct games (66.09%)** before failing closed because local storage was exhausted. It is an incomplete storage/evidence failure, not balance evidence and not a demonstrated gameplay-engine failure. V16 must never be resumed, combined with later calibration results, or used for partial balance conclusions.
-
-Historical calibration evidence remains preserved, including verified archive migration. PR #172, merged as `58a8bac85600318ccd727959770b60869003c017`, established the fail-closed run-ID reservation contract.
-
-## Qualified execution host
-
-- `C:\Projects\tmt`: code and runtime.
-- `G:\`: prospective live calibration evidence target.
-- Filesystem: NTFS; capacity **976.56 GiB**; free **874.66 GiB**.
-- Atomic qualification: **2,000 / 2,000** write/replace/read-back cycles; zero failures.
-
-No V17 identity has been reserved, and no calibration wrapper has been rendered or executed.
-
-## Critical path
-
-1. Synchronize durable project state.
-2. Independently review and merge the documentation synchronization.
-3. Reserve a fresh V17 identity.
-4. Render and authenticate exact run-specific artifacts.
-5. Separately authorize execution.
-6. Run the complete **184,320-game** Calibration Protocol V1 dataset.
-7. Perform integrity audit, statistical analysis, and bounded Design Studio candidate-packet review.
-
-## Other departments
-
-Design Studio may continue non-Cardcade work, but no deck revision follows automatically from Cardcade evidence. Mr. Paperback, Canon / Source Material, and The Underground Press remain independently actionable where their work does not alter this gate.
+[Draft #449](https://github.com/egggggman/tmt/pull/449) head `8da97544c430dc1981e37c05259eee0f86a88759`; parent artwork candidate `e61f9a459364379ee960a1739db96bcd09f797ac`. Owner integrity audit 30 PNGs PASS; Casey/Splinter screenshot verification and scroll endpoint PASS; earlier overlay native Tk 8 pass/1 skip. Corrected SHA not yet Windows-tested; independent acceptance, compact/DPI/accessibility outstanding. No merge or EXE rebuild authorized. Reader stays read-only, explicit snapshot root, unverified provenance, no gameplay.
 
 ## Next Move
 
-Prepare candidate packets for Shredder, Raphael, Donatello, and Casey Jones; keep card-level changes and Prototype 0.3 files closed.
+Independent review of this documentation candidate, then separately complete DECKDAEMON native validation and obtain a decision on Cardcade's actual-engine synthetic proof. Do not revive historical V17 instructions or infer authorization from old open issues. See [Handoff](../../HANDOFF.md), [Active work](ACTIVE_WORK.md), [External artifacts](EXTERNAL_ARTIFACTS.md).

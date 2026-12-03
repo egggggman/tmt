@@ -14,6 +14,8 @@ Mutants the Gathering is an independent, non-commercial fan project. It is not a
 
 ## Start here
 
+**Current operational handoff:** [AGENTS.md](AGENTS.md), [HANDOFF.md](HANDOFF.md), and [HQ Current State](docs/hq/CURRENT_STATE.md). Older narrative status below is historical where superseded; verify recent accepted decisions and exact draft PR heads before acting.
+
 If you are new to the project, read these in order:
 
 1. [Outsider Continuity Guide](docs/OUTSIDER_CONTINUITY.md) — the ten-minute orientation to the complete project.
