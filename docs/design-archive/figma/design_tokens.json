@@ -1,0 +1,108 @@
+{
+  "$schema_note": "W3C Design Tokens Community Group format ($value/$type). Captured 2026-12-12 from Figma variables in GUI Design HQ & Roadmap (qToGMEZKe2X74Yu6ba0eJ7) via the Figma connection, and cross-checked against src/deckdaemon_viewer/gui.py on main (ee9bafed).",
+  "$status": "Colour and radius tokens: accepted with v0.3 (identical in Figma and code). Typography, spacing and layout groups: v0.4 visual design accepted as engineering reference (HQ, Issue #447, 2026-12-01); implementation authorized only through separately scoped directives; complete v0.4 implementation, packaging and release not approved. See STATUS_REGISTER.md.",
+  "color": {
+    "surface": {
+      "window": {"$type": "color", "$value": "#0b151a", "$extensions": {"figma": "surface/window", "code": "_INK"}},
+      "panel": {"$type": "color", "$value": "#16262d", "$extensions": {"figma": "surface/panel", "code": "_PANEL"}},
+      "raised": {"$type": "color", "$value": "#20343b", "$extensions": {"figma": "surface/raised", "code": "_RAISED"}},
+      "paper": {"$type": "color", "$value": "#f4efcf", "$extensions": {"figma": "surface/paper", "code": "_PAPER"}}
+    },
+    "ink": {
+      "deep": {"$type": "color", "$value": "#0b151a", "$extensions": {"figma": "ink/deep", "code": "_INK"}}
+    },
+    "text": {
+      "primary": {"$type": "color", "$value": "#f8f7ea", "$extensions": {"figma": "text/primary", "code": "_PRIMARY"}},
+      "secondary": {"$type": "color", "$value": "#a9c0be", "$extensions": {"figma": "text/secondary", "code": "_SECONDARY"}}
+    },
+    "accent": {
+      "ooze": {"$type": "color", "$value": "#9be543", "$extensions": {"figma": "accent/ooze", "code": "_OOZE"}},
+      "teal": {"$type": "color", "$value": "#67d7bc", "$extensions": {"figma": "accent/teal", "code": "_TEAL"}}
+    },
+    "status": {
+      "warning": {"$type": "color", "$value": "#f6cc54", "$extensions": {"figma": "status/warning", "code": "_WARNING"}},
+      "rejected": {"$type": "color", "$value": "#ff765f", "$extensions": {"figma": "status/rejected", "figma_value": "#d85c4a", "figma_alias_of": "danger/red", "code": "_REJECTED", "note": "Discrepancy (corrected 2026-12-12 from the native .fig): Figma's status/rejected resolves to #d85c4a; the app on main uses #ff765f. $value is the shipped code value. HQ decision open; see V0_3_VS_V0_4_REVIEW.md, discrepancy 9."}}
+    },
+    "code_only": {
+      "border": {"$type": "color", "$value": "#294047", "$extensions": {"figma": null, "code": "highlightbackground literal in gui.py"}},
+      "text_selection": {"$type": "color", "$value": "#c7d879", "$extensions": {"figma": null, "code": "selectbackground literal in gui.py"}}
+    }
+  },
+  "figma_primitives_v0_1": {
+    "$description": "Primitive collection DECKDAEMON / primitive v0.1 in GUI Design HQ & Roadmap, read from the native .fig on 2026-12-12. The semantic colour tokens above alias these.",
+    "ink/deep": {"$type": "color", "$value": "#0b151a", "$extensions": {"figma": "ink/deep"}},
+    "ink/surface": {"$type": "color", "$value": "#16262d", "$extensions": {"figma": "ink/surface"}},
+    "ink/surface-raised": {"$type": "color", "$value": "#20343b", "$extensions": {"figma": "ink/surface-raised"}},
+    "paper/cream": {"$type": "color", "$value": "#f4efcf", "$extensions": {"figma": "paper/cream"}},
+    "text/white": {"$type": "color", "$value": "#f8f7ea", "$extensions": {"figma": "text/white"}},
+    "text/muted": {"$type": "color", "$value": "#a9c0be", "$extensions": {"figma": "text/muted"}},
+    "ooze/green": {"$type": "color", "$value": "#9be543", "$extensions": {"figma": "ooze/green"}},
+    "warning/yellow": {"$type": "color", "$value": "#f6cc54", "$extensions": {"figma": "warning/yellow"}},
+    "danger/red": {"$type": "color", "$value": "#d85c4a", "$extensions": {"figma": "danger/red"}},
+    "accent/teal": {"$type": "color", "$value": "#67d7bc", "$extensions": {"figma": "accent/teal"}},
+    "space/12": {"$type": "dimension", "$value": "12px", "$extensions": {"figma": "space/12"}},
+    "radius/12": {"$type": "dimension", "$value": "12px", "$extensions": {"figma": "radius/12"}}
+  },
+  "deckdaemon_v0_1_standalone": {
+    "$description": "Superseded palette of the standalone file DECKDAEMON Visual Concept v0.1 (HQ Review). Historical reference only; not used by the app.",
+    "primitive": {
+      "ink": {"$type": "color", "$value": "#101a18", "$extensions": {"figma": "ink"}},
+      "cream": {"$type": "color", "$value": "#f3ead4", "$extensions": {"figma": "cream"}},
+      "mutant-green": {"$type": "color", "$value": "#3adb79", "$extensions": {"figma": "mutant-green"}},
+      "forest": {"$type": "color", "$value": "#183b30", "$extensions": {"figma": "forest"}},
+      "teal": {"$type": "color", "$value": "#51c7cc", "$extensions": {"figma": "teal"}},
+      "yellow": {"$type": "color", "$value": "#f7d656", "$extensions": {"figma": "yellow"}},
+      "red": {"$type": "color", "$value": "#f16f6d", "$extensions": {"figma": "red"}},
+      "muted": {"$type": "color", "$value": "#a5b3a4", "$extensions": {"figma": "muted"}}
+    },
+    "semantic": {
+      "surface/app": {"$type": "color", "$value": "{deckdaemon_v0_1_standalone.primitive.ink}", "$extensions": {"figma": "surface/app"}},
+      "surface/panel": {"$type": "color", "$value": "{deckdaemon_v0_1_standalone.primitive.forest}", "$extensions": {"figma": "surface/panel"}},
+      "text/primary": {"$type": "color", "$value": "{deckdaemon_v0_1_standalone.primitive.cream}", "$extensions": {"figma": "text/primary"}},
+      "accent/active": {"$type": "color", "$value": "{deckdaemon_v0_1_standalone.primitive.mutant-green}", "$extensions": {"figma": "accent/active"}},
+      "status/unverified": {"$type": "color", "$value": "{deckdaemon_v0_1_standalone.primitive.yellow}", "$extensions": {"figma": "status/unverified"}}
+    }
+  },
+  "radius": {
+    "12": {"$type": "dimension", "$value": "12px", "$extensions": {"figma": "radius/12"}}
+  },
+  "font": {
+    "family": {
+      "ui": {"$type": "fontFamily", "$value": ["Inter", "Segoe UI"], "$extensions": {"note": "Figma uses Inter; the Windows app on main uses Segoe UI. Font choice is an open decision."}},
+      "mono": {"$type": "fontFamily", "$value": ["Roboto Mono", "Consolas"], "$extensions": {"note": "Figma uses Roboto Mono; the app uses Consolas."}}
+    },
+    "v0_4_roles": {
+      "brand_heading": {"compact": {"weight": 700, "size": 22}, "standard": {"weight": 700, "size": 26}, "full": {"weight": 700, "size": 26}},
+      "character_name": {"compact": {"weight": 700, "size": 28}, "standard": {"weight": 700, "size": 32}, "full": {"weight": 700, "size": 36}},
+      "roster_name": {"weight": 700, "size": 12},
+      "roster_descriptor": {"weight": 400, "size": 10},
+      "section_title": {"weight": 700, "size_min": 12, "size_max": 14},
+      "provenance_value": {"weight": 400, "size": 12, "behavior": "wrap and grow"},
+      "supporting_trust_text": {"weight": 400, "size_min": 11, "size_max": 13},
+      "evidence_source": {"family": "mono", "compact": {"size": 12, "line_height": 19}, "standard": {"size": 14, "line_height": 22}, "full": {"size": 14, "line_height": 22}}
+    }
+  },
+  "spacing": {
+    "rhythm": {"$type": "dimension", "$value": [4, 8, 12, 16, 24], "$extensions": {"unit": "DIP"}},
+    "panel_padding": {"min": 12, "max": 16},
+    "focus_outline": {"width": 2, "color": "accent.teal", "alignment": "outside"}
+  },
+  "layout_v0_4": {
+    "unit": "DIP (logical client area, excluding Windows title bar and borders)",
+    "sizes": {
+      "compact":  {"client": [1100, 720], "outer_margin": 16, "masthead": 72, "masthead_gap": 16, "body_y": 104, "body_height": 568, "navigator_width": 308, "nav_inspector_gap": 16, "inspector_width": 744,  "dossier_height": 144, "artwork_column": 128, "portrait_diameter": 96,  "dossier_provenance_gap": 12, "provenance_height": 148, "provenance_reader_gap": 12, "reader_height": 252, "reader_viewport": 158, "status_bar": 24, "roster_row_gap": 2, "roster_content": 418, "roster_viewport": 418, "baseline_top": 500, "baseline_clearance": 18},
+      "standard": {"client": [1320, 820], "outer_margin": 16, "masthead": 72, "masthead_gap": 16, "body_y": 104, "body_height": 668, "navigator_width": 308, "nav_inspector_gap": 16, "inspector_width": 964,  "dossier_height": 172, "artwork_column": 156, "portrait_diameter": 124, "dossier_provenance_gap": 12, "provenance_height": 156, "provenance_reader_gap": 12, "reader_height": 316, "reader_viewport": 222, "status_bar": 24, "roster_row_gap": 4, "roster_content": 436, "roster_viewport": 448, "baseline_top": 524, "baseline_clearance": 12},
+      "full":     {"client": [1440, 987], "outer_margin": 24, "masthead": 72, "masthead_gap": 16, "body_y": 112, "body_height": 819, "navigator_width": 308, "nav_inspector_gap": 16, "inspector_width": 1068, "dossier_height": 208, "artwork_column": 192, "portrait_diameter": 160, "dossier_provenance_gap": 12, "provenance_height": 156, "provenance_reader_gap": 12, "reader_height": 431, "reader_viewport": 337, "status_bar": 24, "roster_row_gap": 8, "roster_content": 472, "roster_viewport": 599, "baseline_top": 675, "baseline_clearance": 12}
+    },
+    "roster": {"navigator_inset": 12, "roster_top": 64, "row": [284, 40], "row_portrait": [34, 34], "row_portrait_origin": [244, 3], "row_text_x": 28, "baseline_control": [284, 56]},
+    "breakpoints": {"full": {"min_width": 1400, "min_height": 900}, "standard": {"min_width": 1200, "min_height": 800}, "compact": "otherwise"},
+    "fallbacks": {
+      "drawer_below_width": 1000, "drawer_width": 308, "drawer_button_label": "Characters / 10",
+      "details_scroll_below_height": 650, "min_reader_viewport": 160,
+      "tiny_733x480": {"masthead": 48, "margin": 12, "nav_row": 32, "footer": 24, "min_reader_viewport": 160},
+      "provenance_stack_below_width": 620
+    },
+    "dpi": {"per_monitor_awareness": true, "shrink_fonts_for_scaling": false}
+  },
+  "window_v0_3_app": {"geometry": [1320, 820], "minsize": [980, 650], "source": "src/deckdaemon_viewer/gui.py on main"}
+}

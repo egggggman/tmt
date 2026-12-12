@@ -1,0 +1,153 @@
+{
+ "$note": "W3C design-token style export of Figma variables from Field Guide 0.3.fig. 'Underground Press — Provisional' is archive material only.",
+ "Field Guide Tokens": {
+  "color": {
+   "cream": {
+    "$type": "color",
+    "$value": "#fff3d0",
+    "$extensions": {
+     "figma_variable_id": "1:20"
+    }
+   },
+   "ink": {
+    "$type": "color",
+    "$value": "#151515",
+    "$extensions": {
+     "figma_variable_id": "1:21"
+    }
+   },
+   "mutagen-green": {
+    "$type": "color",
+    "$value": "#6ed32f",
+    "$extensions": {
+     "figma_variable_id": "1:22"
+    }
+   },
+   "sewer-green": {
+    "$type": "color",
+    "$value": "#173a29",
+    "$extensions": {
+     "figma_variable_id": "1:23"
+    }
+   },
+   "comic-red": {
+    "$type": "color",
+    "$value": "#e83c2e",
+    "$extensions": {
+     "figma_variable_id": "1:24"
+    }
+   },
+   "blue": {
+    "$type": "color",
+    "$value": "#2688d8",
+    "$extensions": {
+     "figma_variable_id": "1:25"
+    }
+   },
+   "purple": {
+    "$type": "color",
+    "$value": "#7242aa",
+    "$extensions": {
+     "figma_variable_id": "1:26"
+    }
+   },
+   "orange": {
+    "$type": "color",
+    "$value": "#f38a27",
+    "$extensions": {
+     "figma_variable_id": "1:27"
+    }
+   },
+   "yellow": {
+    "$type": "color",
+    "$value": "#ffd63d",
+    "$extensions": {
+     "figma_variable_id": "1:28"
+    }
+   },
+   "white": {
+    "$type": "color",
+    "$value": "#ffffff",
+    "$extensions": {
+     "figma_variable_id": "1:29"
+    }
+   }
+  },
+  "radius": {
+   "8": {
+    "$type": "number",
+    "$value": 8.0,
+    "$extensions": {
+     "figma_variable_id": "1:30"
+    }
+   },
+   "12": {
+    "$type": "number",
+    "$value": 12.0,
+    "$extensions": {
+     "figma_variable_id": "1:31"
+    }
+   }
+  }
+ },
+ "Underground Press — Provisional": {
+  "Stock": {
+   "$type": "color",
+   "$value": "#f3ead8",
+   "$extensions": {
+    "figma_variable_id": "69:489"
+   }
+  },
+  "Proof": {
+   "$type": "color",
+   "$value": "#fbf6eb",
+   "$extensions": {
+    "figma_variable_id": "69:490"
+   }
+  },
+  "Rule": {
+   "$type": "color",
+   "$value": "#afa28c",
+   "$extensions": {
+    "figma_variable_id": "69:491"
+   }
+  },
+  "Space": {
+   "4": {
+    "$type": "number",
+    "$value": 4.0,
+    "$extensions": {
+     "figma_variable_id": "69:492"
+    }
+   },
+   "8": {
+    "$type": "number",
+    "$value": 8.0,
+    "$extensions": {
+     "figma_variable_id": "69:493"
+    }
+   },
+   "12": {
+    "$type": "number",
+    "$value": 12.0,
+    "$extensions": {
+     "figma_variable_id": "69:494"
+    }
+   },
+   "24": {
+    "$type": "number",
+    "$value": 24.0,
+    "$extensions": {
+     "figma_variable_id": "69:495"
+    }
+   },
+   "36": {
+    "$type": "number",
+    "$value": 36.0,
+    "$extensions": {
+     "figma_variable_id": "69:496"
+    }
+   }
+  }
+ }
+}

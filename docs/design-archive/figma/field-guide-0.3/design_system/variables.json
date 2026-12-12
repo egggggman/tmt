@@ -1,0 +1,258 @@
+{
+ "collections": [
+  {
+   "id": "1:19",
+   "name": "Field Guide Tokens"
+  },
+  {
+   "id": "69:488",
+   "name": "Underground Press — Provisional"
+  }
+ ],
+ "variables": [
+  {
+   "id": "1:20",
+   "collection": "Field Guide Tokens",
+   "name": "color/cream",
+   "type": "COLOR",
+   "values_by_mode": {
+    "Value": "#fff3d0"
+   },
+   "scopes": [
+    "FRAME_FILL",
+    "SHAPE_FILL"
+   ]
+  },
+  {
+   "id": "1:21",
+   "collection": "Field Guide Tokens",
+   "name": "color/ink",
+   "type": "COLOR",
+   "values_by_mode": {
+    "Value": "#151515"
+   },
+   "scopes": [
+    "FRAME_FILL",
+    "SHAPE_FILL",
+    "TEXT_FILL",
+    "STROKE"
+   ]
+  },
+  {
+   "id": "1:22",
+   "collection": "Field Guide Tokens",
+   "name": "color/mutagen-green",
+   "type": "COLOR",
+   "values_by_mode": {
+    "Value": "#6ed32f"
+   },
+   "scopes": [
+    "FRAME_FILL",
+    "SHAPE_FILL",
+    "TEXT_FILL"
+   ]
+  },
+  {
+   "id": "1:23",
+   "collection": "Field Guide Tokens",
+   "name": "color/sewer-green",
+   "type": "COLOR",
+   "values_by_mode": {
+    "Value": "#173a29"
+   },
+   "scopes": [
+    "FRAME_FILL",
+    "SHAPE_FILL",
+    "TEXT_FILL"
+   ]
+  },
+  {
+   "id": "1:24",
+   "collection": "Field Guide Tokens",
+   "name": "color/comic-red",
+   "type": "COLOR",
+   "values_by_mode": {
+    "Value": "#e83c2e"
+   },
+   "scopes": [
+    "FRAME_FILL",
+    "SHAPE_FILL",
+    "TEXT_FILL"
+   ]
+  },
+  {
+   "id": "1:25",
+   "collection": "Field Guide Tokens",
+   "name": "color/blue",
+   "type": "COLOR",
+   "values_by_mode": {
+    "Value": "#2688d8"
+   },
+   "scopes": [
+    "FRAME_FILL",
+    "SHAPE_FILL",
+    "TEXT_FILL"
+   ]
+  },
+  {
+   "id": "1:26",
+   "collection": "Field Guide Tokens",
+   "name": "color/purple",
+   "type": "COLOR",
+   "values_by_mode": {
+    "Value": "#7242aa"
+   },
+   "scopes": [
+    "FRAME_FILL",
+    "SHAPE_FILL",
+    "TEXT_FILL"
+   ]
+  },
+  {
+   "id": "1:27",
+   "collection": "Field Guide Tokens",
+   "name": "color/orange",
+   "type": "COLOR",
+   "values_by_mode": {
+    "Value": "#f38a27"
+   },
+   "scopes": [
+    "FRAME_FILL",
+    "SHAPE_FILL",
+    "TEXT_FILL"
+   ]
+  },
+  {
+   "id": "1:28",
+   "collection": "Field Guide Tokens",
+   "name": "color/yellow",
+   "type": "COLOR",
+   "values_by_mode": {
+    "Value": "#ffd63d"
+   },
+   "scopes": [
+    "FRAME_FILL",
+    "SHAPE_FILL",
+    "TEXT_FILL"
+   ]
+  },
+  {
+   "id": "1:29",
+   "collection": "Field Guide Tokens",
+   "name": "color/white",
+   "type": "COLOR",
+   "values_by_mode": {
+    "Value": "#ffffff"
+   },
+   "scopes": [
+    "FRAME_FILL",
+    "SHAPE_FILL",
+    "TEXT_FILL"
+   ]
+  },
+  {
+   "id": "1:30",
+   "collection": "Field Guide Tokens",
+   "name": "radius/8",
+   "type": "FLOAT",
+   "values_by_mode": {
+    "Value": 8.0
+   },
+   "scopes": [
+    "CORNER_RADIUS"
+   ]
+  },
+  {
+   "id": "1:31",
+   "collection": "Field Guide Tokens",
+   "name": "radius/12",
+   "type": "FLOAT",
+   "values_by_mode": {
+    "Value": 12.0
+   },
+   "scopes": [
+    "CORNER_RADIUS"
+   ]
+  },
+  {
+   "id": "69:489",
+   "collection": "Underground Press — Provisional",
+   "name": "Stock",
+   "type": "COLOR",
+   "values_by_mode": {
+    "Mode 1": "#f3ead8"
+   },
+   "scopes": []
+  },
+  {
+   "id": "69:490",
+   "collection": "Underground Press — Provisional",
+   "name": "Proof",
+   "type": "COLOR",
+   "values_by_mode": {
+    "Mode 1": "#fbf6eb"
+   },
+   "scopes": []
+  },
+  {
+   "id": "69:491",
+   "collection": "Underground Press — Provisional",
+   "name": "Rule",
+   "type": "COLOR",
+   "values_by_mode": {
+    "Mode 1": "#afa28c"
+   },
+   "scopes": []
+  },
+  {
+   "id": "69:492",
+   "collection": "Underground Press — Provisional",
+   "name": "Space/4",
+   "type": "FLOAT",
+   "values_by_mode": {
+    "Mode 1": 4.0
+   },
+   "scopes": []
+  },
+  {
+   "id": "69:493",
+   "collection": "Underground Press — Provisional",
+   "name": "Space/8",
+   "type": "FLOAT",
+   "values_by_mode": {
+    "Mode 1": 8.0
+   },
+   "scopes": []
+  },
+  {
+   "id": "69:494",
+   "collection": "Underground Press — Provisional",
+   "name": "Space/12",
+   "type": "FLOAT",
+   "values_by_mode": {
+    "Mode 1": 12.0
+   },
+   "scopes": []
+  },
+  {
+   "id": "69:495",
+   "collection": "Underground Press — Provisional",
+   "name": "Space/24",
+   "type": "FLOAT",
+   "values_by_mode": {
+    "Mode 1": 24.0
+   },
+   "scopes": []
+  },
+  {
+   "id": "69:496",
+   "collection": "Underground Press — Provisional",
+   "name": "Space/36",
+   "type": "FLOAT",
+   "values_by_mode": {
+    "Mode 1": 36.0
+   },
+   "scopes": []
+  }
+ ]
+}

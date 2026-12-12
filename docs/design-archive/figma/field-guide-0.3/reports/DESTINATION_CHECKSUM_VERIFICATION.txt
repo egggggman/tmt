@@ -1,0 +1,12 @@
+Destination checksum verification
+=================================
+
+Stage 1: staging copies vs scratch/original sources: 44 files compared, 0 mismatches
+Stage 2: SHA256SUMS.txt written with 79 entries
+Stage 3: copied 80 files to C:\projects\tmt-figma-archive\2026-12\field-guide-0.3-recovery
+Stage 4: destination vs source SHA-256: 80 match, 0 mismatch, 0 missing, 0 unexpected
+         bytes source 121,764,414 / destination 121,764,414
+         destination original .fig == source original .fig: True
+         sha256sum -c SHA256SUMS.txt at destination: all OK
+Verified at 2026-12-11T21:20:25 (local). Temporary copies left in place.
+RESULT: PASS

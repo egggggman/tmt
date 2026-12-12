@@ -1,0 +1,91 @@
+<canvas id="0:1" name="Page 1" x="0" y="0" width="0" height="0">
+  <symbol id="1:17" name="DD / Deck selector tile" x="0" y="0" width="208" height="64" />
+  <frame id="1:21" name="DECKDAEMON / Main desktop / 1440 × 900" x="0" y="0" width="1440" height="900">
+    <rounded-rectangle id="1:22" name="Title bar" x="0" y="0" width="1440" height="74" />
+    <text id="1:23" name="DECKDAEMON" x="28" y="17" width="204" height="34" />
+    <text id="1:24" name="INSPECTION ONLY  /  NO GAMEPLAY" x="285" y="29" width="214" height="15" />
+    <rounded-rectangle id="1:25" name="Source status" x="1104" y="21" width="308" height="34" />
+    <text id="1:26" name="LOCAL SNAPSHOT • UNVERIFIED" x="1120" y="30" width="194" height="15" />
+    <text id="1:27" name="PRESERVED DECK LIBRARY" x="27" y="96" width="202" height="18" />
+    <text id="1:28" name="10 fixed Prototype 0.1 sources" x="27" y="122" width="170" height="15" />
+    <rounded-rectangle id="1:29" name="left rail" x="20" y="147" width="454" height="667" />
+    <rounded-rectangle id="1:30" name="main details" x="492" y="93" width="925" height="410" />
+    <rounded-rectangle id="1:31" name="historical evidence" x="492" y="519" width="925" height="295" />
+    <text id="1:32" name="LEONARDO" x="735" y="122" width="191" height="41" />
+    <text id="1:33" name="The Balance  /  Preserved Prototype 0.1" x="735" y="169" width="279" height="18" />
+    <rounded-rectangle id="1:34" name="Character portrait — reserved for accepted artwork" x="519" y="118" width="190" height="246" />
+    <text id="1:35" name="APPROVED" x="570" y="210" width="83" height="18" />
+    <text id="1:36" name="ARTWORK SLOT" x="545" y="236" width="121" height="18" />
+    <text id="1:37" name="READ-ONLY DECK INSPECTION" x="735" y="222" width="200" height="16" />
+    <text id="1:38" name="Source: allowlisted Prototype 0.1 deck text" x="735" y="251" width="281" height="17" />
+    <text id="1:39" name="Path: supplied snapshot root / fixed deck source" x="735" y="283" width="298" height="16" />
+    <text id="1:40" name="Observed SHA-256: displayed when read" x="735" y="313" width="254" height="16" />
+    <text id="1:41" name="Provenance: local file • not independently pinned" x="735" y="345" width="302" height="16" />
+    <rounded-rectangle id="1:42" name="trust banner" x="519" y="388" width="870" height="91" />
+    <text id="1:43" name="UNVERIFIED LOCAL SNAPSHOT" x="540" y="405" width="278" height="22" />
+    <text id="1:44" name="Inspection does not establish historical authenticity or engine accuracy." x="540" y="437" width="406" height="15" />
+    <text id="1:45" name="HISTORICAL RECORDS" x="518" y="541" width="213" height="23" />
+    <text id="1:46" name="Baseline 005  /  Frozen historical reference — not new calibration" x="518" y="577" width="400" height="16" />
+    <rounded-rectangle id="1:47" name="baseline button" x="518" y="613" width="241" height="45" />
+    <text id="1:48" name="Historical Baseline 005" x="537" y="627" width="148" height="16" />
+    <text id="1:49" name="Evidence panel: inert text • scrollable • no import, execution or edit actions" x="518" y="686" width="462" height="16" />
+    <rounded-rectangle id="1:50" name="evidence content" x="518" y="716" width="870" height="77" />
+    <text id="1:51" name="Classification  •  Source path  •  Provenance  •  Observed digest" x="536" y="738" width="366" height="15" />
+    <rounded-rectangle id="1:52" name="footer" x="0" y="830" width="1440" height="70" />
+    <text id="1:53" name="SOURCE: explicit local snapshot root" x="26" y="854" width="208" height="15" />
+    <text id="1:54" name="DECKDAEMON  /  VISUAL CONCEPT v0.1  /  HQ REVIEW" x="1003" y="854" width="294" height="13" />
+    <instance id="1:55" name="Deck selector / Leonardo" x="30" y="162" width="208" height="64" />
+    <text id="1:59" name="01" x="39" y="236" width="13" height="13" />
+    <instance id="1:60" name="Deck selector / Raphael" x="250" y="162" width="208" height="64" />
+    <text id="1:64" name="02" x="259" y="236" width="15" height="13" />
+    <instance id="1:65" name="Deck selector / Donatello" x="30" y="290" width="208" height="64" />
+    <text id="1:69" name="03" x="39" y="364" width="15" height="13" />
+    <instance id="1:70" name="Deck selector / Michelangelo" x="250" y="290" width="208" height="64" />
+    <text id="1:74" name="04" x="259" y="364" width="16" height="13" />
+    <instance id="1:75" name="Deck selector / Splinter" x="30" y="418" width="208" height="64" />
+    <text id="1:79" name="05" x="39" y="492" width="15" height="13" />
+    <instance id="1:80" name="Deck selector / April O’Neil" x="250" y="418" width="208" height="64" />
+    <text id="1:84" name="06" x="259" y="492" width="15" height="13" />
+    <instance id="1:85" name="Deck selector / Casey Jones" x="30" y="546" width="208" height="64" />
+    <text id="1:89" name="07" x="39" y="620" width="14" height="13" />
+    <instance id="1:90" name="Deck selector / Shredder" x="250" y="546" width="208" height="64" />
+    <text id="1:94" name="08" x="259" y="620" width="15" height="13" />
+    <instance id="1:95" name="Deck selector / Krang" x="30" y="674" width="208" height="64" />
+    <text id="1:99" name="09" x="39" y="748" width="15" height="13" />
+    <instance id="1:100" name="Deck selector / Bebop &amp; Rocksteady" x="250" y="674" width="208" height="64" />
+    <text id="1:104" name="10" x="259" y="748" width="13" height="13" />
+  </frame>
+  <frame id="1:105" name="DECKDAEMON / Compact desktop / 1024 × 768" x="1500" y="0" width="1024" height="768">
+    <rounded-rectangle id="1:106" name="bar" x="0" y="0" width="1024" height="68" />
+    <text id="1:107" name="DECKDAEMON" x="24" y="18" width="167" height="28" />
+    <text id="1:108" name="INSPECTION ONLY" x="720" y="27" width="110" height="15" />
+    <rounded-rectangle id="1:109" name="rail" x="16" y="84" width="300" height="630" />
+    <rounded-rectangle id="1:110" name="detail" x="332" y="84" width="676" height="326" />
+    <rounded-rectangle id="1:111" name="evidence" x="332" y="426" width="676" height="288" />
+    <text id="1:112" name="TEN PRESERVED DECKS" x="30" y="98" width="166" height="17" />
+    <text id="1:113" name="SELECTED DECK" x="357" y="109" width="181" height="27" />
+    <text id="1:114" name="Portrait / provenance / source data" x="357" y="166" width="248" height="18" />
+    <text id="1:115" name="UNVERIFIED LOCAL SNAPSHOT" x="357" y="233" width="247" height="19" />
+    <text id="1:116" name="HISTORICAL BASELINE 005" x="357" y="447" width="242" height="22" />
+    <text id="1:117" name="Read-only evidence • bounded snapshot root" x="357" y="493" width="302" height="17" />
+    <text id="1:118" name="1.  Leonardo" x="32" y="138" width="75" height="16" />
+    <text id="1:119" name="2.  Raphael" x="32" y="191" width="68" height="16" />
+    <text id="1:120" name="3.  Donatello" x="32" y="244" width="78" height="16" />
+    <text id="1:121" name="4.  Michelangelo" x="32" y="297" width="101" height="16" />
+    <text id="1:122" name="5.  Splinter" x="32" y="350" width="66" height="16" />
+    <text id="1:123" name="6.  April O’Neil" x="32" y="403" width="86" height="16" />
+    <text id="1:124" name="7.  Casey Jones" x="32" y="456" width="96" height="16" />
+    <text id="1:125" name="8.  Shredder" x="32" y="509" width="76" height="16" />
+    <text id="1:126" name="9.  Krang" x="32" y="562" width="55" height="16" />
+    <text id="1:127" name="10.  Bebop &amp; Rocksteady" x="32" y="615" width="153" height="16" />
+  </frame>
+  <frame id="1:128" name="SPEC / Design handoff notes" x="0" y="970" width="1440" height="360">
+    <text id="1:129" name="DECKDAEMON  /  IMPLEMENTATION HANDOFF" x="30" y="25" width="568" height="30" />
+    <text id="1:130" name="1  Preserve Gate B: only ten Prototype 0.1 choices and historical Baseline 005." x="30" y="86" width="623" height="21" />
+    <text id="1:131" name="2  All content is read-only; no edit, gameplay, file browser, network or diagnostic execution." x="30" y="126" width="732" height="21" />
+    <text id="1:132" name="3  Show UNVERIFIED unless checked against independently supplied digest." x="30" y="166" width="614" height="21" />
+    <text id="1:133" name="4  Error state: REJECTED — EVIDENCE NOT VERIFIED; never fabricate fallback records." x="30" y="206" width="699" height="21" />
+    <text id="1:134" name="5  Replace labeled portrait slots only with approved project portraits." x="30" y="246" width="552" height="21" />
+    <text id="1:135" name="6  Responsive target: 1440×900 spacious / 1024×768 compact; scroll evidence." x="30" y="286" width="641" height="21" />
+  </frame>
+</canvas>

@@ -1,0 +1,2730 @@
+{
+"schema": "tmt-figma-native-layers/1",
+"file": "Mutants the Gathering — DECKDAEMON Visual Concept v0.1 (HQ Review)",
+"source": "decoded from a local native .fig copy (canvas.fig, fig-kiwi v106)",
+"note": "Vector geometry blobs and image bytes are not included. Image fills are identified by SHA-1, the name Figma gives the image inside the .fig.",
+"variables": [
+{
+"id": "1:3",
+"name": "ink",
+"type": "COLOR",
+"aliasOf": null,
+"value": "#101a18",
+"scopes": []
+},
+{
+"id": "1:4",
+"name": "cream",
+"type": "COLOR",
+"aliasOf": null,
+"value": "#f3ead4",
+"scopes": []
+},
+{
+"id": "1:5",
+"name": "mutant-green",
+"type": "COLOR",
+"aliasOf": null,
+"value": "#3adb79",
+"scopes": []
+},
+{
+"id": "1:6",
+"name": "forest",
+"type": "COLOR",
+"aliasOf": null,
+"value": "#183b30",
+"scopes": []
+},
+{
+"id": "1:7",
+"name": "teal",
+"type": "COLOR",
+"aliasOf": null,
+"value": "#51c7cc",
+"scopes": []
+},
+{
+"id": "1:8",
+"name": "yellow",
+"type": "COLOR",
+"aliasOf": null,
+"value": "#f7d656",
+"scopes": []
+},
+{
+"id": "1:9",
+"name": "red",
+"type": "COLOR",
+"aliasOf": null,
+"value": "#f16f6d",
+"scopes": []
+},
+{
+"id": "1:10",
+"name": "muted",
+"type": "COLOR",
+"aliasOf": null,
+"value": "#a5b3a4",
+"scopes": []
+},
+{
+"id": "1:12",
+"name": "surface/app",
+"type": "COLOR",
+"aliasOf": "ink",
+"value": "#101a18",
+"scopes": [
+"FRAME_FILL",
+"SHAPE_FILL"
+]
+},
+{
+"id": "1:13",
+"name": "surface/panel",
+"type": "COLOR",
+"aliasOf": "forest",
+"value": "#183b30",
+"scopes": [
+"FRAME_FILL",
+"SHAPE_FILL"
+]
+},
+{
+"id": "1:14",
+"name": "text/primary",
+"type": "COLOR",
+"aliasOf": "cream",
+"value": "#f3ead4",
+"scopes": [
+"TEXT_FILL"
+]
+},
+{
+"id": "1:15",
+"name": "accent/active",
+"type": "COLOR",
+"aliasOf": "mutant-green",
+"value": "#3adb79",
+"scopes": [
+"FRAME_FILL",
+"TEXT_FILL"
+]
+},
+{
+"id": "1:16",
+"name": "status/unverified",
+"type": "COLOR",
+"aliasOf": "yellow",
+"value": "#f7d656",
+"scopes": [
+"FRAME_FILL",
+"TEXT_FILL"
+]
+}
+],
+"layers": [
+{
+"id": "0:0",
+"parent": null,
+"order": null,
+"type": "DOCUMENT",
+"name": "Document"
+},
+{
+"id": "0:1",
+"parent": "0:0",
+"order": "!",
+"type": "CANVAS",
+"name": "Page 1"
+},
+{
+"id": "0:2",
+"parent": "0:0",
+"order": "~",
+"type": "CANVAS",
+"name": "Internal Only Canvas",
+"visible": false
+},
+{
+"id": "1:2",
+"parent": "0:2",
+"order": "!",
+"type": "VARIABLE_SET",
+"name": "DD / Primitive colors"
+},
+{
+"id": "1:11",
+"parent": "0:2",
+"order": "*",
+"type": "VARIABLE_SET",
+"name": "DD / Semantic"
+},
+{
+"id": "1:17",
+"parent": "0:1",
+"order": "!",
+"type": "SYMBOL",
+"name": "DD / Deck selector tile",
+"x": 0.0,
+"y": 0.0,
+"w": 208.0,
+"h": 64.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#183b30",
+"variable": "surface/panel"
+}
+],
+"radius": 9.0,
+"propertyDefs": [
+{
+"id": "1:0",
+"name": "Deck name",
+"type": "TEXT",
+"default": "DECK NAME"
+}
+],
+"hasVectorGeometry": true
+},
+{
+"id": "1:18",
+"parent": "1:17",
+"order": "$",
+"type": "ROUNDED_RECTANGLE",
+"name": "Portrait slot (replace with approved art)",
+"x": 8.0,
+"y": 8.0,
+"w": 46.0,
+"h": 48.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#101a18",
+"variable": "ink"
+}
+],
+"radius": 6.0,
+"hasVectorGeometry": true
+},
+{
+"id": "1:19",
+"parent": "1:17",
+"order": "%",
+"type": "TEXT",
+"name": "Deck name",
+"x": 65.0,
+"y": 14.0,
+"w": 79.0,
+"h": 16.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#f3ead4",
+"variable": "text/primary"
+}
+],
+"text": "DECK NAME",
+"font": {
+"family": "Inter",
+"style": "Bold",
+"size": 13.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+},
+"propertyRefs": [
+{
+"field": "TEXT_DATA",
+"def": "1:0"
+}
+]
+},
+{
+"id": "1:20",
+"parent": "1:17",
+"order": "&",
+"type": "TEXT",
+"name": "Version",
+"x": 65.0,
+"y": 36.0,
+"w": 62.0,
+"h": 12.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#3adb79",
+"variable": "accent/active"
+}
+],
+"text": "Prototype 0.1",
+"font": {
+"family": "Inter",
+"style": "Regular",
+"size": 10.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:21",
+"parent": "0:1",
+"order": "\"",
+"type": "FRAME",
+"name": "DECKDAEMON / Main desktop / 1440 × 900",
+"x": 0.0,
+"y": 0.0,
+"w": 1440.0,
+"h": 900.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#101a18",
+"variable": "surface/app"
+}
+],
+"hasVectorGeometry": true
+},
+{
+"id": "1:22",
+"parent": "1:21",
+"order": "V",
+"type": "ROUNDED_RECTANGLE",
+"name": "Title bar",
+"x": 0.0,
+"y": 0.0,
+"w": 1440.0,
+"h": 74.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#183b30"
+}
+],
+"hasVectorGeometry": true
+},
+{
+"id": "1:23",
+"parent": "1:21",
+"order": "W",
+"type": "TEXT",
+"name": "DECKDAEMON",
+"x": 28.0,
+"y": 17.0,
+"w": 204.0,
+"h": 34.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#3adb79"
+}
+],
+"text": "DECKDAEMON",
+"font": {
+"family": "Inter",
+"style": "Bold",
+"size": 28.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:24",
+"parent": "1:21",
+"order": "X",
+"type": "TEXT",
+"name": "INSPECTION ONLY  /  NO GAMEPLAY",
+"x": 285.0,
+"y": 29.0,
+"w": 214.0,
+"h": 15.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#f7d656"
+}
+],
+"text": "INSPECTION ONLY  /  NO GAMEPLAY",
+"font": {
+"family": "Inter",
+"style": "Bold",
+"size": 12.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:25",
+"parent": "1:21",
+"order": "Y",
+"type": "ROUNDED_RECTANGLE",
+"name": "Source status",
+"x": 1104.0,
+"y": 21.0,
+"w": 308.0,
+"h": 34.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#10241e"
+}
+],
+"radius": 7.0,
+"hasVectorGeometry": true
+},
+{
+"id": "1:26",
+"parent": "1:21",
+"order": "Z",
+"type": "TEXT",
+"name": "LOCAL SNAPSHOT • UNVERIFIED",
+"x": 1120.0,
+"y": 30.0,
+"w": 194.0,
+"h": 15.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#f7d656"
+}
+],
+"text": "LOCAL SNAPSHOT • UNVERIFIED",
+"font": {
+"family": "Inter",
+"style": "Bold",
+"size": 12.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:27",
+"parent": "1:21",
+"order": "[",
+"type": "TEXT",
+"name": "PRESERVED DECK LIBRARY",
+"x": 27.0,
+"y": 96.0,
+"w": 202.0,
+"h": 18.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#3adb79"
+}
+],
+"text": "PRESERVED DECK LIBRARY",
+"font": {
+"family": "Inter",
+"style": "Bold",
+"size": 15.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:28",
+"parent": "1:21",
+"order": "\\",
+"type": "TEXT",
+"name": "10 fixed Prototype 0.1 sources",
+"x": 27.0,
+"y": 122.0,
+"w": 170.0,
+"h": 15.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#a5b3a4"
+}
+],
+"text": "10 fixed Prototype 0.1 sources",
+"font": {
+"family": "Inter",
+"style": "Regular",
+"size": 12.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:29",
+"parent": "1:21",
+"order": "]",
+"type": "ROUNDED_RECTANGLE",
+"name": "left rail",
+"x": 20.0,
+"y": 147.0,
+"w": 454.0,
+"h": 667.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#132822"
+}
+],
+"radius": 12.0,
+"hasVectorGeometry": true
+},
+{
+"id": "1:30",
+"parent": "1:21",
+"order": "^",
+"type": "ROUNDED_RECTANGLE",
+"name": "main details",
+"x": 492.0,
+"y": 93.0,
+"w": 925.0,
+"h": 410.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#183b30"
+}
+],
+"radius": 12.0,
+"hasVectorGeometry": true
+},
+{
+"id": "1:31",
+"parent": "1:21",
+"order": "_",
+"type": "ROUNDED_RECTANGLE",
+"name": "historical evidence",
+"x": 492.0,
+"y": 519.0,
+"w": 925.0,
+"h": 295.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#183b30"
+}
+],
+"radius": 12.0,
+"hasVectorGeometry": true
+},
+{
+"id": "1:32",
+"parent": "1:21",
+"order": "`",
+"type": "TEXT",
+"name": "LEONARDO",
+"x": 735.0,
+"y": 122.0,
+"w": 191.0,
+"h": 41.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#f3ead4"
+}
+],
+"text": "LEONARDO",
+"font": {
+"family": "Inter",
+"style": "Bold",
+"size": 34.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:33",
+"parent": "1:21",
+"order": "a",
+"type": "TEXT",
+"name": "The Balance  /  Preserved Prototype 0.1",
+"x": 735.0,
+"y": 169.0,
+"w": 279.0,
+"h": 18.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#51c7cc"
+}
+],
+"text": "The Balance  /  Preserved Prototype 0.1",
+"font": {
+"family": "Inter",
+"style": "Regular",
+"size": 15.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:34",
+"parent": "1:21",
+"order": "b",
+"type": "ROUNDED_RECTANGLE",
+"name": "Character portrait — reserved for accepted artwork",
+"x": 519.0,
+"y": 118.0,
+"w": 190.0,
+"h": 246.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#10241e"
+}
+],
+"radius": 10.0,
+"hasVectorGeometry": true
+},
+{
+"id": "1:35",
+"parent": "1:21",
+"order": "c",
+"type": "TEXT",
+"name": "APPROVED",
+"x": 570.0,
+"y": 210.0,
+"w": 83.0,
+"h": 18.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#51c7cc"
+}
+],
+"text": "APPROVED",
+"font": {
+"family": "Inter",
+"style": "Bold",
+"size": 15.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:36",
+"parent": "1:21",
+"order": "d",
+"type": "TEXT",
+"name": "ARTWORK SLOT",
+"x": 545.0,
+"y": 236.0,
+"w": 121.0,
+"h": 18.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#51c7cc"
+}
+],
+"text": "ARTWORK SLOT",
+"font": {
+"family": "Inter",
+"style": "Bold",
+"size": 15.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:37",
+"parent": "1:21",
+"order": "e",
+"type": "TEXT",
+"name": "READ-ONLY DECK INSPECTION",
+"x": 735.0,
+"y": 222.0,
+"w": 200.0,
+"h": 16.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#3adb79"
+}
+],
+"text": "READ-ONLY DECK INSPECTION",
+"font": {
+"family": "Inter",
+"style": "Bold",
+"size": 13.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:38",
+"parent": "1:21",
+"order": "f",
+"type": "TEXT",
+"name": "Source: allowlisted Prototype 0.1 deck text",
+"x": 735.0,
+"y": 251.0,
+"w": 281.0,
+"h": 17.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#f3ead4"
+}
+],
+"text": "Source: allowlisted Prototype 0.1 deck text",
+"font": {
+"family": "Inter",
+"style": "Regular",
+"size": 14.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:39",
+"parent": "1:21",
+"order": "g",
+"type": "TEXT",
+"name": "Path: supplied snapshot root / fixed deck source",
+"x": 735.0,
+"y": 283.0,
+"w": 298.0,
+"h": 16.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#a5b3a4"
+}
+],
+"text": "Path: supplied snapshot root / fixed deck source",
+"font": {
+"family": "Inter",
+"style": "Regular",
+"size": 13.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:40",
+"parent": "1:21",
+"order": "h",
+"type": "TEXT",
+"name": "Observed SHA-256: displayed when read",
+"x": 735.0,
+"y": 313.0,
+"w": 254.0,
+"h": 16.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#a5b3a4"
+}
+],
+"text": "Observed SHA-256: displayed when read",
+"font": {
+"family": "Inter",
+"style": "Regular",
+"size": 13.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:41",
+"parent": "1:21",
+"order": "i",
+"type": "TEXT",
+"name": "Provenance: local file • not independently pinned",
+"x": 735.0,
+"y": 345.0,
+"w": 302.0,
+"h": 16.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#f7d656"
+}
+],
+"text": "Provenance: local file • not independently pinned",
+"font": {
+"family": "Inter",
+"style": "Regular",
+"size": 13.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:42",
+"parent": "1:21",
+"order": "j",
+"type": "ROUNDED_RECTANGLE",
+"name": "trust banner",
+"x": 519.0,
+"y": 388.0,
+"w": 870.0,
+"h": 91.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#10241e"
+}
+],
+"radius": 10.0,
+"hasVectorGeometry": true
+},
+{
+"id": "1:43",
+"parent": "1:21",
+"order": "k",
+"type": "TEXT",
+"name": "UNVERIFIED LOCAL SNAPSHOT",
+"x": 540.0,
+"y": 405.0,
+"w": 278.0,
+"h": 22.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#f7d656"
+}
+],
+"text": "UNVERIFIED LOCAL SNAPSHOT",
+"font": {
+"family": "Inter",
+"style": "Bold",
+"size": 18.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:44",
+"parent": "1:21",
+"order": "l",
+"type": "TEXT",
+"name": "Inspection does not establish historical authenticity or engine accuracy.",
+"x": 540.0,
+"y": 437.0,
+"w": 406.0,
+"h": 15.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#f3ead4"
+}
+],
+"text": "Inspection does not establish historical authenticity or engine accuracy.",
+"font": {
+"family": "Inter",
+"style": "Regular",
+"size": 12.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:45",
+"parent": "1:21",
+"order": "m",
+"type": "TEXT",
+"name": "HISTORICAL RECORDS",
+"x": 518.0,
+"y": 541.0,
+"w": 213.0,
+"h": 23.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#3adb79"
+}
+],
+"text": "HISTORICAL RECORDS",
+"font": {
+"family": "Inter",
+"style": "Bold",
+"size": 19.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:46",
+"parent": "1:21",
+"order": "n",
+"type": "TEXT",
+"name": "Baseline 005  /  Frozen historical reference — not new calibration",
+"x": 518.0,
+"y": 577.0,
+"w": 400.0,
+"h": 16.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#f3ead4"
+}
+],
+"text": "Baseline 005  /  Frozen historical reference — not new calibration",
+"font": {
+"family": "Inter",
+"style": "Regular",
+"size": 13.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:47",
+"parent": "1:21",
+"order": "o",
+"type": "ROUNDED_RECTANGLE",
+"name": "baseline button",
+"x": 518.0,
+"y": 613.0,
+"w": 241.0,
+"h": 45.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#245747"
+}
+],
+"radius": 7.0,
+"hasVectorGeometry": true
+},
+{
+"id": "1:48",
+"parent": "1:21",
+"order": "p",
+"type": "TEXT",
+"name": "Historical Baseline 005",
+"x": 537.0,
+"y": 627.0,
+"w": 148.0,
+"h": 16.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#f3ead4"
+}
+],
+"text": "Historical Baseline 005",
+"font": {
+"family": "Inter",
+"style": "Bold",
+"size": 13.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:49",
+"parent": "1:21",
+"order": "q",
+"type": "TEXT",
+"name": "Evidence panel: inert text • scrollable • no import, execution or edit actions",
+"x": 518.0,
+"y": 686.0,
+"w": 462.0,
+"h": 16.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#a5b3a4"
+}
+],
+"text": "Evidence panel: inert text • scrollable • no import, execution or edit actions",
+"font": {
+"family": "Inter",
+"style": "Regular",
+"size": 13.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:50",
+"parent": "1:21",
+"order": "r",
+"type": "ROUNDED_RECTANGLE",
+"name": "evidence content",
+"x": 518.0,
+"y": 716.0,
+"w": 870.0,
+"h": 77.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#10241e"
+}
+],
+"radius": 7.0,
+"hasVectorGeometry": true
+},
+{
+"id": "1:51",
+"parent": "1:21",
+"order": "s",
+"type": "TEXT",
+"name": "Classification  •  Source path  •  Provenance  •  Observed digest",
+"x": 536.0,
+"y": 738.0,
+"w": 366.0,
+"h": 15.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#f3ead4"
+}
+],
+"text": "Classification  •  Source path  •  Provenance  •  Observed digest",
+"font": {
+"family": "Inter",
+"style": "Regular",
+"size": 12.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:52",
+"parent": "1:21",
+"order": "t",
+"type": "ROUNDED_RECTANGLE",
+"name": "footer",
+"x": 0.0,
+"y": 830.0,
+"w": 1440.0,
+"h": 70.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#0c1412"
+}
+],
+"hasVectorGeometry": true
+},
+{
+"id": "1:53",
+"parent": "1:21",
+"order": "u",
+"type": "TEXT",
+"name": "SOURCE: explicit local snapshot root",
+"x": 26.0,
+"y": 854.0,
+"w": 208.0,
+"h": 15.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#a5b3a4"
+}
+],
+"text": "SOURCE: explicit local snapshot root",
+"font": {
+"family": "Inter",
+"style": "Regular",
+"size": 12.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:54",
+"parent": "1:21",
+"order": "v",
+"type": "TEXT",
+"name": "DECKDAEMON  /  VISUAL CONCEPT v0.1  /  HQ REVIEW",
+"x": 1003.0,
+"y": 854.0,
+"w": 294.0,
+"h": 13.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#3adb79"
+}
+],
+"text": "DECKDAEMON  /  VISUAL CONCEPT v0.1  /  HQ REVIEW",
+"font": {
+"family": "Inter",
+"style": "Bold",
+"size": 11.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:55",
+"parent": "1:21",
+"order": "w",
+"type": "INSTANCE",
+"name": "Deck selector / Leonardo",
+"x": 30.0,
+"y": 162.0,
+"w": 208.0,
+"h": 64.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#183b30",
+"variable": "surface/panel"
+}
+],
+"radius": 9.0,
+"component": "1:17",
+"hasVectorGeometry": true
+},
+{
+"id": "1:59",
+"parent": "1:21",
+"order": "x",
+"type": "TEXT",
+"name": "01",
+"x": 39.0,
+"y": 236.0,
+"w": 13.0,
+"h": 13.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#51c7cc"
+}
+],
+"text": "01",
+"font": {
+"family": "Inter",
+"style": "Bold",
+"size": 11.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:60",
+"parent": "1:21",
+"order": "y",
+"type": "INSTANCE",
+"name": "Deck selector / Raphael",
+"x": 250.0,
+"y": 162.0,
+"w": 208.0,
+"h": 64.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#183b30",
+"variable": "surface/panel"
+}
+],
+"radius": 9.0,
+"component": "1:17",
+"hasVectorGeometry": true
+},
+{
+"id": "1:64",
+"parent": "1:21",
+"order": "z",
+"type": "TEXT",
+"name": "02",
+"x": 259.0,
+"y": 236.0,
+"w": 15.0,
+"h": 13.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#51c7cc"
+}
+],
+"text": "02",
+"font": {
+"family": "Inter",
+"style": "Bold",
+"size": 11.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:65",
+"parent": "1:21",
+"order": "{",
+"type": "INSTANCE",
+"name": "Deck selector / Donatello",
+"x": 30.0,
+"y": 290.0,
+"w": 208.0,
+"h": 64.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#183b30",
+"variable": "surface/panel"
+}
+],
+"radius": 9.0,
+"component": "1:17",
+"hasVectorGeometry": true
+},
+{
+"id": "1:69",
+"parent": "1:21",
+"order": "|",
+"type": "TEXT",
+"name": "03",
+"x": 39.0,
+"y": 364.0,
+"w": 15.0,
+"h": 13.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#51c7cc"
+}
+],
+"text": "03",
+"font": {
+"family": "Inter",
+"style": "Bold",
+"size": 11.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:70",
+"parent": "1:21",
+"order": "}",
+"type": "INSTANCE",
+"name": "Deck selector / Michelangelo",
+"x": 250.0,
+"y": 290.0,
+"w": 208.0,
+"h": 64.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#183b30",
+"variable": "surface/panel"
+}
+],
+"radius": 9.0,
+"component": "1:17",
+"hasVectorGeometry": true
+},
+{
+"id": "1:74",
+"parent": "1:21",
+"order": "~",
+"type": "TEXT",
+"name": "04",
+"x": 259.0,
+"y": 364.0,
+"w": 16.0,
+"h": 13.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#51c7cc"
+}
+],
+"text": "04",
+"font": {
+"family": "Inter",
+"style": "Bold",
+"size": 11.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:75",
+"parent": "1:21",
+"order": "~!",
+"type": "INSTANCE",
+"name": "Deck selector / Splinter",
+"x": 30.0,
+"y": 418.0,
+"w": 208.0,
+"h": 64.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#183b30",
+"variable": "surface/panel"
+}
+],
+"radius": 9.0,
+"component": "1:17",
+"hasVectorGeometry": true
+},
+{
+"id": "1:79",
+"parent": "1:21",
+"order": "~\"",
+"type": "TEXT",
+"name": "05",
+"x": 39.0,
+"y": 492.0,
+"w": 15.0,
+"h": 13.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#51c7cc"
+}
+],
+"text": "05",
+"font": {
+"family": "Inter",
+"style": "Bold",
+"size": 11.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:80",
+"parent": "1:21",
+"order": "~#",
+"type": "INSTANCE",
+"name": "Deck selector / April O’Neil",
+"x": 250.0,
+"y": 418.0,
+"w": 208.0,
+"h": 64.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#183b30",
+"variable": "surface/panel"
+}
+],
+"radius": 9.0,
+"component": "1:17",
+"hasVectorGeometry": true
+},
+{
+"id": "1:84",
+"parent": "1:21",
+"order": "~$",
+"type": "TEXT",
+"name": "06",
+"x": 259.0,
+"y": 492.0,
+"w": 15.0,
+"h": 13.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#51c7cc"
+}
+],
+"text": "06",
+"font": {
+"family": "Inter",
+"style": "Bold",
+"size": 11.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:85",
+"parent": "1:21",
+"order": "~%",
+"type": "INSTANCE",
+"name": "Deck selector / Casey Jones",
+"x": 30.0,
+"y": 546.0,
+"w": 208.0,
+"h": 64.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#183b30",
+"variable": "surface/panel"
+}
+],
+"radius": 9.0,
+"component": "1:17",
+"hasVectorGeometry": true
+},
+{
+"id": "1:89",
+"parent": "1:21",
+"order": "~&",
+"type": "TEXT",
+"name": "07",
+"x": 39.0,
+"y": 620.0,
+"w": 14.0,
+"h": 13.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#51c7cc"
+}
+],
+"text": "07",
+"font": {
+"family": "Inter",
+"style": "Bold",
+"size": 11.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:90",
+"parent": "1:21",
+"order": "~'",
+"type": "INSTANCE",
+"name": "Deck selector / Shredder",
+"x": 250.0,
+"y": 546.0,
+"w": 208.0,
+"h": 64.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#183b30",
+"variable": "surface/panel"
+}
+],
+"radius": 9.0,
+"component": "1:17",
+"hasVectorGeometry": true
+},
+{
+"id": "1:94",
+"parent": "1:21",
+"order": "~(",
+"type": "TEXT",
+"name": "08",
+"x": 259.0,
+"y": 620.0,
+"w": 15.0,
+"h": 13.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#51c7cc"
+}
+],
+"text": "08",
+"font": {
+"family": "Inter",
+"style": "Bold",
+"size": 11.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:95",
+"parent": "1:21",
+"order": "~)",
+"type": "INSTANCE",
+"name": "Deck selector / Krang",
+"x": 30.0,
+"y": 674.0,
+"w": 208.0,
+"h": 64.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#183b30",
+"variable": "surface/panel"
+}
+],
+"radius": 9.0,
+"component": "1:17",
+"hasVectorGeometry": true
+},
+{
+"id": "1:99",
+"parent": "1:21",
+"order": "~*",
+"type": "TEXT",
+"name": "09",
+"x": 39.0,
+"y": 748.0,
+"w": 15.0,
+"h": 13.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#51c7cc"
+}
+],
+"text": "09",
+"font": {
+"family": "Inter",
+"style": "Bold",
+"size": 11.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:100",
+"parent": "1:21",
+"order": "~+",
+"type": "INSTANCE",
+"name": "Deck selector / Bebop & Rocksteady",
+"x": 250.0,
+"y": 674.0,
+"w": 208.0,
+"h": 64.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#183b30",
+"variable": "surface/panel"
+}
+],
+"radius": 9.0,
+"component": "1:17",
+"hasVectorGeometry": true
+},
+{
+"id": "1:104",
+"parent": "1:21",
+"order": "~,",
+"type": "TEXT",
+"name": "10",
+"x": 259.0,
+"y": 748.0,
+"w": 13.0,
+"h": 13.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#51c7cc"
+}
+],
+"text": "10",
+"font": {
+"family": "Inter",
+"style": "Bold",
+"size": 11.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:105",
+"parent": "0:1",
+"order": "#",
+"type": "FRAME",
+"name": "DECKDAEMON / Compact desktop / 1024 × 768",
+"x": 1500.0,
+"y": 0.0,
+"w": 1024.0,
+"h": 768.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#101a18",
+"variable": "surface/app"
+}
+],
+"hasVectorGeometry": true
+},
+{
+"id": "1:106",
+"parent": "1:105",
+"order": "7",
+"type": "ROUNDED_RECTANGLE",
+"name": "bar",
+"x": 0.0,
+"y": 0.0,
+"w": 1024.0,
+"h": 68.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#183b30"
+}
+],
+"hasVectorGeometry": true
+},
+{
+"id": "1:107",
+"parent": "1:105",
+"order": "8",
+"type": "TEXT",
+"name": "DECKDAEMON",
+"x": 24.0,
+"y": 18.0,
+"w": 167.0,
+"h": 28.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#3adb79"
+}
+],
+"text": "DECKDAEMON",
+"font": {
+"family": "Inter",
+"style": "Bold",
+"size": 23.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:108",
+"parent": "1:105",
+"order": "9",
+"type": "TEXT",
+"name": "INSPECTION ONLY",
+"x": 720.0,
+"y": 27.0,
+"w": 110.0,
+"h": 15.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#f7d656"
+}
+],
+"text": "INSPECTION ONLY",
+"font": {
+"family": "Inter",
+"style": "Bold",
+"size": 12.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:109",
+"parent": "1:105",
+"order": ":",
+"type": "ROUNDED_RECTANGLE",
+"name": "rail",
+"x": 16.0,
+"y": 84.0,
+"w": 300.0,
+"h": 630.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#183b30"
+}
+],
+"radius": 10.0,
+"hasVectorGeometry": true
+},
+{
+"id": "1:110",
+"parent": "1:105",
+"order": ";",
+"type": "ROUNDED_RECTANGLE",
+"name": "detail",
+"x": 332.0,
+"y": 84.0,
+"w": 676.0,
+"h": 326.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#183b30"
+}
+],
+"radius": 10.0,
+"hasVectorGeometry": true
+},
+{
+"id": "1:111",
+"parent": "1:105",
+"order": "<",
+"type": "ROUNDED_RECTANGLE",
+"name": "evidence",
+"x": 332.0,
+"y": 426.0,
+"w": 676.0,
+"h": 288.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#183b30"
+}
+],
+"radius": 10.0,
+"hasVectorGeometry": true
+},
+{
+"id": "1:112",
+"parent": "1:105",
+"order": "=",
+"type": "TEXT",
+"name": "TEN PRESERVED DECKS",
+"x": 30.0,
+"y": 98.0,
+"w": 166.0,
+"h": 17.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#3adb79"
+}
+],
+"text": "TEN PRESERVED DECKS",
+"font": {
+"family": "Inter",
+"style": "Bold",
+"size": 14.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:113",
+"parent": "1:105",
+"order": ">",
+"type": "TEXT",
+"name": "SELECTED DECK",
+"x": 357.0,
+"y": 109.0,
+"w": 181.0,
+"h": 27.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#f3ead4"
+}
+],
+"text": "SELECTED DECK",
+"font": {
+"family": "Inter",
+"style": "Bold",
+"size": 22.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:114",
+"parent": "1:105",
+"order": "?",
+"type": "TEXT",
+"name": "Portrait / provenance / source data",
+"x": 357.0,
+"y": 166.0,
+"w": 248.0,
+"h": 18.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#f3ead4"
+}
+],
+"text": "Portrait / provenance / source data",
+"font": {
+"family": "Inter",
+"style": "Regular",
+"size": 15.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:115",
+"parent": "1:105",
+"order": "@",
+"type": "TEXT",
+"name": "UNVERIFIED LOCAL SNAPSHOT",
+"x": 357.0,
+"y": 233.0,
+"w": 247.0,
+"h": 19.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#f7d656"
+}
+],
+"text": "UNVERIFIED LOCAL SNAPSHOT",
+"font": {
+"family": "Inter",
+"style": "Bold",
+"size": 16.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:116",
+"parent": "1:105",
+"order": "A",
+"type": "TEXT",
+"name": "HISTORICAL BASELINE 005",
+"x": 357.0,
+"y": 447.0,
+"w": 242.0,
+"h": 22.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#3adb79"
+}
+],
+"text": "HISTORICAL BASELINE 005",
+"font": {
+"family": "Inter",
+"style": "Bold",
+"size": 18.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:117",
+"parent": "1:105",
+"order": "B",
+"type": "TEXT",
+"name": "Read-only evidence • bounded snapshot root",
+"x": 357.0,
+"y": 493.0,
+"w": 302.0,
+"h": 17.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#f3ead4"
+}
+],
+"text": "Read-only evidence • bounded snapshot root",
+"font": {
+"family": "Inter",
+"style": "Regular",
+"size": 14.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:118",
+"parent": "1:105",
+"order": "C",
+"type": "TEXT",
+"name": "1.  Leonardo",
+"x": 32.0,
+"y": 138.0,
+"w": 75.0,
+"h": 16.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#f3ead4"
+}
+],
+"text": "1.  Leonardo",
+"font": {
+"family": "Inter",
+"style": "Regular",
+"size": 13.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:119",
+"parent": "1:105",
+"order": "D",
+"type": "TEXT",
+"name": "2.  Raphael",
+"x": 32.0,
+"y": 191.0,
+"w": 68.0,
+"h": 16.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#f3ead4"
+}
+],
+"text": "2.  Raphael",
+"font": {
+"family": "Inter",
+"style": "Regular",
+"size": 13.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:120",
+"parent": "1:105",
+"order": "E",
+"type": "TEXT",
+"name": "3.  Donatello",
+"x": 32.0,
+"y": 244.0,
+"w": 78.0,
+"h": 16.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#f3ead4"
+}
+],
+"text": "3.  Donatello",
+"font": {
+"family": "Inter",
+"style": "Regular",
+"size": 13.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:121",
+"parent": "1:105",
+"order": "F",
+"type": "TEXT",
+"name": "4.  Michelangelo",
+"x": 32.0,
+"y": 297.0,
+"w": 101.0,
+"h": 16.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#f3ead4"
+}
+],
+"text": "4.  Michelangelo",
+"font": {
+"family": "Inter",
+"style": "Regular",
+"size": 13.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:122",
+"parent": "1:105",
+"order": "G",
+"type": "TEXT",
+"name": "5.  Splinter",
+"x": 32.0,
+"y": 350.0,
+"w": 66.0,
+"h": 16.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#f3ead4"
+}
+],
+"text": "5.  Splinter",
+"font": {
+"family": "Inter",
+"style": "Regular",
+"size": 13.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:123",
+"parent": "1:105",
+"order": "H",
+"type": "TEXT",
+"name": "6.  April O’Neil",
+"x": 32.0,
+"y": 403.0,
+"w": 86.0,
+"h": 16.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#f3ead4"
+}
+],
+"text": "6.  April O’Neil",
+"font": {
+"family": "Inter",
+"style": "Regular",
+"size": 13.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:124",
+"parent": "1:105",
+"order": "I",
+"type": "TEXT",
+"name": "7.  Casey Jones",
+"x": 32.0,
+"y": 456.0,
+"w": 96.0,
+"h": 16.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#f3ead4"
+}
+],
+"text": "7.  Casey Jones",
+"font": {
+"family": "Inter",
+"style": "Regular",
+"size": 13.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:125",
+"parent": "1:105",
+"order": "J",
+"type": "TEXT",
+"name": "8.  Shredder",
+"x": 32.0,
+"y": 509.0,
+"w": 76.0,
+"h": 16.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#f3ead4"
+}
+],
+"text": "8.  Shredder",
+"font": {
+"family": "Inter",
+"style": "Regular",
+"size": 13.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:126",
+"parent": "1:105",
+"order": "K",
+"type": "TEXT",
+"name": "9.  Krang",
+"x": 32.0,
+"y": 562.0,
+"w": 55.0,
+"h": 16.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#f3ead4"
+}
+],
+"text": "9.  Krang",
+"font": {
+"family": "Inter",
+"style": "Regular",
+"size": 13.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:127",
+"parent": "1:105",
+"order": "L",
+"type": "TEXT",
+"name": "10.  Bebop & Rocksteady",
+"x": 32.0,
+"y": 615.0,
+"w": 153.0,
+"h": 16.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#f3ead4"
+}
+],
+"text": "10.  Bebop & Rocksteady",
+"font": {
+"family": "Inter",
+"style": "Regular",
+"size": 13.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:128",
+"parent": "0:1",
+"order": "$",
+"type": "FRAME",
+"name": "SPEC / Design handoff notes",
+"x": 0.0,
+"y": 970.0,
+"w": 1440.0,
+"h": 360.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#183b30",
+"variable": "surface/panel"
+}
+],
+"hasVectorGeometry": true
+},
+{
+"id": "1:129",
+"parent": "1:128",
+"order": "(",
+"type": "TEXT",
+"name": "DECKDAEMON  /  IMPLEMENTATION HANDOFF",
+"x": 30.0,
+"y": 25.0,
+"w": 568.0,
+"h": 30.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#3adb79"
+}
+],
+"text": "DECKDAEMON  /  IMPLEMENTATION HANDOFF",
+"font": {
+"family": "Inter",
+"style": "Bold",
+"size": 25.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:130",
+"parent": "1:128",
+"order": ")",
+"type": "TEXT",
+"name": "1  Preserve Gate B: only ten Prototype 0.1 choices and historical Baseline 005.",
+"x": 30.0,
+"y": 86.0,
+"w": 623.0,
+"h": 21.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#f3ead4"
+}
+],
+"text": "1  Preserve Gate B: only ten Prototype 0.1 choices and historical Baseline 005.",
+"font": {
+"family": "Inter",
+"style": "Regular",
+"size": 17.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:131",
+"parent": "1:128",
+"order": "*",
+"type": "TEXT",
+"name": "2  All content is read-only; no edit, gameplay, file browser, network or diagnostic execution.",
+"x": 30.0,
+"y": 126.0,
+"w": 732.0,
+"h": 21.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#f3ead4"
+}
+],
+"text": "2  All content is read-only; no edit, gameplay, file browser, network or diagnostic execution.",
+"font": {
+"family": "Inter",
+"style": "Regular",
+"size": 17.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:132",
+"parent": "1:128",
+"order": "+",
+"type": "TEXT",
+"name": "3  Show UNVERIFIED unless checked against independently supplied digest.",
+"x": 30.0,
+"y": 166.0,
+"w": 614.0,
+"h": 21.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#f3ead4"
+}
+],
+"text": "3  Show UNVERIFIED unless checked against independently supplied digest.",
+"font": {
+"family": "Inter",
+"style": "Regular",
+"size": 17.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:133",
+"parent": "1:128",
+"order": ",",
+"type": "TEXT",
+"name": "4  Error state: REJECTED — EVIDENCE NOT VERIFIED; never fabricate fallback records.",
+"x": 30.0,
+"y": 206.0,
+"w": 699.0,
+"h": 21.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#f3ead4"
+}
+],
+"text": "4  Error state: REJECTED — EVIDENCE NOT VERIFIED; never fabricate fallback records.",
+"font": {
+"family": "Inter",
+"style": "Regular",
+"size": 17.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:134",
+"parent": "1:128",
+"order": "-",
+"type": "TEXT",
+"name": "5  Replace labeled portrait slots only with approved project portraits.",
+"x": 30.0,
+"y": 246.0,
+"w": 552.0,
+"h": 21.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#f3ead4"
+}
+],
+"text": "5  Replace labeled portrait slots only with approved project portraits.",
+"font": {
+"family": "Inter",
+"style": "Regular",
+"size": 17.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+},
+{
+"id": "1:135",
+"parent": "1:128",
+"order": ".",
+"type": "TEXT",
+"name": "6  Responsive target: 1440×900 spacious / 1024×768 compact; scroll evidence.",
+"x": 30.0,
+"y": 286.0,
+"w": 641.0,
+"h": 21.0,
+"fills": [
+{
+"type": "SOLID",
+"color": "#f3ead4"
+}
+],
+"text": "6  Responsive target: 1440×900 spacious / 1024×768 compact; scroll evidence.",
+"font": {
+"family": "Inter",
+"style": "Regular",
+"size": 17.0,
+"lineHeight": {
+"value": 100.0,
+"units": "PERCENT"
+},
+"letterSpacing": {
+"value": 0.0,
+"units": "PERCENT"
+},
+"align": null,
+"autoResize": "WIDTH_AND_HEIGHT"
+}
+}
+]
+}

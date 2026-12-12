@@ -1,0 +1,329 @@
+# Field Guide live text
+
+All text on the Field Guide page, in layer order, including instance overrides.
+
+- `1:38` **Page 1 / — COMPONENTS — / Field Guide / Page Header / Title** (hidden in Figma): PAGE TITLE
+- `1:39` **Page 1 / — COMPONENTS — / Field Guide / Page Header / Subtitle** (hidden in Figma): Short navigation subtitle
+- `1:41` **Page 1 / — COMPONENTS — / Field Guide / Comic Panel / Eyebrow** (hidden in Figma): STEP 1
+- `1:42` **Page 1 / — COMPONENTS — / Field Guide / Comic Panel / Panel Title** (hidden in Figma): PANEL TITLE
+- `1:43` **Page 1 / — COMPONENTS — / Field Guide / Comic Panel / Body** (hidden in Figma): Helpful beginner-friendly explanation goes here.
+- `1:45` **Page 1 / — COMPONENTS — / Field Guide / Speech Bubble / Bubble Text** (hidden in Figma): Beginner tip goes here.
+- `1:47` **Page 1 / — COMPONENTS — / Field Guide / Burst Badge / Burst Text** (hidden in Figma): COWABUNGA!
+- `1:50` **Page 1 / — COMPONENTS — / Field Guide / Deck Profile / Deck Name** (hidden in Figma): LEONARDO
+- `1:51` **Page 1 / — COMPONENTS — / Field Guide / Deck Profile / Style** (hidden in Figma): WHITE • TEAMWORK / SNEAK
+- `1:52` **Page 1 / — COMPONENTS — / Field Guide / Deck Profile / Plan** (hidden in Figma): Build a coordinated board and turn small openings into big plays.
+- `1:53` **Page 1 / — COMPONENTS — / Field Guide / Deck Profile / Tip** (hidden in Figma): FIRST TIP: Attack with something small.
+- `2:4` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 01 — Cover / MUTANTS**: MUTANTS
+- `2:5` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 01 — Cover / THE GATHERING**: THE GATHERING
+- `2:7` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 01 — Cover / NEW PLAYER FIELD GUIDE**: NEW PLAYER FIELD GUIDE
+- `2:8` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 01 — Cover / FRIENDS PLAYTEST • DESIGN PROTOTYPE 0.3**: FRIENDS PLAYTEST • DESIGN PROTOTYPE 0.3
+- `2:154` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 09 — Choose Your Fighter / Frame / RAPHAEL**: RAPHAEL
+- `2:155` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 09 — Choose Your Fighter / Frame / ATTACK FAST**: ATTACK FAST
+- `2:157` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 09 — Choose Your Fighter / Frame / MICHELANGELO**: MICHELANGELO
+- `2:158` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 09 — Choose Your Fighter / Frame / GROW MUTANTS**: GROW MUTANTS
+- `2:160` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 09 — Choose Your Fighter / Frame / CASEY JONES**: CASEY JONES
+- `2:161` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 09 — Choose Your Fighter / Frame / GEAR UP**: GEAR UP
+- `2:163` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 09 — Choose Your Fighter / Frame / LEONARDO**: LEONARDO
+- `2:164` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 09 — Choose Your Fighter / Frame / TEAM LEADER**: TEAM LEADER
+- `2:166` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 09 — Choose Your Fighter / Frame / SHREDDER**: SHREDDER
+- `2:167` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 09 — Choose Your Fighter / Frame / REMOVE THREATS**: REMOVE THREATS
+- `2:169` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 09 — Choose Your Fighter / Frame / BEBOP & ROCKSTEADY**: BEBOP & ROCKSTEADY
+- `2:170` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 09 — Choose Your Fighter / Frame / SMASH**: SMASH
+- `2:172` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 09 — Choose Your Fighter / Frame / DONATELLO**: DONATELLO
+- `2:173` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 09 — Choose Your Fighter / Frame / BUILD A MACHINE**: BUILD A MACHINE
+- `2:175` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 09 — Choose Your Fighter / Frame / SPLINTER**: SPLINTER
+- `2:176` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 09 — Choose Your Fighter / Frame / TRICKY NINJA**: TRICKY NINJA
+- `2:178` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 09 — Choose Your Fighter / Frame / KRANG**: KRANG
+- `2:179` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 09 — Choose Your Fighter / Frame / ARTIFACT ENGINE**: ARTIFACT ENGINE
+- `2:181` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 09 — Choose Your Fighter / Frame / APRIL O'NEIL**: APRIL O'NEIL
+- `2:182` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 09 — Choose Your Fighter / Frame / ADAPT + CONTROL**: ADAPT + CONTROL
+- `3:187` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 01 — Cover / Cover Kicker**: 10 DECKS • ONE SEWER • PICK A SIDE
+- `3:189` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 01 — Cover / Cover Flavor Box / YOUR FIRST GAME STARTS HERE.**: YOUR FIRST GAME STARTS HERE.
+- `3:190` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 01 — Cover / Cover Flavor Box / Pick a character. Learn the turn. Start playing.**: Pick a character. Learn the turn. Start playing.
+- `3:192` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 10 — Leonardo + Raphael / Comic Matchup Callout / LEONARDO + RAPHAEL**: LEONARDO + RAPHAEL
+- `3:193` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 10 — Leonardo + Raphael / Comic Matchup Callout / Two ways to pressure combat: disciplined teamwork vs. raw momentum.**: Two ways to pressure combat: disciplined teamwork vs. raw momentum.
+- `3:196` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 11 — Donatello + Michelangelo / Comic Matchup Callout / DONATELLO + MICHELANGELO**: DONATELLO + MICHELANGELO
+- `3:197` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 11 — Donatello + Michelangelo / Comic Matchup Callout / Build a machine or grow a mutant army. Both reward sequencing.**: Build a machine or grow a mutant army. Both reward sequencing.
+- `3:200` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 12 — Splinter + Shredder / Comic Matchup Callout / SPLINTER + SHREDDER**: SPLINTER + SHREDDER
+- `3:201` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 12 — Splinter + Shredder / Comic Matchup Callout / Black decks reward timing: Sneak, removal, death, and leaving the battlefield.**: Black decks reward timing: Sneak, removal, death, and leaving the battlefield.
+- `3:204` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 13 — Krang + B&R / Comic Matchup Callout / KRANG + BEBOP & ROCKSTEADY**: KRANG + BEBOP & ROCKSTEADY
+- `3:205` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 13 — Krang + B&R / Comic Matchup Callout / Engine vs. brute force. One counts artifacts; the other counts what it can smash.**: Engine vs. brute force. One counts artifacts; the other counts what it can smash.
+- `3:208` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 14 — April + Casey / Comic Matchup Callout / PATIENCE MEETS PRESSURE**: PATIENCE MEETS PRESSURE
+- `3:209` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 14 — April + Casey / Comic Matchup Callout / April uses artifacts to stay in control. Casey puts his gear to work on the attack.**: April uses artifacts to stay in control. Casey puts his gear to work on the attack.
+- `3:210` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 14 — April + Casey / Final panel / Your origin story / Playtest Note**: YOUR FIRST GAME: Focus on the next good play, not the perfect one. Try your deck, learn its rhythm, and note what you want to try again.
+- `3:212` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 16 — Feedback / Write-In Area / NOTES FROM THE SEWER**: NOTES FROM THE SEWER
+- `19:187` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 14 — April + Casey / Issue badge / ISSUE 14**: ISSUE 14
+- `19:188` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 14 — April + Casey / Issue badge / FIELD GUIDE**: FIELD GUIDE
+- `19:191` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 14 — April + Casey / Final panel / Your origin story / EVERY HERO STARTS SOMEWHERE.**: EVERY HERO STARTS SOMEWHERE.
+- `19:193` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 14 — April + Casey / Final panel / Your origin story / TO BE CONTINUED... NEXT TURN!**: TO BE CONTINUED... NEXT TURN!
+- `23:295` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 02 — Welcome / Issue badge / ISSUE 02**: ISSUE 02
+- `23:296` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 02 — Welcome / Issue badge / FIELD GUIDE**: FIELD GUIDE
+- `23:322` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 03 — Setup / Issue badge / ISSUE 03**: ISSUE 03
+- `23:323` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 03 — Setup / Issue badge / FIELD GUIDE**: FIELD GUIDE
+- `23:350` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 04 — Reading a Card / Issue badge / ISSUE 04**: ISSUE 04
+- `23:351` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 04 — Reading a Card / Issue badge / FIELD GUIDE**: FIELD GUIDE
+- `23:379` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 05 — Turn Map / Issue badge / ISSUE 05**: ISSUE 05
+- `23:380` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 05 — Turn Map / Issue badge / FIELD GUIDE**: FIELD GUIDE
+- `23:408` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 06 — Casting / Issue badge / ISSUE 06**: ISSUE 06
+- `23:409` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 06 — Casting / Issue badge / FIELD GUIDE**: FIELD GUIDE
+- `23:436` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 07 — Combat / Issue badge / ISSUE 07**: ISSUE 07
+- `23:437` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 07 — Combat / Issue badge / FIELD GUIDE**: FIELD GUIDE
+- `23:452` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 08 — TMNT Mechanics / Issue badge / ISSUE 08**: ISSUE 08
+- `23:453` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 08 — TMNT Mechanics / Issue badge / FIELD GUIDE**: FIELD GUIDE
+- `23:468` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 09 — Choose Your Fighter / Issue badge / ISSUE 09**: ISSUE 09
+- `23:469` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 09 — Choose Your Fighter / Issue badge / FIELD GUIDE**: FIELD GUIDE
+- `23:493` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 15 — Table Cheat Sheet / Issue badge / ISSUE 15**: ISSUE 15
+- `23:494` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 15 — Table Cheat Sheet / Issue badge / FIELD GUIDE**: FIELD GUIDE
+- `23:521` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 16 — Feedback / Issue badge / ISSUE 16**: ISSUE 16
+- `23:522` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 16 — Feedback / Issue badge / FIELD GUIDE**: FIELD GUIDE
+- `23:534` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 10 — Leonardo + Raphael / Final panel / First game rule / EVERY HERO STARTS SOMEWHERE.**: EVERY HERO STARTS SOMEWHERE.
+- `23:535` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 10 — Leonardo + Raphael / Final panel / First game rule / Playtest Note**: FIRST GAME RULE: Do not worry about matchup percentages. Play the character, learn the deck, and notice what feels fun or confusing.
+- `23:537` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 10 — Leonardo + Raphael / Final panel / First game rule / TO BE CONTINUED... NEXT TURN!**: TO BE CONTINUED... NEXT TURN!
+- `23:550` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 10 — Leonardo + Raphael / Issue badge / ISSUE 10**: ISSUE 10
+- `23:551` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 10 — Leonardo + Raphael / Issue badge / FIELD GUIDE**: FIELD GUIDE
+- `23:558` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 11 — Donatello + Michelangelo / Final panel / First game rule / EVERY HERO STARTS SOMEWHERE.**: EVERY HERO STARTS SOMEWHERE.
+- `23:559` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 11 — Donatello + Michelangelo / Final panel / First game rule / Playtest Note**: FIRST GAME RULE: Do not worry about matchup percentages. Play the character, learn the deck, and notice what feels fun or confusing.
+- `23:561` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 11 — Donatello + Michelangelo / Final panel / First game rule / TO BE CONTINUED... NEXT TURN!**: TO BE CONTINUED... NEXT TURN!
+- `23:587` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 11 — Donatello + Michelangelo / Issue badge / ISSUE 11**: ISSUE 11
+- `23:588` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 11 — Donatello + Michelangelo / Issue badge / FIELD GUIDE**: FIELD GUIDE
+- `23:595` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 12 — Splinter + Shredder / Final panel / First game rule / EVERY HERO STARTS SOMEWHERE.**: EVERY HERO STARTS SOMEWHERE.
+- `23:596` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 12 — Splinter + Shredder / Final panel / First game rule / Playtest Note**: FIRST GAME RULE: Do not worry about matchup percentages. Play the character, learn the deck, and notice what feels fun or confusing.
+- `23:598` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 12 — Splinter + Shredder / Final panel / First game rule / TO BE CONTINUED... NEXT TURN!**: TO BE CONTINUED... NEXT TURN!
+- `23:624` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 12 — Splinter + Shredder / Issue badge / ISSUE 12**: ISSUE 12
+- `23:625` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 12 — Splinter + Shredder / Issue badge / FIELD GUIDE**: FIELD GUIDE
+- `23:628` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 13 — Krang + B&R / Final panel / First game rule / EVERY HERO STARTS SOMEWHERE.**: EVERY HERO STARTS SOMEWHERE.
+- `23:629` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 13 — Krang + B&R / Final panel / First game rule / Playtest Note**: FIRST GAME RULE: Do not worry about matchup percentages. Play the character, learn the deck, and notice what feels fun or confusing.
+- `23:631` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 13 — Krang + B&R / Final panel / First game rule / TO BE CONTINUED... NEXT TURN!**: TO BE CONTINUED... NEXT TURN!
+- `23:657` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 13 — Krang + B&R / Issue badge / ISSUE 13**: ISSUE 13
+- `23:658` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 13 — Krang + B&R / Issue badge / FIELD GUIDE**: FIELD GUIDE
+- `33:189` **Page 1 / 09 — CHOOSE YOUR FIGHTER — ART PASS v0.4 DRAFT / Frame / RAPHAEL**: RAPHAEL
+- `33:190` **Page 1 / 09 — CHOOSE YOUR FIGHTER — ART PASS v0.4 DRAFT / Frame / ATTACK FAST**: ATTACK FAST
+- `33:192` **Page 1 / 09 — CHOOSE YOUR FIGHTER — ART PASS v0.4 DRAFT / Frame / MICHELANGELO**: MICHELANGELO
+- `33:193` **Page 1 / 09 — CHOOSE YOUR FIGHTER — ART PASS v0.4 DRAFT / Frame / GROW MUTANTS**: GROW MUTANTS
+- `33:195` **Page 1 / 09 — CHOOSE YOUR FIGHTER — ART PASS v0.4 DRAFT / Frame / CASEY JONES**: CASEY JONES
+- `33:196` **Page 1 / 09 — CHOOSE YOUR FIGHTER — ART PASS v0.4 DRAFT / Frame / GEAR UP**: GEAR UP
+- `33:198` **Page 1 / 09 — CHOOSE YOUR FIGHTER — ART PASS v0.4 DRAFT / Frame / LEONARDO**: LEONARDO
+- `33:199` **Page 1 / 09 — CHOOSE YOUR FIGHTER — ART PASS v0.4 DRAFT / Frame / TEAM LEADER**: TEAM LEADER
+- `33:201` **Page 1 / 09 — CHOOSE YOUR FIGHTER — ART PASS v0.4 DRAFT / Frame / SHREDDER**: SHREDDER
+- `33:202` **Page 1 / 09 — CHOOSE YOUR FIGHTER — ART PASS v0.4 DRAFT / Frame / REMOVE THREATS**: REMOVE THREATS
+- `33:204` **Page 1 / 09 — CHOOSE YOUR FIGHTER — ART PASS v0.4 DRAFT / Frame / BEBOP & ROCKSTEADY**: BEBOP & ROCKSTEADY
+- `33:205` **Page 1 / 09 — CHOOSE YOUR FIGHTER — ART PASS v0.4 DRAFT / Frame / SMASH**: SMASH
+- `33:207` **Page 1 / 09 — CHOOSE YOUR FIGHTER — ART PASS v0.4 DRAFT / Frame / DONATELLO**: DONATELLO
+- `33:208` **Page 1 / 09 — CHOOSE YOUR FIGHTER — ART PASS v0.4 DRAFT / Frame / BUILD A MACHINE**: BUILD A MACHINE
+- `33:210` **Page 1 / 09 — CHOOSE YOUR FIGHTER — ART PASS v0.4 DRAFT / Frame / SPLINTER**: SPLINTER
+- `33:211` **Page 1 / 09 — CHOOSE YOUR FIGHTER — ART PASS v0.4 DRAFT / Frame / TRICKY NINJA**: TRICKY NINJA
+- `33:213` **Page 1 / 09 — CHOOSE YOUR FIGHTER — ART PASS v0.4 DRAFT / Frame / KRANG**: KRANG
+- `33:214` **Page 1 / 09 — CHOOSE YOUR FIGHTER — ART PASS v0.4 DRAFT / Frame / ARTIFACT ENGINE**: ARTIFACT ENGINE
+- `33:216` **Page 1 / 09 — CHOOSE YOUR FIGHTER — ART PASS v0.4 DRAFT / Frame / APRIL O'NEIL**: APRIL O'NEIL
+- `33:217` **Page 1 / 09 — CHOOSE YOUR FIGHTER — ART PASS v0.4 DRAFT / Frame / ADAPT + CONTROL**: ADAPT + CONTROL
+- `33:222` **Page 1 / 09 — CHOOSE YOUR FIGHTER — ART PASS v0.4 DRAFT / Issue badge / ISSUE 09**: ISSUE 09
+- `33:223` **Page 1 / 09 — CHOOSE YOUR FIGHTER — ART PASS v0.4 DRAFT / Issue badge / FIELD GUIDE**: FIELD GUIDE
+- `33:255` **Page 1 / 09 — CHOOSE YOUR FIGHTER — ART PASS v0.4 DRAFT / Art Pass / Character Picker Footer / 10 DECKS • ONE SEWER • PICK A SIDE**: 10 DECKS  •  ONE SEWER  •  PICK A SIDE
+- `33:267` **Page 1 / 02 — WELCOME TO THE SEWER — ART PASS v0.4 DRAFT / Issue badge / ISSUE 02** (hidden in Figma): ISSUE 02
+- `33:268` **Page 1 / 02 — WELCOME TO THE SEWER — ART PASS v0.4 DRAFT / Issue badge / FIELD GUIDE** (hidden in Figma): FIELD GUIDE
+- `39:191` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 01 — Cover / Full cast / 11-character comic montage / SHREDDER / montage panel / SHREDDER**: SHREDDER
+- `39:195` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 01 — Cover / Full cast / 11-character comic montage / KRANG / montage panel / KRANG**: KRANG
+- `39:199` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 01 — Cover / Full cast / 11-character comic montage / BEBOP & ROCKSTEADY / montage panel / BEBOP & ROCKSTEADY**: BEBOP & ROCKSTEADY
+- `39:203` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 01 — Cover / Full cast / 11-character comic montage / APRIL O'NEIL / montage panel / APRIL O'NEIL**: APRIL O'NEIL
+- `39:207` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 01 — Cover / Full cast / 11-character comic montage / SPLINTER / montage panel / SPLINTER**: SPLINTER
+- `39:211` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 01 — Cover / Full cast / 11-character comic montage / CASEY JONES / montage panel / CASEY JONES**: CASEY JONES
+- `39:215` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 01 — Cover / Full cast / 11-character comic montage / LEONARDO / montage panel / LEONARDO**: LEONARDO
+- `39:219` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 01 — Cover / Full cast / 11-character comic montage / DONATELLO / montage panel / DONATELLO**: DONATELLO
+- `39:223` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 01 — Cover / Full cast / 11-character comic montage / MICHELANGELO / montage panel / MICHELANGELO**: MICHELANGELO
+- `39:227` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 01 — Cover / Full cast / 11-character comic montage / RAPHAEL / montage panel / RAPHAEL**: RAPHAEL
+- `43:198` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 09 — Choose Your Fighter / Picker footer / 10 decks / 10 DECKS • ONE SEWER • PICK A SIDE**: 10 DECKS • ONE SEWER • PICK A SIDE
+- `52:188` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 01 — Cover / Full cast / 11-character comic montage / SHREDDER / montage panel / Deck colors / BLACK / BLACK**: BLACK
+- `52:191` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 01 — Cover / Full cast / 11-character comic montage / KRANG / montage panel / Deck colors / BLUE / BLUE**: BLUE
+- `52:194` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 01 — Cover / Full cast / 11-character comic montage / BEBOP & ROCKSTEADY / montage panel / Deck colors / BLACK + GREEN / BLACK / GREEN**: BLACK / GREEN
+- `52:198` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 01 — Cover / Full cast / 11-character comic montage / APRIL O'NEIL / montage panel / Deck colors / BLUE / BLUE**: BLUE
+- `52:201` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 01 — Cover / Full cast / 11-character comic montage / SPLINTER / montage panel / Deck colors / BLACK / BLACK**: BLACK
+- `52:204` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 01 — Cover / Full cast / 11-character comic montage / CASEY JONES / montage panel / Deck colors / RED / RED**: RED
+- `52:207` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 01 — Cover / Full cast / 11-character comic montage / LEONARDO / montage panel / Deck colors / WHITE / WHITE**: WHITE
+- `52:210` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 01 — Cover / Full cast / 11-character comic montage / DONATELLO / montage panel / Deck colors / BLUE / BLUE**: BLUE
+- `52:213` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 01 — Cover / Full cast / 11-character comic montage / MICHELANGELO / montage panel / Deck colors / GREEN / GREEN**: GREEN
+- `52:216` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 01 — Cover / Full cast / 11-character comic montage / RAPHAEL / montage panel / Deck colors / RED / RED**: RED
+- `2:9 > prop Text` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 01 — Cover / Field Guide / Burst Badge (component property 'Text')**: COWABUNGA!
+- `2:12 > prop Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 02 — Welcome / Field Guide / Page Header (component property 'Title')**: WELCOME TO THE SEWER
+- `2:12 > prop Subtitle` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 02 — Welcome / Field Guide / Page Header (component property 'Subtitle')**: No Magic experience required.
+- `2:15 > prop Eyebrow` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 02 — Welcome / Field Guide / Comic Panel (component property 'Eyebrow')**: 3-MINUTE VERSION
+- `2:15 > prop Panel Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 02 — Welcome / Field Guide / Comic Panel (component property 'Panel Title')**: THE WHOLE GAME
+- `2:15 > prop Body` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 02 — Welcome / Field Guide / Comic Panel (component property 'Body')**: Start at 20 life and draw 7 cards. Play a land, tap lands for mana, and cast cards. Attack with creatures and defend with blockers. Get your opponent to 0 before they get you.
+- `2:19 > prop Text` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 02 — Welcome / Field Guide / Speech Bubble (component property 'Text')**: If a card says something more specific than this guide, the card wins.
+- `2:21 > prop Eyebrow` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 02 — Welcome / Field Guide / Comic Panel (component property 'Eyebrow')**: FIRST GAME
+- `2:21 > prop Panel Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 02 — Welcome / Field Guide / Comic Panel (component property 'Panel Title')**: KEEP IT SIMPLE
+- `2:21 > prop Body` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 02 — Welcome / Field Guide / Comic Panel (component property 'Body')**: Choose the character that sounds fun. Keep the turn, combat, and TMNT mechanics pages nearby. Use the separate Rules Reference only when a technical question actually comes up.
+- `2:25 > prop Text` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 02 — Welcome / Field Guide / Burst Badge (component property 'Text')**: START!
+- `2:28 > prop Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 03 — Setup / Field Guide / Page Header (component property 'Title')**: SET UP A GAME
+- `2:28 > prop Subtitle` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 03 — Setup / Field Guide / Page Header (component property 'Subtitle')**: Two players • one deck each • 20 life.
+- `2:31 > prop Eyebrow` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 03 — Setup / Field Guide / Comic Panel (component property 'Eyebrow')**: STEP 1
+- `2:31 > prop Panel Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 03 — Setup / Field Guide / Comic Panel (component property 'Panel Title')**: SHUFFLE + DRAW
+- `2:31 > prop Body` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 03 — Setup / Field Guide / Comic Panel (component property 'Body')**: Shuffle your 60-card deck and draw 7 cards. Choose who goes first. The first player skips the draw step of their first turn.
+- `2:35 > prop Eyebrow` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 03 — Setup / Field Guide / Comic Panel (component property 'Eyebrow')**: STEP 2
+- `2:35 > prop Panel Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 03 — Setup / Field Guide / Comic Panel (component property 'Panel Title')**: GOOD OPENING HAND?
+- `2:35 > prop Body` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 03 — Setup / Field Guide / Comic Panel (component property 'Body')**: A friendly beginner check: 2–4 lands plus several cards you can actually cast.
+- `2:39 > prop Eyebrow` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 03 — Setup / Field Guide / Comic Panel (component property 'Eyebrow')**: STEP 3
+- `2:39 > prop Panel Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 03 — Setup / Field Guide / Comic Panel (component property 'Panel Title')**: MULLIGAN
+- `2:39 > prop Body` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 03 — Setup / Field Guide / Comic Panel (component property 'Body')**: If the hand is terrible, shuffle it away and draw 7 again. After you keep, put one card on the bottom for each mulligan you took.
+- `2:43 > prop Text` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 03 — Setup / Field Guide / Speech Bubble (component property 'Text')**: Zones: Library = deck • Hand = cards available • Battlefield = stuff in play • Graveyard = used / destroyed • Exile = set apart.
+- `2:46 > prop Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 04 — Reading a Card / Field Guide / Page Header (component property 'Title')**: READING A MAGIC CARD
+- `2:46 > prop Subtitle` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 04 — Reading a Card / Field Guide / Page Header (component property 'Subtitle')**: Only five pieces matter at first.
+- `2:49 > prop Eyebrow` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 04 — Reading a Card / Field Guide / Comic Panel (component property 'Eyebrow')**: 1
+- `2:49 > prop Panel Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 04 — Reading a Card / Field Guide / Comic Panel (component property 'Panel Title')**: NAME
+- `2:49 > prop Body` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 04 — Reading a Card / Field Guide / Comic Panel (component property 'Body')**: Which card is this? Different full names can coexist even if they are the same character.
+- `2:53 > prop Eyebrow` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 04 — Reading a Card / Field Guide / Comic Panel (component property 'Eyebrow')**: 2
+- `2:53 > prop Panel Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 04 — Reading a Card / Field Guide / Comic Panel (component property 'Panel Title')**: MANA COST
+- `2:53 > prop Body` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 04 — Reading a Card / Field Guide / Comic Panel (component property 'Body')**: What do I pay? Numbers can be paid with any color; colored symbols require that color.
+- `2:57 > prop Eyebrow` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 04 — Reading a Card / Field Guide / Comic Panel (component property 'Eyebrow')**: 3
+- `2:57 > prop Panel Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 04 — Reading a Card / Field Guide / Comic Panel (component property 'Panel Title')**: TYPE LINE
+- `2:57 > prop Body` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 04 — Reading a Card / Field Guide / Comic Panel (component property 'Body')**: Creature, Artifact, Instant, Sorcery, Enchantment, Land, Equipment, and so on.
+- `2:61 > prop Eyebrow` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 04 — Reading a Card / Field Guide / Comic Panel (component property 'Eyebrow')**: 4
+- `2:61 > prop Panel Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 04 — Reading a Card / Field Guide / Comic Panel (component property 'Panel Title')**: RULES TEXT + P/T
+- `2:61 > prop Body` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 04 — Reading a Card / Field Guide / Comic Panel (component property 'Body')**: Read what the card does literally. Creature power / toughness tells you damage dealt / damage survived.
+- `2:66 > prop Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 05 — Turn Map / Field Guide / Page Header (component property 'Title')**: YOUR TURN
+- `2:66 > prop Subtitle` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 05 — Turn Map / Field Guide / Page Header (component property 'Subtitle')**: Repeat this loop until someone wins.
+- `2:69 > prop Eyebrow` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 05 — Turn Map / Field Guide / Comic Panel (component property 'Eyebrow')**: 1
+- `2:69 > prop Panel Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 05 — Turn Map / Field Guide / Comic Panel (component property 'Panel Title')**: BEGINNING
+- `2:69 > prop Body` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 05 — Turn Map / Field Guide / Comic Panel (component property 'Body')**: Untap everything. Handle upkeep effects. Draw a card.
+- `2:73 > prop Eyebrow` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 05 — Turn Map / Field Guide / Comic Panel (component property 'Eyebrow')**: 2
+- `2:73 > prop Panel Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 05 — Turn Map / Field Guide / Comic Panel (component property 'Panel Title')**: MAIN
+- `2:73 > prop Body` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 05 — Turn Map / Field Guide / Comic Panel (component property 'Body')**: Play a land. Cast creatures, artifacts, enchantments, sorceries, and other spells you can afford.
+- `2:77 > prop Eyebrow` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 05 — Turn Map / Field Guide / Comic Panel (component property 'Eyebrow')**: 3
+- `2:77 > prop Panel Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 05 — Turn Map / Field Guide / Comic Panel (component property 'Panel Title')**: COMBAT
+- `2:77 > prop Body` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 05 — Turn Map / Field Guide / Comic Panel (component property 'Body')**: Choose attackers. Opponent chooses blockers. Deal combat damage.
+- `2:81 > prop Eyebrow` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 05 — Turn Map / Field Guide / Comic Panel (component property 'Eyebrow')**: 4–5
+- `2:81 > prop Panel Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 05 — Turn Map / Field Guide / Comic Panel (component property 'Panel Title')**: MAIN + ENDING
+- `2:81 > prop Body` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 05 — Turn Map / Field Guide / Comic Panel (component property 'Body')**: Cast more things if you want. Then resolve end-step effects and clean up.
+- `2:85 > prop Text` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 05 — Turn Map / Field Guide / Speech Bubble (component property 'Text')**: Beginner rhythm: UNTAP → DRAW → LAND → CAST → ATTACK → CAST → PASS.
+- `2:88 > prop Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 06 — Casting / Field Guide / Page Header (component property 'Title')**: CASTING SPELLS
+- `2:88 > prop Subtitle` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 06 — Casting / Field Guide / Page Header (component property 'Subtitle')**: Pay mana. Follow the card. Ask for responses.
+- `2:91 > prop Eyebrow` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 06 — Casting / Field Guide / Comic Panel (component property 'Eyebrow')**: MANA
+- `2:91 > prop Panel Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 06 — Casting / Field Guide / Comic Panel (component property 'Panel Title')**: COLORS
+- `2:91 > prop Body` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 06 — Casting / Field Guide / Comic Panel (component property 'Body')**: Plains = white. Island = blue. Swamp = black. Mountain = red. Forest = green.
+- `2:95 > prop Eyebrow` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 06 — Casting / Field Guide / Comic Panel (component property 'Eyebrow')**: TIMING
+- `2:95 > prop Panel Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 06 — Casting / Field Guide / Comic Panel (component property 'Panel Title')**: WHEN CAN I CAST THIS?
+- `2:95 > prop Body` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 06 — Casting / Field Guide / Comic Panel (component property 'Body')**: Creatures, artifacts, enchantments, and sorceries: usually during your main phase. Instants and cards with flash: usually whenever you can respond. Sneak has its own combat window.
+- `2:99 > prop Eyebrow` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 06 — Casting / Field Guide / Comic Panel (component property 'Eyebrow')**: STACK
+- `2:99 > prop Panel Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 06 — Casting / Field Guide / Comic Panel (component property 'Panel Title')**: SIMPLE VERSION
+- `2:99 > prop Body` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 06 — Casting / Field Guide / Comic Panel (component property 'Body')**: If players respond to each other, the newest spell or ability resolves first. Before an important spell resolves, pause and ask: ‘Any response?’
+- `2:103 > prop Text` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 06 — Casting / Field Guide / Speech Bubble (component property 'Text')**: If a card says TARGET, choose that target when you cast it. If every target becomes illegal, the spell or ability does not resolve.
+- `2:106 > prop Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 07 — Combat / Field Guide / Page Header (component property 'Title')**: COMBAT!
+- `2:106 > prop Subtitle` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 07 — Combat / Field Guide / Page Header (component property 'Subtitle')**: Most first games are decided here.
+- `2:109 > prop Eyebrow` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 07 — Combat / Field Guide / Comic Panel (component property 'Eyebrow')**: STEP 1
+- `2:109 > prop Panel Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 07 — Combat / Field Guide / Comic Panel (component property 'Panel Title')**: DECLARE ATTACKERS
+- `2:109 > prop Body` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 07 — Combat / Field Guide / Comic Panel (component property 'Body')**: Choose creatures to attack. They usually tap. A creature normally cannot attack the turn it comes under your control unless it has haste.
+- `2:113 > prop Eyebrow` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 07 — Combat / Field Guide / Comic Panel (component property 'Eyebrow')**: STEP 2
+- `2:113 > prop Panel Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 07 — Combat / Field Guide / Comic Panel (component property 'Panel Title')**: DECLARE BLOCKERS
+- `2:113 > prop Body` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 07 — Combat / Field Guide / Comic Panel (component property 'Body')**: The defender chooses blockers.
+- `2:117 > prop Eyebrow` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 07 — Combat / Field Guide / Comic Panel (component property 'Eyebrow')**: STEP 3
+- `2:117 > prop Panel Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 07 — Combat / Field Guide / Comic Panel (component property 'Panel Title')**: SNEAK WINDOW
+- `2:117 > prop Body` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 07 — Combat / Field Guide / Comic Panel (component property 'Body')**: After blockers are declared, an unblocked attacker can become Sneak fuel.
+- `2:121 > prop Eyebrow` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 07 — Combat / Field Guide / Comic Panel (component property 'Eyebrow')**: STEP 4
+- `2:121 > prop Panel Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 07 — Combat / Field Guide / Comic Panel (component property 'Panel Title')**: DAMAGE
+- `2:121 > prop Body` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 07 — Combat / Field Guide / Comic Panel (component property 'Body')**: Blocked creatures fight. Unblocked attackers hit the player.
+- `2:125 > prop Text` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 07 — Combat / Field Guide / Speech Bubble (component property 'Text')**: Key words: Flying • Menace • First strike • Double strike • Deathtouch • Trample.
+- `2:128 > prop Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 08 — TMNT Mechanics / Field Guide / Page Header (component property 'Title')**: TMNT MECHANICS
+- `2:128 > prop Subtitle` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 08 — TMNT Mechanics / Field Guide / Page Header (component property 'Subtitle')**: These are the big ones you will actually see.
+- `2:131 > prop Eyebrow` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 08 — TMNT Mechanics / Field Guide / Comic Panel (component property 'Eyebrow')**: SNEAK
+- `2:131 > prop Panel Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 08 — TMNT Mechanics / Field Guide / Comic Panel (component property 'Panel Title')**: COMBAT TRICK
+- `2:131 > prop Body` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 08 — TMNT Mechanics / Field Guide / Comic Panel (component property 'Body')**: During your own declare blockers step, return an unblocked attacker you control to hand as part of paying a Sneak cost. A sneaked creature enters tapped and attacking.
+- `2:135 > prop Eyebrow` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 08 — TMNT Mechanics / Field Guide / Comic Panel (component property 'Eyebrow')**: MUTAGEN
+- `2:135 > prop Panel Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 08 — TMNT Mechanics / Field Guide / Comic Panel (component property 'Panel Title')**: GROW A CREATURE
+- `2:135 > prop Body` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 08 — TMNT Mechanics / Field Guide / Comic Panel (component property 'Body')**: Artifact token: pay 1, tap, sacrifice it — put a +1/+1 counter on target creature. Activate only as a sorcery.
+- `2:139 > prop Eyebrow` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 08 — TMNT Mechanics / Field Guide / Comic Panel (component property 'Eyebrow')**: ALLIANCE
+- `2:139 > prop Panel Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 08 — TMNT Mechanics / Field Guide / Comic Panel (component property 'Panel Title')**: TEAMWORK
+- `2:139 > prop Body` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 08 — TMNT Mechanics / Field Guide / Comic Panel (component property 'Body')**: In these decks, alliance abilities trigger when another creature you control enters.
+- `2:143 > prop Eyebrow` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 08 — TMNT Mechanics / Field Guide / Comic Panel (component property 'Eyebrow')**: DISAPPEAR
+- `2:143 > prop Panel Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 08 — TMNT Mechanics / Field Guide / Comic Panel (component property 'Panel Title')**: LEAVE + RETURN
+- `2:143 > prop Body` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 08 — TMNT Mechanics / Field Guide / Comic Panel (component property 'Body')**: These abilities care whether a permanent left the battlefield under your control this turn.
+- `2:147 > prop Text` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 08 — TMNT Mechanics / Field Guide / Speech Bubble (component property 'Text')**: Equipment attaches to creatures. Equip during your main phase at sorcery speed.
+- `2:150 > prop Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 09 — Choose Your Fighter / Field Guide / Page Header (component property 'Title')**: CHOOSE YOUR FIGHTER
+- `2:150 > prop Subtitle` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 09 — Choose Your Fighter / Field Guide / Page Header (component property 'Subtitle')**: Pick the vibe that sounds fun.
+- `2:184 > prop Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 10 — Leonardo + Raphael / Field Guide / Page Header (component property 'Title')**: DECK FIELD NOTES
+- `2:184 > prop Subtitle` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 10 — Leonardo + Raphael / Field Guide / Page Header (component property 'Subtitle')**: First-game plan — not a full strategy guide.
+- `2:188 > prop Deck Name` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 10 — Leonardo + Raphael / Frame / Field Guide / Deck Profile (component property 'Deck Name')**: LEONARDO
+- `2:188 > prop Style` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 10 — Leonardo + Raphael / Frame / Field Guide / Deck Profile (component property 'Style')**: WHITE • TEAMWORK / COUNTERS / SNEAK
+- `2:188 > prop Plan` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 10 — Leonardo + Raphael / Frame / Field Guide / Deck Profile (component property 'Plan')**: Build a coordinated board and turn small openings into big plays.
+- `2:188 > prop Tip` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 10 — Leonardo + Raphael / Frame / Field Guide / Deck Profile (component property 'Tip')**: FIRST TIP: Attack with something small — an unblocked attacker can become Sneak fuel.
+- `2:194 > prop Deck Name` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 10 — Leonardo + Raphael / Frame / Field Guide / Deck Profile (component property 'Deck Name')**: RAPHAEL
+- `2:194 > prop Style` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 10 — Leonardo + Raphael / Frame / Field Guide / Deck Profile (component property 'Style')**: RED • AGGRESSION / COMBAT
+- `2:194 > prop Plan` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 10 — Leonardo + Raphael / Frame / Field Guide / Deck Profile (component property 'Plan')**: Keep attacking and turn cards into immediate pressure.
+- `2:194 > prop Tip` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 10 — Leonardo + Raphael / Frame / Field Guide / Deck Profile (component property 'Tip')**: FIRST TIP: Momentum matters more than saving every card.
+- `2:201 > prop Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 11 — Donatello + Michelangelo / Field Guide / Page Header (component property 'Title')**: DECK FIELD NOTES
+- `2:201 > prop Subtitle` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 11 — Donatello + Michelangelo / Field Guide / Page Header (component property 'Subtitle')**: First-game plan — not a full strategy guide.
+- `2:205 > prop Deck Name` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 11 — Donatello + Michelangelo / Frame / Field Guide / Deck Profile (component property 'Deck Name')**: DONATELLO
+- `2:205 > prop Style` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 11 — Donatello + Michelangelo / Frame / Field Guide / Deck Profile (component property 'Style')**: BLUE • ARTIFACTS / INVENTION
+- `2:205 > prop Plan` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 11 — Donatello + Michelangelo / Frame / Field Guide / Deck Profile (component property 'Plan')**: Build an artifact engine and protect it with blue interaction.
+- `2:205 > prop Tip` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 11 — Donatello + Michelangelo / Frame / Field Guide / Deck Profile (component property 'Tip')**: FIRST TIP: Read your artifacts as a network, not isolated cards.
+- `2:211 > prop Deck Name` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 11 — Donatello + Michelangelo / Frame / Field Guide / Deck Profile (component property 'Deck Name')**: MICHELANGELO
+- `2:211 > prop Style` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 11 — Donatello + Michelangelo / Frame / Field Guide / Deck Profile (component property 'Style')**: GREEN • MUTAGEN / GROWTH
+- `2:211 > prop Plan` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 11 — Donatello + Michelangelo / Frame / Field Guide / Deck Profile (component property 'Plan')**: Create Mutagen, add counters, then win with giant swings.
+- `2:211 > prop Tip` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 11 — Donatello + Michelangelo / Frame / Field Guide / Deck Profile (component property 'Tip')**: FIRST TIP: Use Mutagen before the big attack when timing allows.
+- `2:218 > prop Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 12 — Splinter + Shredder / Field Guide / Page Header (component property 'Title')**: DECK FIELD NOTES
+- `2:218 > prop Subtitle` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 12 — Splinter + Shredder / Field Guide / Page Header (component property 'Subtitle')**: First-game plan — not a full strategy guide.
+- `2:222 > prop Deck Name` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 12 — Splinter + Shredder / Frame / Field Guide / Deck Profile (component property 'Deck Name')**: SPLINTER
+- `2:222 > prop Style` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 12 — Splinter + Shredder / Frame / Field Guide / Deck Profile (component property 'Style')**: BLACK • SNEAK / GRAVEYARD
+- `2:222 > prop Plan` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 12 — Splinter + Shredder / Frame / Field Guide / Deck Profile (component property 'Plan')**: Trade resources and reuse creatures while your Ninjas keep moving.
+- `2:222 > prop Tip` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 12 — Splinter + Shredder / Frame / Field Guide / Deck Profile (component property 'Tip')**: FIRST TIP: Returning a creature for Sneak can be value, not a loss.
+- `2:228 > prop Deck Name` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 12 — Splinter + Shredder / Frame / Field Guide / Deck Profile (component property 'Deck Name')**: SHREDDER
+- `2:228 > prop Style` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 12 — Splinter + Shredder / Frame / Field Guide / Deck Profile (component property 'Style')**: BLACK • REMOVAL / PRESSURE
+- `2:228 > prop Plan` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 12 — Splinter + Shredder / Frame / Field Guide / Deck Profile (component property 'Plan')**: Kill key threats and exploit sacrifice / leaving-the-battlefield effects.
+- `2:228 > prop Tip` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 12 — Splinter + Shredder / Frame / Field Guide / Deck Profile (component property 'Tip')**: FIRST TIP: Save removal for the card that actually matters.
+- `2:235 > prop Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 13 — Krang + B&R / Field Guide / Page Header (component property 'Title')**: DECK FIELD NOTES
+- `2:235 > prop Subtitle` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 13 — Krang + B&R / Field Guide / Page Header (component property 'Subtitle')**: First-game plan — not a full strategy guide.
+- `2:239 > prop Deck Name` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 13 — Krang + B&R / Frame / Field Guide / Deck Profile (component property 'Deck Name')**: KRANG
+- `2:239 > prop Style` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 13 — Krang + B&R / Frame / Field Guide / Deck Profile (component property 'Style')**: BLUE • ARTIFACT ENGINE / CONTROL
+- `2:239 > prop Plan` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 13 — Krang + B&R / Frame / Field Guide / Deck Profile (component property 'Plan')**: Fill the board with artifacts, reduce costs, and interfere with threats.
+- `2:239 > prop Tip` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 13 — Krang + B&R / Frame / Field Guide / Deck Profile (component property 'Tip')**: FIRST TIP: Count your artifacts before casting Krang.
+- `2:245 > prop Deck Name` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 13 — Krang + B&R / Frame / Field Guide / Deck Profile (component property 'Deck Name')**: BEBOP & ROCKSTEADY
+- `2:245 > prop Style` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 13 — Krang + B&R / Frame / Field Guide / Deck Profile (component property 'Style')**: BLACK/GREEN • BRUTE FORCE
+- `2:245 > prop Plan` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 13 — Krang + B&R / Frame / Field Guide / Deck Profile (component property 'Plan')**: Play huge threats and accept sacrifice / discard decisions to keep smashing.
+- `2:245 > prop Tip` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 13 — Krang + B&R / Frame / Field Guide / Deck Profile (component property 'Tip')**: FIRST TIP: Before attacking, know what you can sacrifice or discard.
+- `2:252 > prop Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 14 — April + Casey / Field Guide / Page Header (component property 'Title')**: DECK QUICK START
+- `2:252 > prop Subtitle` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 14 — April + Casey / Field Guide / Page Header (component property 'Subtitle')**: Two heroes. Two game plans. Your first turn starts here.
+- `2:256 > prop Deck Name` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 14 — April + Casey / Frame / Field Guide / Deck Profile (component property 'Deck Name')**: APRIL O'NEIL
+- `2:256 > prop Style` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 14 — April + Casey / Frame / Field Guide / Deck Profile (component property 'Style')**: BLUE • CARD DRAW / CONTROL
+- `2:256 > prop Plan` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 14 — April + Casey / Frame / Field Guide / Deck Profile (component property 'Plan')**: Draw cards, slow threats, and save your answers for the plays that matter.
+- `2:256 > prop Tip` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 14 — April + Casey / Frame / Field Guide / Deck Profile (component property 'Tip')**: FIRST TIP: Save answers for the biggest threats.
+- `2:262 > prop Deck Name` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 14 — April + Casey / Frame / Field Guide / Deck Profile (component property 'Deck Name')**: CASEY JONES
+- `2:262 > prop Style` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 14 — April + Casey / Frame / Field Guide / Deck Profile (component property 'Style')**: RED • GEAR / DIRECT DAMAGE
+- `2:262 > prop Plan` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 14 — April + Casey / Frame / Field Guide / Deck Profile (component property 'Plan')**: Turn gear and Robots into fast, steady pressure.
+- `2:262 > prop Tip` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 14 — April + Casey / Frame / Field Guide / Deck Profile (component property 'Tip')**: FIRST TIP: Cast damage-boosting artifacts before combat to hit harder.
+- `2:269 > prop Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 15 — Table Cheat Sheet / Field Guide / Page Header (component property 'Title')**: KEEP THIS PAGE OPEN
+- `2:269 > prop Subtitle` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 15 — Table Cheat Sheet / Field Guide / Page Header (component property 'Subtitle')**: Table cheat sheet for the first game.
+- `2:272 > prop Eyebrow` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 15 — Table Cheat Sheet / Field Guide / Comic Panel (component property 'Eyebrow')**: TURN LOOP
+- `2:272 > prop Panel Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 15 — Table Cheat Sheet / Field Guide / Comic Panel (component property 'Panel Title')**: EVERY TURN
+- `2:272 > prop Body` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 15 — Table Cheat Sheet / Field Guide / Comic Panel (component property 'Body')**: UNTAP → UPKEEP → DRAW → MAIN → COMBAT → MAIN → END. Play one land per turn. Cast what you can afford. Attack when it helps.
+- `2:276 > prop Eyebrow` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 15 — Table Cheat Sheet / Field Guide / Comic Panel (component property 'Eyebrow')**: COMBAT
+- `2:276 > prop Panel Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 15 — Table Cheat Sheet / Field Guide / Comic Panel (component property 'Panel Title')**: CHECKLIST
+- `2:276 > prop Body` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 15 — Table Cheat Sheet / Field Guide / Comic Panel (component property 'Body')**: 1. Attackers?  2. Attack triggers?  3. Blockers?  4. Sneak window?  5. First / double-strike damage?  6. Normal damage?  7. Combat-damage triggers?
+- `2:280 > prop Text` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 15 — Table Cheat Sheet / Field Guide / Speech Bubble (component property 'Text')**: When confused: read the card out loud. Look for TARGET, ATTACKS, ENTERS, DIES, LEAVES, or COMBAT DAMAGE.
+- `2:282 > prop Eyebrow` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 15 — Table Cheat Sheet / Field Guide / Comic Panel (component property 'Eyebrow')**: WIN
+- `2:282 > prop Panel Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 15 — Table Cheat Sheet / Field Guide / Comic Panel (component property 'Panel Title')**: HOW THE GAME ENDS
+- `2:282 > prop Body` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 15 — Table Cheat Sheet / Field Guide / Comic Panel (component property 'Body')**: Most games end when a player reaches 0 life. You also lose if you must draw from an empty library.
+- `2:287 > prop Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 16 — Feedback / Field Guide / Page Header (component property 'Title')**: ONE-MINUTE FEEDBACK
+- `2:287 > prop Subtitle` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 16 — Feedback / Field Guide / Page Header (component property 'Subtitle')**: Human fun testing — short answers are perfect.
+- `2:290 > prop Eyebrow` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 16 — Feedback / Field Guide / Comic Panel (component property 'Eyebrow')**: RATE IT
+- `2:290 > prop Panel Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 16 — Feedback / Field Guide / Comic Panel (component property 'Panel Title')**: FUN?
+- `2:290 > prop Body` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 16 — Feedback / Field Guide / Comic Panel (component property 'Body')**: Circle 1–5 after the game. How fun was your deck? How easy was it to understand? Would you play it again?
+- `2:294 > prop Eyebrow` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 16 — Feedback / Field Guide / Comic Panel (component property 'Eyebrow')**: WRITE IT
+- `2:294 > prop Panel Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 16 — Feedback / Field Guide / Comic Panel (component property 'Panel Title')**: FAVORITE MOMENT
+- `2:294 > prop Body` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 16 — Feedback / Field Guide / Comic Panel (component property 'Body')**: What was the coolest thing that happened?
+- `2:298 > prop Eyebrow` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 16 — Feedback / Field Guide / Comic Panel (component property 'Eyebrow')**: WRITE IT
+- `2:298 > prop Panel Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 16 — Feedback / Field Guide / Comic Panel (component property 'Panel Title')**: MOST CONFUSING CARD / RULE
+- `2:298 > prop Body` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 16 — Feedback / Field Guide / Comic Panel (component property 'Body')**: What slowed the game down or needed explanation?
+- `2:302 > prop Eyebrow` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 16 — Feedback / Field Guide / Comic Panel (component property 'Eyebrow')**: WRITE IT
+- `2:302 > prop Panel Title` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 16 — Feedback / Field Guide / Comic Panel (component property 'Panel Title')**: ONE THING YOU WOULD CHANGE
+- `2:302 > prop Body` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 16 — Feedback / Field Guide / Comic Panel (component property 'Body')**: What would make the deck or guide easier / more fun?
+- `2:306 > prop Text` **Page 1 / FIELD GUIDE 0.3 — 16 PAGE BOARD / 16 — Feedback / Field Guide / Speech Bubble (component property 'Text')**: Confusion is useful evidence. Write it down instead of silently teaching around it.
+- `33:187 > prop Title` **Page 1 / 09 — CHOOSE YOUR FIGHTER — ART PASS v0.4 DRAFT / Field Guide / Page Header (component property 'Title')**: CHOOSE YOUR FIGHTER
+- `33:187 > prop Subtitle` **Page 1 / 09 — CHOOSE YOUR FIGHTER — ART PASS v0.4 DRAFT / Field Guide / Page Header (component property 'Subtitle')**: Pick the vibe that sounds fun.
+- `33:258 > prop Title` **Page 1 / 02 — WELCOME TO THE SEWER — ART PASS v0.4 DRAFT / Field Guide / Page Header (component property 'Title')** (hidden in Figma): WELCOME TO THE SEWER
+- `33:258 > prop Subtitle` **Page 1 / 02 — WELCOME TO THE SEWER — ART PASS v0.4 DRAFT / Field Guide / Page Header (component property 'Subtitle')** (hidden in Figma): No Magic experience required.
+- `33:259 > prop Eyebrow` **Page 1 / 02 — WELCOME TO THE SEWER — ART PASS v0.4 DRAFT / Field Guide / Comic Panel (component property 'Eyebrow')** (hidden in Figma): 3-MINUTE VERSION
+- `33:259 > prop Panel Title` **Page 1 / 02 — WELCOME TO THE SEWER — ART PASS v0.4 DRAFT / Field Guide / Comic Panel (component property 'Panel Title')** (hidden in Figma): THE WHOLE GAME
+- `33:259 > prop Body` **Page 1 / 02 — WELCOME TO THE SEWER — ART PASS v0.4 DRAFT / Field Guide / Comic Panel (component property 'Body')** (hidden in Figma): Start at 20 life and draw 7 cards. Play a land, tap lands for mana, and cast cards. Attack with creatures and defend with blockers. Get your opponent to 0 before they get you.
+- `33:260 > prop Text` **Page 1 / 02 — WELCOME TO THE SEWER — ART PASS v0.4 DRAFT / Field Guide / Speech Bubble (component property 'Text')** (hidden in Figma): If a card says something more specific than this guide, the card wins.
+- `33:261 > prop Eyebrow` **Page 1 / 02 — WELCOME TO THE SEWER — ART PASS v0.4 DRAFT / Field Guide / Comic Panel (component property 'Eyebrow')** (hidden in Figma): FIRST GAME
+- `33:261 > prop Panel Title` **Page 1 / 02 — WELCOME TO THE SEWER — ART PASS v0.4 DRAFT / Field Guide / Comic Panel (component property 'Panel Title')** (hidden in Figma): KEEP IT SIMPLE
+- `33:261 > prop Body` **Page 1 / 02 — WELCOME TO THE SEWER — ART PASS v0.4 DRAFT / Field Guide / Comic Panel (component property 'Body')** (hidden in Figma): Choose the character that sounds fun. Keep the turn, combat, and TMNT mechanics pages nearby. Use the separate Rules Reference only when a technical question actually comes up.
+- `33:262 > prop Text` **Page 1 / 02 — WELCOME TO THE SEWER — ART PASS v0.4 DRAFT / Field Guide / Burst Badge (component property 'Text')** (hidden in Figma): START!

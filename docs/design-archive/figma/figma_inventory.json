@@ -1,0 +1,1230 @@
+{
+  "schema": "tmt-figma-archive-inventory/1",
+  "captured": "2026-12-12",
+  "source": "Figma MCP connection, read-only (get_metadata); node trees for pages listed under metadata_file",
+  "note": "Node IDs are Figma-internal and valid only inside the native .fig file or the live Figma file. Sizes are Figma units (treated as device-independent pixels).",
+  "files": [
+    {
+      "title": "GUI Design HQ & Roadmap",
+      "file_key": "qToGMEZKe2X74Yu6ba0eJ7",
+      "url": "https://www.figma.com/design/qToGMEZKe2X74Yu6ba0eJ7",
+      "products": [
+        "DECKDAEMON / Cardcade GUI",
+        "GUI strategy (Sewer Board, Cardcade Viewer roadmap only)"
+      ],
+      "status": "Primary DECKDAEMON design home; v0.3 accepted and implemented; v0.4 visual design accepted as engineering reference (HQ, Issue #447, 2026-12-01), implementation only through separately scoped directives, full implementation and release not approved (see STATUS_REGISTER.md)",
+      "pages": [
+        {
+          "id": "0:1",
+          "name": "Page 1",
+          "metadata_file": "metadata/gui-design-hq-and-roadmap.page-1.xml",
+          "top_level": [
+            {
+              "id": "1:2",
+              "type": "frame",
+              "name": "Mutants the Gathering — GUI Strategy Board",
+              "width": 1104,
+              "height": 1157,
+              "children": [
+                {
+                  "id": "1:3",
+                  "type": "frame",
+                  "name": "01 — Design Mission",
+                  "width": 1032,
+                  "height": 189
+                },
+                {
+                  "id": "1:8",
+                  "type": "frame",
+                  "name": "02 — Product Roadmap",
+                  "width": 1032,
+                  "height": 283
+                },
+                {
+                  "id": "1:35",
+                  "type": "frame",
+                  "name": "03 — Shared Foundations",
+                  "width": 1032,
+                  "height": 200
+                },
+                {
+                  "id": "1:41",
+                  "type": "frame",
+                  "name": "04 — Engineering Boundary",
+                  "width": 1032,
+                  "height": 149
+                },
+                {
+                  "id": "1:46",
+                  "type": "frame",
+                  "name": "05 — Next Move",
+                  "width": 1032,
+                  "height": 124
+                }
+              ]
+            },
+            {
+              "id": "5:26",
+              "type": "symbol",
+              "name": "DECKDAEMON / Deck Selector / base",
+              "width": 272,
+              "height": 42
+            },
+            {
+              "id": "5:31",
+              "type": "symbol",
+              "name": "DECKDAEMON / Status / warning",
+              "width": 232,
+              "height": 34
+            },
+            {
+              "id": "5:33",
+              "type": "frame",
+              "name": "DECKDAEMON — Visual Concept v0.1 / Desktop 1440",
+              "width": 1440,
+              "height": 987,
+              "children": [
+                {
+                  "id": "5:34",
+                  "type": "frame",
+                  "name": "Top Bar",
+                  "width": 1376,
+                  "height": 83
+                },
+                {
+                  "id": "5:41",
+                  "type": "frame",
+                  "name": "Application Content",
+                  "width": 1330,
+                  "height": 760
+                },
+                {
+                  "id": "5:130",
+                  "type": "frame",
+                  "name": "Status Bar",
+                  "width": 1376,
+                  "height": 40
+                }
+              ]
+            },
+            {
+              "id": "5:134",
+              "type": "frame",
+              "name": "DECKDAEMON / Reusable components v0.1",
+              "width": 310,
+              "height": 192,
+              "children": [
+                {
+                  "id": "5:137",
+                  "type": "instance",
+                  "name": "DECKDAEMON / Deck Selector / base",
+                  "width": 272,
+                  "height": 42
+                },
+                {
+                  "id": "5:142",
+                  "type": "instance",
+                  "name": "DECKDAEMON / Status / warning",
+                  "width": 232,
+                  "height": 34
+                }
+              ]
+            },
+            {
+              "id": "6:48",
+              "type": "frame",
+              "name": "DECKDAEMON — Visual Concept v0.1 / Compact Desktop",
+              "width": 1100,
+              "height": 739,
+              "children": [
+                {
+                  "id": "6:49",
+                  "type": "frame",
+                  "name": "Compact / Masthead",
+                  "width": 1052,
+                  "height": 50
+                },
+                {
+                  "id": "6:52",
+                  "type": "frame",
+                  "name": "Compact / Content",
+                  "width": 1052,
+                  "height": 586
+                }
+              ]
+            },
+            {
+              "id": "6:124",
+              "type": "frame",
+              "name": "DECKDAEMON v0.1 — HQ handoff specification",
+              "width": 585,
+              "height": 742
+            },
+            {
+              "id": "8:89",
+              "type": "frame",
+              "name": "DECKDAEMON — Visual Concept v0.3 / Desktop 1440",
+              "width": 1440,
+              "height": 987,
+              "children": [
+                {
+                  "id": "8:90",
+                  "type": "frame",
+                  "name": "Top Bar",
+                  "width": 1376,
+                  "height": 83
+                },
+                {
+                  "id": "8:97",
+                  "type": "frame",
+                  "name": "Application Content",
+                  "width": 1376,
+                  "height": 760
+                },
+                {
+                  "id": "8:146",
+                  "type": "frame",
+                  "name": "Status Bar",
+                  "width": 1376,
+                  "height": 40
+                },
+                {
+                  "id": "13:970",
+                  "type": "frame",
+                  "name": "Mutagen signal / decorative",
+                  "width": 112,
+                  "height": 30
+                }
+              ]
+            },
+            {
+              "id": "8:150",
+              "type": "frame",
+              "name": "DECKDAEMON — Visual Concept v0.3 / Compact Desktop",
+              "width": 1100,
+              "height": 749,
+              "children": [
+                {
+                  "id": "8:151",
+                  "type": "frame",
+                  "name": "Compact / Masthead",
+                  "width": 1052,
+                  "height": 50
+                },
+                {
+                  "id": "8:154",
+                  "type": "frame",
+                  "name": "Compact / Content",
+                  "width": 1052,
+                  "height": 596
+                },
+                {
+                  "id": "13:978",
+                  "type": "frame",
+                  "name": "Mutagen signal / decorative",
+                  "width": 112,
+                  "height": 30
+                }
+              ]
+            },
+            {
+              "id": "10:171",
+              "type": "symbol",
+              "name": "DECKDAEMON / Character Avatar / APRIL O’NEIL",
+              "width": 34,
+              "height": 34
+            },
+            {
+              "id": "10:177",
+              "type": "symbol",
+              "name": "DECKDAEMON / Character Avatar / BEBOP & ROCKSTEADY",
+              "width": 34,
+              "height": 34
+            },
+            {
+              "id": "10:183",
+              "type": "symbol",
+              "name": "DECKDAEMON / Character Avatar / CASEY JONES",
+              "width": 34,
+              "height": 34
+            },
+            {
+              "id": "10:189",
+              "type": "symbol",
+              "name": "DECKDAEMON / Character Avatar / DONATELLO",
+              "width": 34,
+              "height": 34
+            },
+            {
+              "id": "10:195",
+              "type": "symbol",
+              "name": "DECKDAEMON / Character Avatar / KRANG",
+              "width": 34,
+              "height": 34
+            },
+            {
+              "id": "10:201",
+              "type": "symbol",
+              "name": "DECKDAEMON / Character Avatar / LEONARDO",
+              "width": 34,
+              "height": 34
+            },
+            {
+              "id": "10:207",
+              "type": "symbol",
+              "name": "DECKDAEMON / Character Avatar / MICHELANGELO",
+              "width": 34,
+              "height": 34
+            },
+            {
+              "id": "10:213",
+              "type": "symbol",
+              "name": "DECKDAEMON / Character Avatar / RAPHAEL",
+              "width": 34,
+              "height": 34
+            },
+            {
+              "id": "10:219",
+              "type": "symbol",
+              "name": "DECKDAEMON / Character Avatar / SHREDDER",
+              "width": 34,
+              "height": 34
+            },
+            {
+              "id": "10:225",
+              "type": "symbol",
+              "name": "DECKDAEMON / Character Avatar / SPLINTER",
+              "width": 34,
+              "height": 34
+            },
+            {
+              "id": "37:191",
+              "type": "frame",
+              "name": "DECKDAEMON v0.4 / Full / 1440 × 987",
+              "width": 1440,
+              "height": 987,
+              "children": [
+                {
+                  "id": "37:1933",
+                  "type": "frame",
+                  "name": "Masthead",
+                  "width": 1392,
+                  "height": 72
+                },
+                {
+                  "id": "37:1934",
+                  "type": "frame",
+                  "name": "Character navigation",
+                  "width": 308,
+                  "height": 819
+                },
+                {
+                  "id": "37:1935",
+                  "type": "frame",
+                  "name": "Historical inspector",
+                  "width": 1068,
+                  "height": 819
+                },
+                {
+                  "id": "37:1936",
+                  "type": "frame",
+                  "name": "Read-only status bar",
+                  "width": 1392,
+                  "height": 24
+                }
+              ]
+            },
+            {
+              "id": "37:864",
+              "type": "frame",
+              "name": "DECKDAEMON v0.4 / Standard / 1320 × 820",
+              "width": 1320,
+              "height": 820,
+              "children": [
+                {
+                  "id": "37:1937",
+                  "type": "frame",
+                  "name": "Masthead",
+                  "width": 1288,
+                  "height": 72
+                },
+                {
+                  "id": "37:1938",
+                  "type": "frame",
+                  "name": "Character navigation",
+                  "width": 308,
+                  "height": 668
+                },
+                {
+                  "id": "37:1939",
+                  "type": "frame",
+                  "name": "Historical inspector",
+                  "width": 964,
+                  "height": 668
+                },
+                {
+                  "id": "37:1940",
+                  "type": "frame",
+                  "name": "Read-only status bar",
+                  "width": 1288,
+                  "height": 24
+                }
+              ]
+            },
+            {
+              "id": "37:1537",
+              "type": "frame",
+              "name": "DECKDAEMON v0.4 / Compact / 1100 × 720",
+              "width": 1100,
+              "height": 720,
+              "children": [
+                {
+                  "id": "37:1941",
+                  "type": "frame",
+                  "name": "Masthead",
+                  "width": 1068,
+                  "height": 72
+                },
+                {
+                  "id": "37:1942",
+                  "type": "frame",
+                  "name": "Character navigation",
+                  "width": 308,
+                  "height": 568
+                },
+                {
+                  "id": "37:1943",
+                  "type": "frame",
+                  "name": "Historical inspector",
+                  "width": 744,
+                  "height": 568
+                },
+                {
+                  "id": "37:1944",
+                  "type": "frame",
+                  "name": "Read-only status bar",
+                  "width": 1068,
+                  "height": 24
+                }
+              ]
+            },
+            {
+              "id": "37:1901",
+              "type": "frame",
+              "name": "DECKDAEMON v0.4 — Reusable interface components",
+              "width": 3100,
+              "height": 1640,
+              "children": [
+                {
+                  "id": "37:1925",
+                  "type": "frame",
+                  "name": "DECKDAEMON v0.4 / Roster row",
+                  "width": 308,
+                  "height": 168
+                },
+                {
+                  "id": "37:1926",
+                  "type": "symbol",
+                  "name": "DECKDAEMON v0.4 / Historical baseline navigation",
+                  "width": 284,
+                  "height": 56
+                },
+                {
+                  "id": "37:1929",
+                  "type": "instance",
+                  "name": "DECKDAEMON / Status / warning",
+                  "width": 232,
+                  "height": 34
+                },
+                {
+                  "id": "37:2042",
+                  "type": "symbol",
+                  "name": "DECKDAEMON v0.4 / Dossier / Full",
+                  "width": 1068,
+                  "height": 208
+                },
+                {
+                  "id": "37:2072",
+                  "type": "symbol",
+                  "name": "DECKDAEMON v0.4 / Evidence reader / Full",
+                  "width": 1068,
+                  "height": 431
+                },
+                {
+                  "id": "37:2193",
+                  "type": "symbol",
+                  "name": "DECKDAEMON v0.4 / Dossier / Standard",
+                  "width": 964,
+                  "height": 172
+                },
+                {
+                  "id": "37:2223",
+                  "type": "symbol",
+                  "name": "DECKDAEMON v0.4 / Evidence reader / Standard",
+                  "width": 964,
+                  "height": 316
+                },
+                {
+                  "id": "37:2341",
+                  "type": "symbol",
+                  "name": "DECKDAEMON v0.4 / Dossier / Compact",
+                  "width": 744,
+                  "height": 144
+                },
+                {
+                  "id": "37:2371",
+                  "type": "symbol",
+                  "name": "DECKDAEMON v0.4 / Evidence reader / Compact",
+                  "width": 744,
+                  "height": 252
+                },
+                {
+                  "id": "37:2396",
+                  "type": "symbol",
+                  "name": "DECKDAEMON v0.4 / Evidence status / NOT LOADED",
+                  "width": 1060,
+                  "height": 78
+                },
+                {
+                  "id": "37:2399",
+                  "type": "symbol",
+                  "name": "DECKDAEMON v0.4 / Evidence status / SOURCE LOADED",
+                  "width": 1060,
+                  "height": 78
+                },
+                {
+                  "id": "37:2402",
+                  "type": "symbol",
+                  "name": "DECKDAEMON v0.4 / Evidence status / SOURCE REJECTED",
+                  "width": 1060,
+                  "height": 78
+                },
+                {
+                  "id": "37:2405",
+                  "type": "symbol",
+                  "name": "DECKDAEMON v0.4 / Evidence status / VERIFIED — ONLY IF ESTABLISHED",
+                  "width": 1060,
+                  "height": 78
+                },
+                {
+                  "id": "37:3934",
+                  "type": "frame",
+                  "name": "Reduced-height roster — end position design",
+                  "width": 308,
+                  "height": 400
+                }
+              ]
+            },
+            {
+              "id": "37:5548",
+              "type": "spec-block",
+              "name": "DECKDAEMON v0.4 — Review & developer handoff",
+              "width": 850,
+              "height": 1100
+            }
+          ],
+          "components": [
+            {
+              "id": "5:26",
+              "name": "DECKDAEMON / Deck Selector / base",
+              "width": 272,
+              "height": 42
+            },
+            {
+              "id": "5:31",
+              "name": "DECKDAEMON / Status / warning",
+              "width": 232,
+              "height": 34
+            },
+            {
+              "id": "10:171",
+              "name": "DECKDAEMON / Character Avatar / APRIL O’NEIL",
+              "width": 34,
+              "height": 34
+            },
+            {
+              "id": "10:177",
+              "name": "DECKDAEMON / Character Avatar / BEBOP & ROCKSTEADY",
+              "width": 34,
+              "height": 34
+            },
+            {
+              "id": "10:183",
+              "name": "DECKDAEMON / Character Avatar / CASEY JONES",
+              "width": 34,
+              "height": 34
+            },
+            {
+              "id": "10:189",
+              "name": "DECKDAEMON / Character Avatar / DONATELLO",
+              "width": 34,
+              "height": 34
+            },
+            {
+              "id": "10:195",
+              "name": "DECKDAEMON / Character Avatar / KRANG",
+              "width": 34,
+              "height": 34
+            },
+            {
+              "id": "10:201",
+              "name": "DECKDAEMON / Character Avatar / LEONARDO",
+              "width": 34,
+              "height": 34
+            },
+            {
+              "id": "10:207",
+              "name": "DECKDAEMON / Character Avatar / MICHELANGELO",
+              "width": 34,
+              "height": 34
+            },
+            {
+              "id": "10:213",
+              "name": "DECKDAEMON / Character Avatar / RAPHAEL",
+              "width": 34,
+              "height": 34
+            },
+            {
+              "id": "10:219",
+              "name": "DECKDAEMON / Character Avatar / SHREDDER",
+              "width": 34,
+              "height": 34
+            },
+            {
+              "id": "10:225",
+              "name": "DECKDAEMON / Character Avatar / SPLINTER",
+              "width": 34,
+              "height": 34
+            },
+            {
+              "id": "37:1904",
+              "name": "State=Default",
+              "width": 284,
+              "height": 40
+            },
+            {
+              "id": "37:1911",
+              "name": "State=Selected",
+              "width": 284,
+              "height": 40
+            },
+            {
+              "id": "37:1918",
+              "name": "State=Focus",
+              "width": 284,
+              "height": 40
+            },
+            {
+              "id": "37:1926",
+              "name": "DECKDAEMON v0.4 / Historical baseline navigation",
+              "width": 284,
+              "height": 56
+            },
+            {
+              "id": "37:2042",
+              "name": "DECKDAEMON v0.4 / Dossier / Full",
+              "width": 1068,
+              "height": 208
+            },
+            {
+              "id": "37:2072",
+              "name": "DECKDAEMON v0.4 / Evidence reader / Full",
+              "width": 1068,
+              "height": 431
+            },
+            {
+              "id": "37:2193",
+              "name": "DECKDAEMON v0.4 / Dossier / Standard",
+              "width": 964,
+              "height": 172
+            },
+            {
+              "id": "37:2223",
+              "name": "DECKDAEMON v0.4 / Evidence reader / Standard",
+              "width": 964,
+              "height": 316
+            },
+            {
+              "id": "37:2341",
+              "name": "DECKDAEMON v0.4 / Dossier / Compact",
+              "width": 744,
+              "height": 144
+            },
+            {
+              "id": "37:2371",
+              "name": "DECKDAEMON v0.4 / Evidence reader / Compact",
+              "width": 744,
+              "height": 252
+            },
+            {
+              "id": "37:2396",
+              "name": "DECKDAEMON v0.4 / Evidence status / NOT LOADED",
+              "width": 1060,
+              "height": 78
+            },
+            {
+              "id": "37:2399",
+              "name": "DECKDAEMON v0.4 / Evidence status / SOURCE LOADED",
+              "width": 1060,
+              "height": 78
+            },
+            {
+              "id": "37:2402",
+              "name": "DECKDAEMON v0.4 / Evidence status / SOURCE REJECTED",
+              "width": 1060,
+              "height": 78
+            },
+            {
+              "id": "37:2405",
+              "name": "DECKDAEMON v0.4 / Evidence status / VERIFIED — ONLY IF ESTABLISHED",
+              "width": 1060,
+              "height": 78
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "DECKDAEMON (standalone v0.1 concept)",
+      "file_key": "oDbNgNNXyz0xMVNx6kMfwY",
+      "url": "https://www.figma.com/design/oDbNgNNXyz0xMVNx6kMfwY",
+      "products": [
+        "DECKDAEMON v0.1 concept"
+      ],
+      "status": "Superseded by GUI Design HQ & Roadmap",
+      "pages": [
+        {
+          "id": "0:1",
+          "name": "Page 1",
+          "metadata_file": "metadata/deckdaemon-v0.1-standalone.page-1.xml",
+          "top_level": [
+            {
+              "id": "1:17",
+              "type": "symbol",
+              "name": "DD / Deck selector tile",
+              "width": 208,
+              "height": 64
+            },
+            {
+              "id": "1:21",
+              "type": "frame",
+              "name": "DECKDAEMON / Main desktop / 1440 × 900",
+              "width": 1440,
+              "height": 900
+            },
+            {
+              "id": "1:105",
+              "type": "frame",
+              "name": "DECKDAEMON / Compact desktop / 1024 × 768",
+              "width": 1024,
+              "height": 768
+            },
+            {
+              "id": "1:128",
+              "type": "frame",
+              "name": "SPEC / Design handoff notes",
+              "width": 1440,
+              "height": 360
+            }
+          ],
+          "components": [
+            {
+              "id": "1:17",
+              "name": "DD / Deck selector tile",
+              "width": 208,
+              "height": 64
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Mutants the Gathering — Field Guide 0.3 (shared Field Guide / Underground Press file; title from the saved local copy)",
+      "file_key": "4uyw9NxWRCAaP3dD3iO1Wn",
+      "url": "https://www.figma.com/design/4uyw9NxWRCAaP3dD3iO1Wn",
+      "products": [
+        "New Player Field Guide",
+        "The Underground Press (closed; archive only)"
+      ],
+      "status": "Field Guide 0.3 board plus v0.4 art-pass drafts; Underground Press pages archived without inspection",
+      "pages": [
+        {
+          "id": "0:1",
+          "name": "Page 1",
+          "metadata_file": "metadata/field-guide.page-1.xml",
+          "top_level": [
+            {
+              "id": "1:36",
+              "type": "frame",
+              "name": "— COMPONENTS —",
+              "width": 400,
+              "height": 642,
+              "hidden": true,
+              "children": [
+                {
+                  "id": "1:37",
+                  "type": "symbol",
+                  "name": "Field Guide / Page Header",
+                  "width": 360,
+                  "height": 66
+                },
+                {
+                  "id": "1:40",
+                  "type": "symbol",
+                  "name": "Field Guide / Comic Panel",
+                  "width": 360,
+                  "height": 88
+                },
+                {
+                  "id": "1:44",
+                  "type": "symbol",
+                  "name": "Field Guide / Speech Bubble",
+                  "width": 320,
+                  "height": 47
+                },
+                {
+                  "id": "1:46",
+                  "type": "symbol",
+                  "name": "Field Guide / Burst Badge",
+                  "width": 128,
+                  "height": 54
+                },
+                {
+                  "id": "1:48",
+                  "type": "symbol",
+                  "name": "Field Guide / Deck Profile",
+                  "width": 170,
+                  "height": 251
+                }
+              ]
+            },
+            {
+              "id": "2:2",
+              "type": "frame",
+              "name": "FIELD GUIDE 0.3 — 16 PAGE BOARD",
+              "width": 1700,
+              "height": 3860,
+              "children": [
+                {
+                  "id": "2:3",
+                  "type": "frame",
+                  "name": "01 — Cover",
+                  "width": 396,
+                  "height": 612
+                },
+                {
+                  "id": "2:11",
+                  "type": "frame",
+                  "name": "02 — Welcome",
+                  "width": 396,
+                  "height": 612
+                },
+                {
+                  "id": "2:27",
+                  "type": "frame",
+                  "name": "03 — Setup",
+                  "width": 396,
+                  "height": 612
+                },
+                {
+                  "id": "2:45",
+                  "type": "frame",
+                  "name": "04 — Reading a Card",
+                  "width": 396,
+                  "height": 612
+                },
+                {
+                  "id": "2:65",
+                  "type": "frame",
+                  "name": "05 — Turn Map",
+                  "width": 396,
+                  "height": 612
+                },
+                {
+                  "id": "2:87",
+                  "type": "frame",
+                  "name": "06 — Casting",
+                  "width": 396,
+                  "height": 612
+                },
+                {
+                  "id": "2:105",
+                  "type": "frame",
+                  "name": "07 — Combat",
+                  "width": 396,
+                  "height": 612
+                },
+                {
+                  "id": "2:127",
+                  "type": "frame",
+                  "name": "08 — TMNT Mechanics",
+                  "width": 396,
+                  "height": 612
+                },
+                {
+                  "id": "2:149",
+                  "type": "frame",
+                  "name": "09 — Choose Your Fighter",
+                  "width": 396,
+                  "height": 612
+                },
+                {
+                  "id": "2:183",
+                  "type": "frame",
+                  "name": "10 — Leonardo + Raphael",
+                  "width": 396,
+                  "height": 612
+                },
+                {
+                  "id": "2:200",
+                  "type": "frame",
+                  "name": "11 — Donatello + Michelangelo",
+                  "width": 396,
+                  "height": 612
+                },
+                {
+                  "id": "2:217",
+                  "type": "frame",
+                  "name": "12 — Splinter + Shredder",
+                  "width": 396,
+                  "height": 612
+                },
+                {
+                  "id": "2:234",
+                  "type": "frame",
+                  "name": "13 — Krang + B&R",
+                  "width": 396,
+                  "height": 612
+                },
+                {
+                  "id": "2:251",
+                  "type": "frame",
+                  "name": "14 — April + Casey",
+                  "width": 396,
+                  "height": 612
+                },
+                {
+                  "id": "2:268",
+                  "type": "frame",
+                  "name": "15 — Table Cheat Sheet",
+                  "width": 396,
+                  "height": 612
+                },
+                {
+                  "id": "2:286",
+                  "type": "frame",
+                  "name": "16 — Feedback",
+                  "width": 396,
+                  "height": 612
+                }
+              ]
+            },
+            {
+              "id": "33:185",
+              "type": "frame",
+              "name": "09 — CHOOSE YOUR FIGHTER — ART PASS v0.4 DRAFT",
+              "width": 396,
+              "height": 612,
+              "children": [
+                {
+                  "id": "33:187",
+                  "type": "instance",
+                  "name": "Field Guide / Page Header",
+                  "width": 360,
+                  "height": 74
+                },
+                {
+                  "id": "33:188",
+                  "type": "frame",
+                  "name": "Frame",
+                  "width": 360,
+                  "height": 39
+                },
+                {
+                  "id": "33:191",
+                  "type": "frame",
+                  "name": "Frame",
+                  "width": 360,
+                  "height": 39
+                },
+                {
+                  "id": "33:194",
+                  "type": "frame",
+                  "name": "Frame",
+                  "width": 360,
+                  "height": 39
+                },
+                {
+                  "id": "33:197",
+                  "type": "frame",
+                  "name": "Frame",
+                  "width": 360,
+                  "height": 39
+                },
+                {
+                  "id": "33:200",
+                  "type": "frame",
+                  "name": "Frame",
+                  "width": 360,
+                  "height": 39
+                },
+                {
+                  "id": "33:203",
+                  "type": "frame",
+                  "name": "Frame",
+                  "width": 360,
+                  "height": 39
+                },
+                {
+                  "id": "33:206",
+                  "type": "frame",
+                  "name": "Frame",
+                  "width": 360,
+                  "height": 39
+                },
+                {
+                  "id": "33:209",
+                  "type": "frame",
+                  "name": "Frame",
+                  "width": 360,
+                  "height": 39
+                },
+                {
+                  "id": "33:212",
+                  "type": "frame",
+                  "name": "Frame",
+                  "width": 360,
+                  "height": 39
+                },
+                {
+                  "id": "33:215",
+                  "type": "frame",
+                  "name": "Frame",
+                  "width": 360,
+                  "height": 39
+                },
+                {
+                  "id": "33:218",
+                  "type": "frame",
+                  "name": "Mutagen ooze / top edge",
+                  "width": 386,
+                  "height": 34
+                },
+                {
+                  "id": "33:221",
+                  "type": "frame",
+                  "name": "Issue badge",
+                  "width": 45,
+                  "height": 43
+                },
+                {
+                  "id": "33:224",
+                  "type": "frame",
+                  "name": "MTG / spell cards tucked in masthead",
+                  "width": 40,
+                  "height": 34
+                },
+                {
+                  "id": "33:229",
+                  "type": "frame",
+                  "name": "Ooze / bubbling lower margin",
+                  "width": 127,
+                  "height": 12
+                },
+                {
+                  "id": "33:254",
+                  "type": "frame",
+                  "name": "Art Pass / Character Picker Footer",
+                  "width": 358,
+                  "height": 26
+                }
+              ]
+            },
+            {
+              "id": "33:256",
+              "type": "frame",
+              "name": "02 — WELCOME TO THE SEWER — ART PASS v0.4 DRAFT",
+              "width": 396,
+              "height": 612,
+              "hidden": true,
+              "children": [
+                {
+                  "id": "33:258",
+                  "type": "instance",
+                  "name": "Field Guide / Page Header",
+                  "width": 360,
+                  "height": 74
+                },
+                {
+                  "id": "33:259",
+                  "type": "instance",
+                  "name": "Field Guide / Comic Panel",
+                  "width": 360,
+                  "height": 124
+                },
+                {
+                  "id": "33:260",
+                  "type": "instance",
+                  "name": "Field Guide / Speech Bubble",
+                  "width": 320,
+                  "height": 66
+                },
+                {
+                  "id": "33:261",
+                  "type": "instance",
+                  "name": "Field Guide / Comic Panel",
+                  "width": 360,
+                  "height": 124
+                },
+                {
+                  "id": "33:262",
+                  "type": "instance",
+                  "name": "Field Guide / Burst Badge",
+                  "width": 128,
+                  "height": 54
+                },
+                {
+                  "id": "33:263",
+                  "type": "frame",
+                  "name": "Mutagen ooze / top edge",
+                  "width": 386,
+                  "height": 34
+                },
+                {
+                  "id": "33:266",
+                  "type": "frame",
+                  "name": "Issue badge",
+                  "width": 45,
+                  "height": 43
+                },
+                {
+                  "id": "33:269",
+                  "type": "frame",
+                  "name": "MTG / spell cards tucked in masthead",
+                  "width": 40,
+                  "height": 34
+                },
+                {
+                  "id": "33:274",
+                  "type": "frame",
+                  "name": "Ooze / bubbling lower margin",
+                  "width": 127,
+                  "height": 12
+                }
+              ]
+            }
+          ],
+          "components": [
+            {
+              "id": "1:37",
+              "name": "Field Guide / Page Header",
+              "width": 360,
+              "height": 66
+            },
+            {
+              "id": "1:40",
+              "name": "Field Guide / Comic Panel",
+              "width": 360,
+              "height": 88
+            },
+            {
+              "id": "1:44",
+              "name": "Field Guide / Speech Bubble",
+              "width": 320,
+              "height": 47
+            },
+            {
+              "id": "1:46",
+              "name": "Field Guide / Burst Badge",
+              "width": 128,
+              "height": 54
+            },
+            {
+              "id": "1:48",
+              "name": "Field Guide / Deck Profile",
+              "width": 170,
+              "height": 251
+            }
+          ]
+        },
+        {
+          "id": "69:187",
+          "name": "00 Design HQ and Review Board",
+          "product": "The Underground Press",
+          "inspected": false,
+          "note": "Page name only. Underground Press integration is closed; contents deliberately not opened or exported here."
+        },
+        {
+          "id": "69:189",
+          "name": "01 Golden Image and Visual References",
+          "product": "The Underground Press",
+          "inspected": false,
+          "note": "Page name only. Underground Press integration is closed; contents deliberately not opened or exported here."
+        },
+        {
+          "id": "69:191",
+          "name": "02 Existing Issue 001",
+          "product": "The Underground Press",
+          "inspected": false,
+          "note": "Page name only. Underground Press integration is closed; contents deliberately not opened or exported here."
+        },
+        {
+          "id": "69:193",
+          "name": "03 Visual Audit",
+          "product": "The Underground Press",
+          "inspected": false,
+          "note": "Page name only. Underground Press integration is closed; contents deliberately not opened or exported here."
+        },
+        {
+          "id": "69:195",
+          "name": "04 Revised Issue 001",
+          "product": "The Underground Press",
+          "inspected": false,
+          "note": "Page name only. Underground Press integration is closed; contents deliberately not opened or exported here."
+        },
+        {
+          "id": "69:197",
+          "name": "05 Typography and Design System",
+          "product": "The Underground Press",
+          "inspected": false,
+          "note": "Page name only. Underground Press integration is closed; contents deliberately not opened or exported here."
+        },
+        {
+          "id": "69:199",
+          "name": "06 Advertisements and Classifieds",
+          "product": "The Underground Press",
+          "inspected": false,
+          "note": "Page name only. Underground Press integration is closed; contents deliberately not opened or exported here."
+        },
+        {
+          "id": "69:201",
+          "name": "07 Puzzle Dojo",
+          "product": "The Underground Press",
+          "inspected": false,
+          "note": "Page name only. Underground Press integration is closed; contents deliberately not opened or exported here."
+        },
+        {
+          "id": "69:203",
+          "name": "08 Art Desk",
+          "product": "The Underground Press",
+          "inspected": false,
+          "note": "Page name only. Underground Press integration is closed; contents deliberately not opened or exported here."
+        },
+        {
+          "id": "69:205",
+          "name": "09 Sewer Cap Collector's File",
+          "product": "The Underground Press",
+          "inspected": false,
+          "note": "Page name only. Underground Press integration is closed; contents deliberately not opened or exported here."
+        },
+        {
+          "id": "69:207",
+          "name": "10 Production Handoff",
+          "product": "The Underground Press",
+          "inspected": false,
+          "note": "Page name only. Underground Press integration is closed; contents deliberately not opened or exported here."
+        }
+      ]
+    }
+  ]
+}
