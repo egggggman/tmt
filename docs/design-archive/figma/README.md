@@ -1,6 +1,6 @@
 # Figma design archive: DECKDAEMON, Field Guide and shared design system
 
-**Purpose.** Make Figma optional for future development. The team's Figma subscription ends on 2026-12-27. This folder holds everything that could be read from Figma through a read-only connection on 2026-12-12, in plain, portable formats, so engineering can continue from GitHub alone.
+**Purpose.** Make Figma optional for future development. The team's Figma subscription ends on 2026-12-27. This folder holds everything that could be read from Figma through a read-only connection on 2026-12-12, corrected and completed the same day from the native `.fig` files that HQ saved, in plain, portable formats, so engineering can continue from GitHub alone. Overall readiness: [`ARCHIVAL_READINESS_REPORT.md`](ARCHIVAL_READINESS_REPORT.md) (preliminary).
 
 **Scope.** Documentation, design specifications, portable renders and archival records only. Nothing here changes the production application, the Cardcade engine, deck lists, Baseline 005 or simulation behaviour. Nothing in Figma was edited. The v0.4 implementation branch (`agent/deckdaemon-v04-roster-448`, draft PR #449) was left untouched.
 
@@ -16,7 +16,7 @@ The authoritative record is [`STATUS_REGISTER.md`](STATUS_REGISTER.md). Original
 | PR #449 bounded roster | Draft, unmerged, not independently Windows-validated |
 | Complete v0.4 implementation, packaging and release | **Not approved** |
 | DECKDAEMON v0.1 (both files) | Superseded |
-| New Player Field Guide 0.3 | Board complete in Figma; v0.4 art pass is a draft for two pages |
+| New Player Field Guide 0.3 | Board complete in Figma; v0.4 art pass is a draft for two pages. Native recovery verified and permanently preserved; repository documentation pending integration into the reserved folder `field-guide-0.3/` |
 | The Underground Press | Integration closed. Page names listed only; contents not opened or exported. |
 | Sewer Board, Cardcade Viewer | Roadmap cards only; no screens drawn |
 
@@ -37,6 +37,12 @@ The authoritative record is [`STATUS_REGISTER.md`](STATUS_REGISTER.md). Original
 | [`V0_3_VS_V0_4_REVIEW.md`](V0_3_VS_V0_4_REVIEW.md) | Baseline SHAs and PRs, side-by-side renders, decision purposes, implementation matrix, discrepancies, open questions | Markdown |
 | [`MANUAL_EXPORT_CHECKLIST.md`](MANUAL_EXPORT_CHECKLIST.md) | What HQ must export natively before Dec 27, and how to verify it | Markdown |
 | [`renders/`](renders/) | 15 PNG renders of frames, with [`SHA256SUMS`](renders/SHA256SUMS) | PNG, 1x |
+| [`ARCHIVAL_READINESS_REPORT.md`](ARCHIVAL_READINESS_REPORT.md) | Figma independence verdict per file and the remaining gaps (preliminary) | Markdown |
+| [`native/`](native/) | Native `.fig` verification reports, full layer inventories, live text, variables and text styles, and the read-only decoder | Markdown, JSON, Python |
+| [`ARTWORK_INVENTORY.md`](ARTWORK_INVENTORY.md) | Every image embedded in the files, with checksums and where a copy lives | Markdown |
+| [`FONTS.md`](FONTS.md) | Fonts used, licences and redistribution rules | Markdown |
+| [`EXTERNAL_ARCHIVES.md`](EXTERNAL_ARCHIVES.md) | Where the native files and recovery archives are kept, with checksums | Markdown |
+| `field-guide-0.3/` | **Reserved** for the Field Guide 0.3 recovery documentation from CARDCADE; not created yet | — |
 
 ## Figma files and how they relate
 
@@ -44,27 +50,27 @@ The authoritative record is [`STATUS_REGISTER.md`](STATUS_REGISTER.md). Original
 |---|---|---|
 | GUI Design HQ & Roadmap | https://www.figma.com/design/qToGMEZKe2X74Yu6ba0eJ7 | DECKDAEMON (the repo's "Cardcade GUI") v0.1, v0.3, v0.4, strategy board, all DECKDAEMON components |
 | DECKDAEMON | https://www.figma.com/design/oDbNgNNXyz0xMVNx6kMfwY | Earlier standalone v0.1 concept |
-| Field Guide / Underground Press | https://www.figma.com/design/4uyw9NxWRCAaP3dD3iO1Wn | Field Guide 0.3 board, its components and art-pass drafts; Underground Press pages 00–10 |
+| Mutants the Gathering — Field Guide 0.3 (shared with Underground Press) | https://www.figma.com/design/4uyw9NxWRCAaP3dD3iO1Wn | Field Guide 0.3 board, its components and art-pass drafts; Underground Press pages 00–10 |
 
 There is no separate Cardcade GUI file. Components are local to each file; nothing is published to the team library. Opening these links needs access to the owner's Figma team, and they stop being editable after the subscription ends.
 
 ## What could not be exported through the connection
 
-These are reported, not worked around:
+These were reported, not worked around. The native `.fig` copies saved afterwards close several of them, as noted.
 
-1. **Native `.fig` files.** The connection has no export for them. HQ must use File → Save local copy; see the checklist.
-2. **Full-resolution images and SVG vectors.** The connection returns temporary download links on Figma's asset server, which this session's network could not reach (HTTP 403). No original image fills, SVGs or 2x/4x renders are included. Temporary asset links were deliberately not recorded.
+1. **Native `.fig` files.** The connection has no export for them. *Closed:* HQ saved all three on 2026-12-12; see [`EXTERNAL_ARCHIVES.md`](EXTERNAL_ARCHIVES.md).
+2. **Full-resolution images and SVG vectors.** The connection returns temporary download links on Figma's asset server, which this session's network could not reach (HTTP 403). No original image fills, SVGs or 2x/4x renders are included. Temporary asset links were deliberately not recorded. *Partly closed:* the native files hold the original images, which are inventoried with checksums in [`ARTWORK_INVENTORY.md`](ARTWORK_INVENTORY.md) but not committed. Vectors remain raw Figma geometry.
 3. **Render resolution.** All renders are 1x screenshots. The Field Guide is captured only as one 1x image of the whole 16-page board, which is not print quality.
-4. **Hidden draft.** Field Guide art-pass page 02 (`33:256`) is hidden in Figma and rendered as an empty image, so no render is included. Its layer tree is in `metadata/field-guide.page-1.xml`.
-5. **Field Guide file title.** The connection does not expose it; HQ should record it in the checklist.
+4. **Hidden draft.** Field Guide art-pass page 02 (`33:256`) is hidden in Figma and rendered as an empty image, so no render is included. Its layer tree is in `metadata/field-guide.page-1.xml`. It was recovered from the native file on CARDCADE; its documentation is pending integration.
+5. **Field Guide file title.** The connection does not expose it. *Closed:* the saved copy is titled "Mutants the Gathering — Field Guide 0.3".
 6. **Version history and comments.** Not available through the connection (the HQ file has no comments).
 7. **Underground Press pages.** Deliberately not opened, per the directive that this work stays closed.
 8. **Other files.** The connection cannot list a team's files, so any file not linked from the three above is not covered.
 
 ## Regenerating or extending
 
-Node IDs stay valid while the Figma files exist. After Dec 27, use the native `.fig` copies (import into Figma drafts) or the archived renders and specs. `FILE_AND_FRAME_INVENTORY.md` was generated from `figma_inventory.json`, and the JSON from the XML files in `metadata/`.
+Node IDs stay valid while the Figma files exist, and the same IDs are used inside the native `.fig` copies. After Dec 27, use the native copies (import into Figma drafts, or read them without Figma with [`native/tools/fig_archive_tool.py`](native/tools/fig_archive_tool.py); see [`native/README.md`](native/README.md)) or the archived renders and specs. `FILE_AND_FRAME_INVENTORY.md` was generated from `figma_inventory.json`, and the JSON from the XML files in `metadata/`.
 
 ## Validation for this change
 
-Documentation and static assets only: no runtime code, schema, migrations, tests, workflows or licence changed. Application tests and Ruff were not run, because no Python changed.
+Documentation and static assets only: no runtime code, schema, migrations, tests, workflows or licence changed. The one Python file, `native/tools/fig_archive_tool.py`, is a read-only archive reader outside the application; it passes the repository's `ruff format --check` and `ruff check`.

@@ -75,9 +75,10 @@ Taken from the v0.4 spec (`specs/DECKDAEMON_V0_4_HANDOFF.md`), with the problem 
 3. **Stale status bar label.** The v0.3 full frame's status bar text node `8:149` still reads "DESIGN v0.1 • 1440 × 90…".
 4. **Fonts.** Figma uses Inter and Roboto Mono; the app on `main` and on #449 uses Segoe UI and Consolas.
 5. **Minimum window.** The app's minimum of 980 × 650 is below v0.4's 1000-DIP drawer threshold, but no drawer exists in code.
-6. **Portrait resolution.** Figma's avatar fills are 32 × 32 and the Leonardo dossier fill is 92 × 106; the 1024-px originals exist only on the #449 branch.
+6. **Portrait resolution (corrected from the native file).** An earlier version of this list said Figma's avatar fills were 32 × 32. The native HQ file shows each avatar holds the full 1024 × 1024 original, byte-identical to the #449 `originals_1024/` files, displayed at 34 × 34. The v0.1 and v0.3 Leonardo dossier uses a separate 92 × 106 image that is not in the repository. See [`ARTWORK_INVENTORY.md`](ARTWORK_INVENTORY.md).
 7. **Repository name typo.** The GUI Strategy Board (`1:45`) says `eggggggman/tmt`. The real repository is `egggggman/tmt`. HQ's #447 comment also reported a typo in the written handoff; the spec text read on 2026-12-12 already shows `egggggman/tmt`.
 8. **Drawer not drawn.** The narrow-window drawer is described in the spec but has no Figma frame.
+9. **Rejected-state colour (found in the native file).** Figma's `status/rejected` variable is an alias of `danger/red` `#d85c4a`; it colours the v0.4 "SOURCE REJECTED" label `37:2403` and `5:128`, `6:121`. The app on `main` uses `_REJECTED = "#ff765f"`. Earlier versions of this archive wrongly said the rejected colour existed only in code.
 
 ## 6. Open design questions for HQ
 
@@ -88,6 +89,7 @@ Taken from the v0.4 spec (`specs/DECKDAEMON_V0_4_HANDOFF.md`), with the problem 
 5. Can "VERIFIED — ONLY IF ESTABLISHED" ever appear with the current trust model, or should it be left out of the build?
 6. Which portraits are cleared for use, and at what resolution (#450)?
 7. Optional: update the Figma spec status line to match #447 before the subscription ends. Not required, because `STATUS_REGISTER.md` now records the decision.
+8. Which rejected-state colour should v0.4 use: Figma's `#d85c4a` or the shipped `#ff765f`?
 
 ## 7. Not covered here
 

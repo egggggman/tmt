@@ -2,6 +2,13 @@
 
 Deadline: the Figma subscription ends **2026-12-27**. Finish every native export by **2026-12-24**, so verification has room before the last day.
 
+**Status on 2026-12-12.** All three native `.fig` copies have been saved by HQ and verified:
+
+- GUI Design HQ & Roadmap and DECKDAEMON v0.1: verified in this PR ([`native/`](native/)).
+- Mutants the Gathering — Field Guide 0.3: recovery verified and permanently preserved on CARDCADE; repository documentation pending integration.
+
+The "Save local copy" steps below are therefore done. The 2x PNG, PDF and SVG exports are still open and still need Figma before 2026-12-27. Checksums and locations are in [`EXTERNAL_ARCHIVES.md`](EXTERNAL_ARCHIVES.md).
+
 These steps need the Figma app signed in to the owner's account. The connection used for this archive is read-only and cannot produce native `.fig` files or full-resolution image downloads.
 
 ## Storage rule
@@ -20,7 +27,7 @@ Suggested owner folder: `C:\projects\tmt-figma-archive\2026-12\`.
 | Archive filename | `MtG_GUI-Design-HQ-and-Roadmap_2026-12-DD.fig` (an earlier HQ export was named "Mutants the Gathering — GUI Design HQ & Roadmap2.fig") |
 
 Steps:
-- [ ] Open the file in Figma. Choose **Main menu → File → Save local copy**. Rename to the archive filename.
+- [x] Open the file in Figma. Choose **Main menu → File → Save local copy**. Rename to the archive filename. *(Done 2026-12-12; saved as "Mutants the Gathering — GUI Design HQ & Roadmap.fig".)*
 - [ ] Select frames `37:191`, `37:864`, `37:1537`, `37:1901`, `8:89`, `8:150`, `1:2` and export each as **PNG at 2x** (Export panel → 2x → Export). Name them as in `renders/` with `-2x` added.
 - [ ] Select the same frames and **Export frames to PDF** (Main menu → File → Export frames to PDF) as `MtG_GUI-Design-HQ_frames_2026-12-DD.pdf`.
 - [ ] Export the 10 avatar components (`10:171`–`10:225`) as PNG at 4x, in case the `.fig` cannot be reopened later.
@@ -36,8 +43,8 @@ Steps:
 | Archive filename | `MtG_DECKDAEMON-v0.1-standalone_2026-12-DD.fig` |
 
 Steps:
-- [ ] **File → Save local copy** and rename.
-- [ ] No further exports needed; the 1x renders and notes are in this folder.
+- [x] **File → Save local copy** and rename. *(Done 2026-12-12; saved as "Mutants the Gathering — DECKDAEMON Visual Concept v0.1 (HQ Review).fig".)*
+- [x] No further exports needed; the 1x renders and notes are in this folder.
 
 ## File 3: Field Guide and Underground Press (shared file)
 
@@ -45,12 +52,12 @@ Steps:
 |---|---|
 | Figma link | https://www.figma.com/design/4uyw9NxWRCAaP3dD3iO1Wn |
 | File key | `4uyw9NxWRCAaP3dD3iO1Wn` |
-| File title | Not exposed by the connection. Record it from the Figma dashboard here: `________________` |
+| File title | Mutants the Gathering — Field Guide 0.3 (from the saved local copy) |
 | Contents | Page 1: New Player Field Guide 0.3 (16 pages, 396 × 612 each), a hidden component frame (5 components), two v0.4 art-pass drafts (page 09 visible; page 02 hidden). Pages 00–10: The Underground Press (closed work; archived, not reopened). |
 | Archive filename | `MtG_Field-Guide-and-Underground-Press_2026-12-DD.fig` |
 
 Steps:
-- [ ] **File → Save local copy** and rename. This one copy preserves the Underground Press pages too; no production changes are needed.
+- [x] **File → Save local copy** and rename. *(Done 2026-12-12; verified on CARDCADE.)* This one copy preserves the Underground Press pages too; no production changes are needed.
 - [ ] Export the 16-page board frame `2:2` pages (`2:3` … `2:286`) as **PDF** for print: select the 16 page frames → Export frames to PDF → `MtG_Field-Guide-0.3_16pp_2026-12-DD.pdf`.
 - [ ] Export the same 16 page frames as **PNG at 2x** (the archive here has only a 1x render of the whole board).
 - [ ] Export both art-pass drafts, `33:185` and `33:256`, as PNG at 2x. `33:256` is **hidden**: turn on its visibility before exporting, then turn it off again (or export from the local copy) so the live file is unchanged.
@@ -73,9 +80,9 @@ Steps:
 
 | Archive file | Owner path | Size | SHA-256 | Re-import checked (date) |
 |---|---|---|---|---|
-| `MtG_GUI-Design-HQ-and-Roadmap_…fig` | | | | |
-| `MtG_DECKDAEMON-v0.1-standalone_…fig` | | | | |
-| `MtG_Field-Guide-and-Underground-Press_…fig` | | | | |
+| Mutants the Gathering — GUI Design HQ & Roadmap.fig | Google Drive `tmnt`; local path not recorded | 12,636,002 | `dfe6a954b3c1c4a90769e0a9087c8d8f8ab0f8c6baa010964ca537e348b36bba` | Not re-imported; decoded and verified without Figma 2026-12-12 |
+| Mutants the Gathering — DECKDAEMON Visual Concept v0.1 (HQ Review).fig | Google Drive `tmnt`; local path not recorded | 87,106 | `965f12763daf78047462f4fa3181393da171625a4b6eb377dd2fd5ed3052d087` | Not re-imported; decoded and verified without Figma 2026-12-12 |
+| Mutants the Gathering — Field Guide 0.3.fig | CARDCADE archive (see [`EXTERNAL_ARCHIVES.md`](EXTERNAL_ARCHIVES.md)); Google Drive `tmnt` | 34,617,913 | begins `2CA0F394`, ends `4610AC`; full value pending | Verified on CARDCADE 2026-12-12; re-import not reported |
 
 ## What a local copy does not keep
 

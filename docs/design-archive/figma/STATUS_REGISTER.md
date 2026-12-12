@@ -2,7 +2,7 @@
 
 This register is the authoritative status record for this archive. Where a transcribed Figma text (in `specs/`) or a Figma frame says something different, this register wins. The original Figma wording is kept unchanged as a historical transcription.
 
-Last updated 2026-12-12, following HQ's review of PR #452.
+Last updated 2026-12-12, following HQ's review of PR #452 and the native archive verification.
 
 ## DECKDAEMON v0.4
 
@@ -25,5 +25,25 @@ HQ's acceptance comment also listed non-blocking caveats for implementation: 125
 | DECKDAEMON v0.1 (HQ file frames and standalone file) | Superseded |
 | GUI Strategy Board shared visual system | Marked "proposed, not yet approved" on the board; no later decision recorded here |
 | New Player Field Guide 0.3 | Board complete in Figma; v0.4 art pass is a draft for pages 02 and 09 |
-| The Underground Press | Integration closed; archived by page name only |
+| The Underground Press | Integration closed; archived by page name only (its pages are inside the Field Guide `.fig`, kept as archive only) |
 | Sewer Board, Cardcade Viewer | Roadmap cards only; no screens drawn |
+
+## Native Figma archives
+
+| File | Status | Record |
+|---|---|---|
+| GUI Design HQ & Roadmap | **Verified** in this PR; sufficient for development without Figma | [`native/GUI_DESIGN_HQ_VERIFICATION.md`](native/GUI_DESIGN_HQ_VERIFICATION.md) |
+| DECKDAEMON Visual Concept v0.1 (HQ Review) | **Verified** in this PR; superseded, kept as history | [`native/DECKDAEMON_V0_1_VERIFICATION.md`](native/DECKDAEMON_V0_1_VERIFICATION.md) |
+| Mutants the Gathering — Field Guide 0.3 | **Recovery verified and permanently preserved** (CARDCADE archive); **repository documentation pending integration** into the reserved folder `field-guide-0.3/` | [`EXTERNAL_ARCHIVES.md`](EXTERNAL_ARCHIVES.md) |
+
+CARDCADE is on hold. No clone, worktree, push, credential configuration or repository synchronisation is authorised on that machine at this stage.
+
+## Open items found by the native check
+
+| Item | Status |
+|---|---|
+| Rejected-state colour: Figma `status/rejected` `#d85c4a`, app `_REJECTED` `#ff765f` | **Open HQ decision.** Recorded only; no code changed. See [`V0_3_VS_V0_4_REVIEW.md`](V0_3_VS_V0_4_REVIEW.md), discrepancy 9 |
+| Turtles font (Field Guide cover) | **Restricted.** Not to be bundled without documented permission. See [`FONTS.md`](FONTS.md) |
+| Artwork rights | Unresolved, Issue #450. See [`ARTWORK_INVENTORY.md`](ARTWORK_INVENTORY.md) |
+
+Overall readiness: [`ARCHIVAL_READINESS_REPORT.md`](ARCHIVAL_READINESS_REPORT.md) (preliminary).

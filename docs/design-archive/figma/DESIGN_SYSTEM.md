@@ -1,6 +1,6 @@
 # DECKDAEMON design system (Figma-independent record)
 
-Captured 2026-12-12 through the read-only Figma connection. Machine-readable values are in [`design_tokens.json`](design_tokens.json). Node IDs refer to "GUI Design HQ & Roadmap" (`qToGMEZKe2X74Yu6ba0eJ7`) unless stated.
+Captured 2026-12-12 through the read-only Figma connection and corrected the same day from the native `.fig` files (see [`native/`](native/)). Machine-readable values are in [`design_tokens.json`](design_tokens.json). Node IDs refer to "GUI Design HQ & Roadmap" (`qToGMEZKe2X74Yu6ba0eJ7`) unless stated.
 
 **Status.** Colour and radius tokens are accepted (they shipped in v0.3 on `main` and match the code exactly). Everything marked *v0.4* is an accepted visual design reference (HQ, Issue #447, 2026-12-01). Implementing it is authorized only through separately scoped directives, and complete v0.4 implementation, packaging and release are not approved. See [`STATUS_REGISTER.md`](STATUS_REGISTER.md).
 
@@ -18,11 +18,15 @@ Captured 2026-12-12 through the read-only Figma connection. Machine-readable val
 | `accent/ooze` | `#9be543` | `_OOZE` | Brand, selection background |
 | `accent/teal` | `#67d7bc` | `_TEAL` | Focus outline, loaded status |
 | `status/warning` | `#f6cc54` | `_WARNING` | UNVERIFIED trust banner |
-| *(none)* | `#ff765f` | `_REJECTED` | Rejected state (code only) |
+| `status/rejected` | `#d85c4a` | `_REJECTED` = `#ff765f` | Rejected state. **Discrepancy:** Figma and code differ (see below) |
 | *(none)* | `#294047` | literal | Panel border (code only) |
 | *(none)* | `#c7d879` | literal | Text selection in reader (code only) |
 
 Radius: `radius/12` = 12.
+
+**Rejected-state colour (corrected).** Earlier versions of this file said the rejected colour existed only in code. The native HQ file defines `status/rejected` as an alias of the primitive `danger/red` `#d85c4a`, bound to `5:128`, `6:121` and the v0.4 evidence-status label `37:2403` ("SOURCE REJECTED"). The app on `main` uses `_REJECTED = "#ff765f"`. Which value v0.4 should use is an open HQ decision; no code was changed.
+
+**Primitive layer.** The semantic variables above alias a primitive collection, `DECKDAEMON / primitive v0.1`: `ink/deep`, `ink/surface`, `ink/surface-raised`, `paper/cream`, `text/white`, `text/muted`, `ooze/green`, `warning/yellow`, `danger/red`, `accent/teal`, `space/12`, `radius/12`. The superseded standalone v0.1 file uses its own palette. Both are listed in [`native/VARIABLES_AND_TEXT_STYLES.md`](native/VARIABLES_AND_TEXT_STYLES.md).
 
 ## 2. Typography
 
@@ -35,6 +39,8 @@ Radius: `radius/12` = 12.
 | Provenance value | Inter Regular 12, wrap and grow | Segoe UI 9 |
 | Supporting / trust | Inter Regular 11–13 | Segoe UI 8–9 |
 | Evidence source | Roboto Mono 12/19 compact, 14/22 standard-full | Consolas 10 |
+
+Neither Figma file defines named text styles. Every font, size and line-height combination in use is listed in [`native/VARIABLES_AND_TEXT_STYLES.md`](native/VARIABLES_AND_TEXT_STYLES.md). Font licences: [`FONTS.md`](FONTS.md).
 
 Open decision: Inter and Roboto Mono do not ship with Windows. Either keep Segoe UI and Consolas (current app) or bundle the two fonts with their licences.
 
@@ -106,6 +112,6 @@ Kit label (`37:1931`, `37:1932`): "LOAD RESULT ≠ TRUST. Loaded does not mean i
 - **Character portraits** are already in the repo, so they do not depend on Figma:
   - `assets/deckdaemon/portraits/*.png` on `main`: ten roster portraits plus `leonardo-field-guide.png`. SHA-256s are in `docs/DECKDAEMON_0_3_GUI_SOURCE_MAP.md`.
   - Draft PR #449 (branch `agent/deckdaemon-v04-roster-448`) adds `originals_1024/` (ten 1024-px originals), `gui_v04/*_roster.png` and `*_dossier.png` crops and `V04_SOURCE_SHA256_MANIFEST.json`. Artwork rights are unresolved (Issue #450).
-- The Figma avatar image fills are only 32 × 32 (roster) and 92 × 106 (Leonardo dossier). The 1024-px originals on the #449 branch are the better master copies.
-- **Decorative graphics:** the v0.3 "Mutagen signal / decorative" frame (`13:970`) and Field Guide halftone and ooze vectors exist only as Figma vectors. They could not be exported as SVG through this connection (see the limitations in `README.md`).
+- **Corrected from the native file:** each Figma avatar component holds the full 1024 × 1024 original (byte-identical to the #449 `originals_1024/` files), displayed at 34 × 34. The v0.1 and v0.3 Leonardo dossier uses a separate 92 × 106 image that exists only in the `.fig`. Checksums: [`ARTWORK_INVENTORY.md`](ARTWORK_INVENTORY.md).
+- **Decorative graphics:** the v0.3 "Mutagen signal / decorative" frame (`13:970`) and Field Guide halftone and ooze vectors exist only as Figma vectors. They could not be exported as SVG through the connection; the native `.fig` files keep them only as raw Figma geometry (see [`ARTWORK_INVENTORY.md`](ARTWORK_INVENTORY.md)).
 - **Icons:** no icon set exists. Status markers are text labels plus colour.

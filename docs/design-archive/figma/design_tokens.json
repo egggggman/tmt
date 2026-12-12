@@ -21,11 +21,46 @@
     },
     "status": {
       "warning": {"$type": "color", "$value": "#f6cc54", "$extensions": {"figma": "status/warning", "code": "_WARNING"}},
-      "rejected": {"$type": "color", "$value": "#ff765f", "$extensions": {"figma": null, "code": "_REJECTED", "note": "Code only; no Figma variable exists."}}
+      "rejected": {"$type": "color", "$value": "#ff765f", "$extensions": {"figma": "status/rejected", "figma_value": "#d85c4a", "figma_alias_of": "danger/red", "code": "_REJECTED", "note": "Discrepancy (corrected 2026-12-12 from the native .fig): Figma's status/rejected resolves to #d85c4a; the app on main uses #ff765f. $value is the shipped code value. HQ decision open; see V0_3_VS_V0_4_REVIEW.md, discrepancy 9."}}
     },
     "code_only": {
       "border": {"$type": "color", "$value": "#294047", "$extensions": {"figma": null, "code": "highlightbackground literal in gui.py"}},
       "text_selection": {"$type": "color", "$value": "#c7d879", "$extensions": {"figma": null, "code": "selectbackground literal in gui.py"}}
+    }
+  },
+  "figma_primitives_v0_1": {
+    "$description": "Primitive collection DECKDAEMON / primitive v0.1 in GUI Design HQ & Roadmap, read from the native .fig on 2026-12-12. The semantic colour tokens above alias these.",
+    "ink/deep": {"$type": "color", "$value": "#0b151a", "$extensions": {"figma": "ink/deep"}},
+    "ink/surface": {"$type": "color", "$value": "#16262d", "$extensions": {"figma": "ink/surface"}},
+    "ink/surface-raised": {"$type": "color", "$value": "#20343b", "$extensions": {"figma": "ink/surface-raised"}},
+    "paper/cream": {"$type": "color", "$value": "#f4efcf", "$extensions": {"figma": "paper/cream"}},
+    "text/white": {"$type": "color", "$value": "#f8f7ea", "$extensions": {"figma": "text/white"}},
+    "text/muted": {"$type": "color", "$value": "#a9c0be", "$extensions": {"figma": "text/muted"}},
+    "ooze/green": {"$type": "color", "$value": "#9be543", "$extensions": {"figma": "ooze/green"}},
+    "warning/yellow": {"$type": "color", "$value": "#f6cc54", "$extensions": {"figma": "warning/yellow"}},
+    "danger/red": {"$type": "color", "$value": "#d85c4a", "$extensions": {"figma": "danger/red"}},
+    "accent/teal": {"$type": "color", "$value": "#67d7bc", "$extensions": {"figma": "accent/teal"}},
+    "space/12": {"$type": "dimension", "$value": "12px", "$extensions": {"figma": "space/12"}},
+    "radius/12": {"$type": "dimension", "$value": "12px", "$extensions": {"figma": "radius/12"}}
+  },
+  "deckdaemon_v0_1_standalone": {
+    "$description": "Superseded palette of the standalone file DECKDAEMON Visual Concept v0.1 (HQ Review). Historical reference only; not used by the app.",
+    "primitive": {
+      "ink": {"$type": "color", "$value": "#101a18", "$extensions": {"figma": "ink"}},
+      "cream": {"$type": "color", "$value": "#f3ead4", "$extensions": {"figma": "cream"}},
+      "mutant-green": {"$type": "color", "$value": "#3adb79", "$extensions": {"figma": "mutant-green"}},
+      "forest": {"$type": "color", "$value": "#183b30", "$extensions": {"figma": "forest"}},
+      "teal": {"$type": "color", "$value": "#51c7cc", "$extensions": {"figma": "teal"}},
+      "yellow": {"$type": "color", "$value": "#f7d656", "$extensions": {"figma": "yellow"}},
+      "red": {"$type": "color", "$value": "#f16f6d", "$extensions": {"figma": "red"}},
+      "muted": {"$type": "color", "$value": "#a5b3a4", "$extensions": {"figma": "muted"}}
+    },
+    "semantic": {
+      "surface/app": {"$type": "color", "$value": "{deckdaemon_v0_1_standalone.primitive.ink}", "$extensions": {"figma": "surface/app"}},
+      "surface/panel": {"$type": "color", "$value": "{deckdaemon_v0_1_standalone.primitive.forest}", "$extensions": {"figma": "surface/panel"}},
+      "text/primary": {"$type": "color", "$value": "{deckdaemon_v0_1_standalone.primitive.cream}", "$extensions": {"figma": "text/primary"}},
+      "accent/active": {"$type": "color", "$value": "{deckdaemon_v0_1_standalone.primitive.mutant-green}", "$extensions": {"figma": "accent/active"}},
+      "status/unverified": {"$type": "color", "$value": "{deckdaemon_v0_1_standalone.primitive.yellow}", "$extensions": {"figma": "status/unverified"}}
     }
   },
   "radius": {

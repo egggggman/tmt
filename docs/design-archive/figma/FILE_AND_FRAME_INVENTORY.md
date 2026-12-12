@@ -134,7 +134,7 @@ Components on this page (1):
 
 - `1:17` DD / Deck selector tile (208 × 64)
 
-## Field Guide / Underground Press shared file (title not exposed by the connection; record it from the Figma dashboard)
+## Mutants the Gathering — Field Guide 0.3 (shared Field Guide / Underground Press file; title from the saved local copy)
 
 - Link: https://www.figma.com/design/4uyw9NxWRCAaP3dD3iO1Wn
 - File key: `4uyw9NxWRCAaP3dD3iO1Wn`
