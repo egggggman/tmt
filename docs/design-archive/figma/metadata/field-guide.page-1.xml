@@ -1,0 +1,637 @@
+<canvas id="0:1" name="Page 1" x="0" y="0" width="0" height="0">
+  <frame id="1:36" name="— COMPONENTS —" x="3200" y="0" width="400" height="642" hidden="true">
+    <symbol id="1:37" name="Field Guide / Page Header" x="20" y="20" width="360" height="66" />
+    <symbol id="1:40" name="Field Guide / Comic Panel" x="20" y="110" width="360" height="88" />
+    <symbol id="1:44" name="Field Guide / Speech Bubble" x="20" y="222" width="320" height="47" />
+    <symbol id="1:46" name="Field Guide / Burst Badge" x="20" y="293" width="128" height="54" />
+    <symbol id="1:48" name="Field Guide / Deck Profile" x="20" y="371" width="170" height="251" />
+  </frame>
+  <frame id="2:2" name="FIELD GUIDE 0.3 — 16 PAGE BOARD" x="718" y="-534" width="1700" height="3860">
+    <frame id="2:3" name="01 — Cover" x="24" y="24" width="396" height="612">
+      <vector id="23:684" name="Printed halftone / paper" x="5.349999904632568" y="5.349999904632568" width="386.29998779296875" height="603.2999877929688" />
+      <rounded-rectangle id="3:185" name="Cover Red Bar" x="24" y="20" width="348" height="7" />
+      <rounded-rectangle id="3:186" name="Cover Yellow Bar" x="24" y="180" width="348" height="5" />
+      <text id="2:4" name="MUTANTS" x="28" y="27" width="331" height="83" />
+      <text id="2:5" name="THE GATHERING" x="28" y="115" width="203" height="36" />
+      <rounded-rectangle id="2:6" name="Rectangle" x="24" y="587" width="348" height="3" />
+      <text id="2:7" name="NEW PLAYER FIELD GUIDE" x="29" y="156" width="125" height="17" />
+      <text id="2:8" name="FRIENDS PLAYTEST • DESIGN PROTOTYPE 0.3" x="28" y="596" width="173" height="10" />
+      <instance id="2:9" name="Field Guide / Burst Badge" x="244" y="115" width="128" height="54" />
+      <text id="3:187" name="Cover Kicker" x="28" y="491" width="190" height="13" />
+      <frame id="3:188" name="Cover Flavor Box" x="24" y="512" width="348" height="70">
+        <text id="3:189" name="YOUR FIRST GAME STARTS HERE." x="17" y="13" width="239" height="24" />
+        <text id="3:190" name="Pick a character. Learn the turn. Start playing." x="17" y="43" width="300" height="15" />
+      </frame>
+      <frame id="23:685" name="Mutagen ooze / top edge" x="5" y="3" width="386" height="34">
+        <vector id="23:686" name="Inked dripping ooze" x="0" y="0" width="386" height="32" />
+        <vector id="23:687" name="Wet highlight" x="8" y="3" width="365" height="2" />
+      </frame>
+      <frame id="23:688" name="Ooze / bubbling lower margin" x="250" y="592" width="127" height="12" />
+      <frame id="39:187" name="Full cast / 11-character comic montage" x="12" y="190" width="372" height="296">
+        <frame id="39:188" name="SHREDDER / montage panel" x="10" y="205" width="102" height="91">
+          <rounded-rectangle id="39:189" name="SHREDDER / portrait" x="0" y="0" width="102" height="91" />
+          <rounded-rectangle id="39:190" name="Character ribbon" x="0" y="60" width="102" height="18.000001907348633" />
+          <text id="39:191" name="SHREDDER" x="31" y="62.5" width="40" height="13" />
+          <frame id="52:187" name="Deck colors / BLACK" x="0" y="78" width="102" height="13.000000953674316">
+            <text id="52:188" name="BLACK" x="41.5" y="1.5" width="29" height="10" />
+            <ellipse id="52:189" name="BLACK deck color" x="31.5" y="3" width="7.000001430511475" height="7.000001430511475" />
+          </frame>
+        </frame>
+        <frame id="39:192" name="KRANG / montage panel" x="135" y="205" width="102" height="91">
+          <rounded-rectangle id="39:193" name="KRANG / portrait" x="0" y="0" width="102" height="91" />
+          <rounded-rectangle id="39:194" name="Character ribbon" x="0" y="60" width="102" height="18" />
+          <text id="39:195" name="KRANG" x="37" y="62.5" width="28" height="13" />
+          <frame id="52:190" name="Deck colors / BLUE" x="0" y="78" width="102" height="13">
+            <text id="52:191" name="BLUE" x="44.5" y="1.5" width="23" height="10" />
+            <ellipse id="52:192" name="BLUE deck color" x="34.5" y="3" width="7" height="7" />
+          </frame>
+        </frame>
+        <frame id="39:196" name="BEBOP &amp; ROCKSTEADY / montage panel" x="260" y="205" width="102" height="91">
+          <rounded-rectangle id="39:197" name="BEBOP &amp; ROCKSTEADY / portrait" x="0" y="0" width="102" height="91" />
+          <rounded-rectangle id="39:198" name="Character ribbon" x="0" y="60" width="102" height="18.000001907348633" />
+          <text id="39:199" name="BEBOP &amp; ROCKSTEADY" x="13.5" y="63.5" width="75" height="11" />
+          <frame id="52:193" name="Deck colors / BLACK + GREEN" x="0" y="78" width="102" height="13.000000953674316">
+            <text id="52:194" name="BLACK / GREEN" x="28" y="1.5" width="65" height="10" />
+            <ellipse id="52:195" name="BLACK deck color" x="9" y="3" width="7.000001430511475" height="7.000001430511475" />
+            <ellipse id="52:196" name="GREEN deck color" x="18" y="3" width="7.000001430511475" height="7.000001430511475" />
+          </frame>
+        </frame>
+        <frame id="39:200" name="APRIL O&#39;NEIL / montage panel" x="10" y="110" width="102" height="91">
+          <rounded-rectangle id="39:201" name="APRIL O&#39;NEIL / portrait" x="0" y="0" width="102" height="91" />
+          <rounded-rectangle id="39:202" name="Character ribbon" x="0" y="60" width="102" height="17.999998092651367" />
+          <text id="39:203" name="APRIL O&#39;NEIL" x="27" y="62.5" width="48" height="13" />
+          <frame id="52:197" name="Deck colors / BLUE" x="0" y="78" width="102" height="13.000000953674316">
+            <text id="52:198" name="BLUE" x="44.5" y="1.5" width="23" height="10" />
+            <ellipse id="52:199" name="BLUE deck color" x="34.5" y="3" width="7.000001430511475" height="7.000001430511475" />
+          </frame>
+        </frame>
+        <frame id="39:204" name="SPLINTER / montage panel" x="135" y="110" width="102" height="91">
+          <rounded-rectangle id="39:205" name="SPLINTER / portrait" x="0" y="0" width="102" height="91" />
+          <rounded-rectangle id="39:206" name="Character ribbon" x="0" y="60" width="102" height="18.000001907348633" />
+          <text id="39:207" name="SPLINTER" x="33.5" y="62.5" width="35" height="13" />
+          <frame id="52:200" name="Deck colors / BLACK" x="0" y="78" width="102" height="13">
+            <text id="52:201" name="BLACK" x="41.5" y="1.5" width="29" height="10" />
+            <ellipse id="52:202" name="BLACK deck color" x="31.5" y="3" width="7" height="7" />
+          </frame>
+        </frame>
+        <frame id="39:208" name="CASEY JONES / montage panel" x="260" y="110" width="102" height="91">
+          <rounded-rectangle id="39:209" name="CASEY JONES / portrait" x="0" y="0" width="102" height="91" />
+          <rounded-rectangle id="39:210" name="Character ribbon" x="0" y="60" width="102" height="17.999998092651367" />
+          <text id="39:211" name="CASEY JONES" x="25.5" y="62.5" width="51" height="13" />
+          <frame id="52:203" name="Deck colors / RED" x="0" y="78" width="102" height="13.000000953674316">
+            <text id="52:204" name="RED" x="47" y="1.5" width="18" height="10" />
+            <ellipse id="52:205" name="RED deck color" x="37" y="3" width="7.000001430511475" height="7.000001430511475" />
+          </frame>
+        </frame>
+        <frame id="39:212" name="LEONARDO / montage panel" x="0" y="0" width="92" height="106">
+          <rounded-rectangle id="39:213" name="LEONARDO / portrait" x="0" y="0" width="92" height="106" />
+          <rounded-rectangle id="39:214" name="Character ribbon" x="0" y="75" width="92" height="17.999998092651367" />
+          <text id="39:215" name="LEONARDO" x="25.5" y="77.5" width="41" height="13" />
+          <frame id="52:206" name="Deck colors / WHITE" x="0" y="93" width="92" height="13.000000953674316">
+            <text id="52:207" name="WHITE" x="37" y="1.5" width="28" height="10" />
+            <ellipse id="52:208" name="WHITE deck color" x="27" y="3" width="7.000001430511475" height="7.000001430511475" />
+          </frame>
+        </frame>
+        <frame id="39:216" name="DONATELLO / montage panel" x="93.33333587646484" y="0" width="92" height="106">
+          <rounded-rectangle id="39:217" name="DONATELLO / portrait" x="0" y="0" width="92" height="106" />
+          <rounded-rectangle id="39:218" name="Character ribbon" x="0" y="75" width="92" height="18.000001907348633" />
+          <text id="39:219" name="DONATELLO" x="24.5" y="77.5" width="43" height="13" />
+          <frame id="52:209" name="Deck colors / BLUE" x="0" y="93" width="92" height="13">
+            <text id="52:210" name="BLUE" x="39.5" y="1.5" width="23" height="10" />
+            <ellipse id="52:211" name="BLUE deck color" x="29.5" y="3" width="7" height="7" />
+          </frame>
+        </frame>
+        <frame id="39:220" name="MICHELANGELO / montage panel" x="186.6666717529297" y="0" width="92" height="106">
+          <rounded-rectangle id="39:221" name="MICHELANGELO / portrait" x="0" y="0" width="92" height="106" />
+          <rounded-rectangle id="39:222" name="Character ribbon" x="0" y="75" width="92" height="18.000001907348633" />
+          <text id="39:223" name="MICHELANGELO" x="19.5" y="78" width="53" height="12" />
+          <frame id="52:212" name="Deck colors / GREEN" x="0" y="93" width="92" height="13">
+            <text id="52:213" name="GREEN" x="36" y="1.5" width="30" height="10" />
+            <ellipse id="52:214" name="GREEN deck color" x="26" y="3" width="7" height="7" />
+          </frame>
+        </frame>
+        <frame id="39:224" name="RAPHAEL / montage panel" x="280" y="0" width="92" height="106">
+          <rounded-rectangle id="39:225" name="RAPHAEL / portrait" x="0" y="0" width="92" height="106" />
+          <rounded-rectangle id="39:226" name="Character ribbon" x="0" y="75" width="92" height="17.999998092651367" />
+          <text id="39:227" name="RAPHAEL" x="29" y="77.5" width="34" height="13" />
+          <frame id="52:215" name="Deck colors / RED" x="0" y="93" width="92" height="13.000000953674316">
+            <text id="52:216" name="RED" x="42" y="1.5" width="18" height="10" />
+            <ellipse id="52:217" name="RED deck color" x="32" y="3" width="7.000001430511475" height="7.000001430511475" />
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+    <frame id="2:11" name="02 — Welcome" x="448" y="24" width="396" height="612">
+      <vector id="23:290" name="Printed halftone / paper" x="5.349999904632568" y="5.349999904632568" width="386.29998779296875" height="603.2999877929688" />
+      <instance id="2:12" name="Field Guide / Page Header" x="21" y="21" width="360" height="74" />
+      <instance id="2:15" name="Field Guide / Comic Panel" x="21" y="105" width="360" height="124" />
+      <instance id="2:19" name="Field Guide / Speech Bubble" x="21" y="239" width="320" height="66" />
+      <instance id="2:21" name="Field Guide / Comic Panel" x="21" y="315" width="360" height="124" />
+      <instance id="2:25" name="Field Guide / Burst Badge" x="21" y="449" width="128" height="54" />
+      <frame id="23:291" name="Mutagen ooze / top edge" x="5" y="3" width="386" height="34">
+        <vector id="23:292" name="Inked dripping ooze" x="0" y="0" width="386" height="32" />
+        <vector id="23:293" name="Wet highlight" x="8" y="3" width="365" height="2" />
+      </frame>
+      <frame id="23:294" name="Issue badge" x="324" y="30" width="45" height="43">
+        <text id="23:295" name="ISSUE 02" x="6" y="4" width="36" height="13" />
+        <text id="23:296" name="FIELD GUIDE" x="5" y="25" width="34" height="9" />
+      </frame>
+      <frame id="23:297" name="MTG / spell cards tucked in masthead" x="270" y="38" width="40" height="34" />
+      <frame id="23:302" name="Ooze / bubbling lower margin" x="35" y="594" width="127" height="12" />
+      <rounded-rectangle id="23:315" name="Bandana accent / blue" x="26" y="118" width="4" height="98" />
+      <rounded-rectangle id="23:316" name="Bandana accent / orange" x="26" y="328" width="4" height="98" />
+    </frame>
+    <frame id="2:27" name="03 — Setup" x="872" y="24" width="396" height="612">
+      <vector id="23:317" name="Printed halftone / paper" x="5.349999904632568" y="5.349999904632568" width="386.29998779296875" height="603.2999877929688" />
+      <instance id="2:28" name="Field Guide / Page Header" x="21" y="21" width="360" height="74" />
+      <instance id="2:31" name="Field Guide / Comic Panel" x="21" y="105" width="360" height="109" />
+      <instance id="2:35" name="Field Guide / Comic Panel" x="21" y="224" width="360" height="109" />
+      <instance id="2:39" name="Field Guide / Comic Panel" x="21" y="343" width="360" height="109" />
+      <instance id="2:43" name="Field Guide / Speech Bubble" x="21" y="462" width="320" height="81" />
+      <frame id="23:318" name="Mutagen ooze / top edge" x="5" y="3" width="386" height="34">
+        <vector id="23:319" name="Inked dripping ooze" x="0" y="0" width="386" height="32" />
+        <vector id="23:320" name="Wet highlight" x="8" y="3" width="365" height="2" />
+      </frame>
+      <frame id="23:321" name="Issue badge" x="324" y="30" width="45" height="43">
+        <text id="23:322" name="ISSUE 03" x="6" y="4" width="36" height="13" />
+        <text id="23:323" name="FIELD GUIDE" x="5" y="25" width="34" height="9" />
+      </frame>
+      <frame id="23:324" name="MTG / spell cards tucked in masthead" x="270" y="38" width="40" height="34" />
+      <frame id="23:329" name="Ooze / bubbling lower margin" x="35" y="594" width="127" height="12" />
+      <rounded-rectangle id="23:342" name="Bandana accent / blue" x="26" y="118" width="4" height="83" />
+      <rounded-rectangle id="23:343" name="Bandana accent / orange" x="26" y="237" width="4" height="83" />
+      <rounded-rectangle id="23:344" name="Bandana accent / purple" x="26" y="356" width="4" height="83" />
+    </frame>
+    <frame id="2:45" name="04 — Reading a Card" x="24" y="664" width="396" height="612">
+      <vector id="23:345" name="Printed halftone / paper" x="5.349999904632568" y="5.349999904632568" width="386.29998779296875" height="603.2999877929688" />
+      <instance id="2:46" name="Field Guide / Page Header" x="21" y="21" width="360" height="74" />
+      <instance id="2:49" name="Field Guide / Comic Panel" x="21" y="105" width="360" height="109" />
+      <instance id="2:53" name="Field Guide / Comic Panel" x="21" y="224" width="360" height="109" />
+      <instance id="2:57" name="Field Guide / Comic Panel" x="21" y="343" width="360" height="109" />
+      <instance id="2:61" name="Field Guide / Comic Panel" x="21" y="462" width="360" height="109" />
+      <frame id="23:346" name="Mutagen ooze / top edge" x="5" y="3" width="386" height="34">
+        <vector id="23:347" name="Inked dripping ooze" x="0" y="0" width="386" height="32" />
+        <vector id="23:348" name="Wet highlight" x="8" y="3" width="365" height="2" />
+      </frame>
+      <frame id="23:349" name="Issue badge" x="324" y="30" width="45" height="43">
+        <text id="23:350" name="ISSUE 04" x="6" y="4" width="36" height="13" />
+        <text id="23:351" name="FIELD GUIDE" x="5" y="25" width="34" height="9" />
+      </frame>
+      <frame id="23:352" name="MTG / spell cards tucked in masthead" x="270" y="38" width="40" height="34" />
+      <frame id="23:357" name="Ooze / bubbling lower margin" x="35" y="594" width="127" height="12" />
+      <rounded-rectangle id="23:370" name="Bandana accent / blue" x="26" y="118" width="4" height="83" />
+      <rounded-rectangle id="23:371" name="Bandana accent / orange" x="26" y="237" width="4" height="83" />
+      <rounded-rectangle id="23:372" name="Bandana accent / purple" x="26" y="356" width="4" height="83" />
+      <rounded-rectangle id="23:373" name="Bandana accent / comic-red" x="26" y="475" width="4" height="83" />
+    </frame>
+    <frame id="2:65" name="05 — Turn Map" x="448" y="664" width="396" height="612">
+      <vector id="23:374" name="Printed halftone / paper" x="5.349999904632568" y="5.349999904632568" width="386.29998779296875" height="603.2999877929688" />
+      <instance id="2:66" name="Field Guide / Page Header" x="21" y="21" width="360" height="74" />
+      <instance id="2:69" name="Field Guide / Comic Panel" x="21" y="102" width="360" height="86" />
+      <instance id="2:73" name="Field Guide / Comic Panel" x="21" y="195" width="360" height="101" />
+      <instance id="2:77" name="Field Guide / Comic Panel" x="21" y="303" width="360" height="86" />
+      <instance id="2:81" name="Field Guide / Comic Panel" x="21" y="396" width="360" height="101" />
+      <instance id="2:85" name="Field Guide / Speech Bubble" x="21" y="504" width="320" height="66" />
+      <frame id="23:375" name="Mutagen ooze / top edge" x="5" y="3" width="386" height="34">
+        <vector id="23:376" name="Inked dripping ooze" x="0" y="0" width="386" height="32" />
+        <vector id="23:377" name="Wet highlight" x="8" y="3" width="365" height="2" />
+      </frame>
+      <frame id="23:378" name="Issue badge" x="324" y="30" width="45" height="43">
+        <text id="23:379" name="ISSUE 05" x="6" y="4" width="35" height="13" />
+        <text id="23:380" name="FIELD GUIDE" x="5" y="25" width="34" height="9" />
+      </frame>
+      <frame id="23:381" name="MTG / spell cards tucked in masthead" x="270" y="38" width="40" height="34" />
+      <frame id="23:386" name="Ooze / bubbling lower margin" x="35" y="594" width="127" height="12" />
+      <rounded-rectangle id="23:399" name="Bandana accent / blue" x="26" y="115" width="4" height="60" />
+      <rounded-rectangle id="23:400" name="Bandana accent / orange" x="26" y="208" width="4" height="75" />
+      <rounded-rectangle id="23:401" name="Bandana accent / purple" x="26" y="316" width="4" height="60" />
+      <rounded-rectangle id="23:402" name="Bandana accent / comic-red" x="26" y="409" width="4" height="75" />
+    </frame>
+    <frame id="2:87" name="06 — Casting" x="872" y="664" width="396" height="612">
+      <vector id="23:403" name="Printed halftone / paper" x="5.349999904632568" y="5.349999904632568" width="386.29998779296875" height="603.2999877929688" />
+      <instance id="2:88" name="Field Guide / Page Header" x="21" y="21" width="360" height="74" />
+      <instance id="2:91" name="Field Guide / Comic Panel" x="21" y="105" width="360" height="109" />
+      <instance id="2:95" name="Field Guide / Comic Panel" x="21" y="224" width="360" height="124" />
+      <instance id="2:99" name="Field Guide / Comic Panel" x="21" y="358" width="360" height="124" />
+      <instance id="2:103" name="Field Guide / Speech Bubble" x="21" y="492" width="320" height="81" />
+      <frame id="23:404" name="Mutagen ooze / top edge" x="5" y="3" width="386" height="34">
+        <vector id="23:405" name="Inked dripping ooze" x="0" y="0" width="386" height="32" />
+        <vector id="23:406" name="Wet highlight" x="8" y="3" width="365" height="2" />
+      </frame>
+      <frame id="23:407" name="Issue badge" x="324" y="30" width="45" height="43">
+        <text id="23:408" name="ISSUE 06" x="6" y="4" width="36" height="13" />
+        <text id="23:409" name="FIELD GUIDE" x="5" y="25" width="34" height="9" />
+      </frame>
+      <frame id="23:410" name="MTG / spell cards tucked in masthead" x="270" y="38" width="40" height="34" />
+      <frame id="23:415" name="Ooze / bubbling lower margin" x="35" y="594" width="127" height="12" />
+      <rounded-rectangle id="23:428" name="Bandana accent / blue" x="26" y="118" width="4" height="83" />
+      <rounded-rectangle id="23:429" name="Bandana accent / orange" x="26" y="237" width="4" height="98" />
+      <rounded-rectangle id="23:430" name="Bandana accent / purple" x="26" y="371" width="4" height="98" />
+    </frame>
+    <frame id="2:105" name="07 — Combat" x="24" y="1304" width="396" height="612">
+      <vector id="23:431" name="Printed halftone / paper" x="5.349999904632568" y="5.349999904632568" width="386.29998779296875" height="603.2999877929688" />
+      <instance id="2:106" name="Field Guide / Page Header" x="21" y="21" width="360" height="74" />
+      <instance id="2:109" name="Field Guide / Comic Panel" x="21" y="102" width="360" height="116" />
+      <instance id="2:113" name="Field Guide / Comic Panel" x="21" y="225" width="360" height="86" />
+      <instance id="2:117" name="Field Guide / Comic Panel" x="21" y="318" width="360" height="101" />
+      <instance id="2:121" name="Field Guide / Comic Panel" x="21" y="426" width="360" height="86" />
+      <instance id="2:125" name="Field Guide / Speech Bubble" x="21" y="519" width="320" height="66" />
+      <frame id="23:432" name="Mutagen ooze / top edge" x="5" y="3" width="386" height="34">
+        <vector id="23:433" name="Inked dripping ooze" x="0" y="0" width="386" height="32" />
+        <vector id="23:434" name="Wet highlight" x="8" y="3" width="365" height="2" />
+      </frame>
+      <frame id="23:435" name="Issue badge" x="324" y="30" width="45" height="43">
+        <text id="23:436" name="ISSUE 07" x="6" y="4" width="34" height="13" />
+        <text id="23:437" name="FIELD GUIDE" x="5" y="25" width="34" height="9" />
+      </frame>
+      <frame id="23:438" name="MTG / spell cards tucked in masthead" x="270" y="38" width="40" height="34" />
+      <rounded-rectangle id="23:443" name="Bandana accent / blue" x="26" y="115" width="4" height="90" />
+      <rounded-rectangle id="23:444" name="Bandana accent / orange" x="26" y="238" width="4" height="60" />
+      <rounded-rectangle id="23:445" name="Bandana accent / purple" x="26" y="331" width="4" height="75" />
+      <rounded-rectangle id="23:446" name="Bandana accent / comic-red" x="26" y="439" width="4" height="60" />
+    </frame>
+    <frame id="2:127" name="08 — TMNT Mechanics" x="448" y="1304" width="396" height="612">
+      <vector id="23:447" name="Printed halftone / paper" x="5.349999904632568" y="5.349999904632568" width="386.29998779296875" height="603.2999877929688" />
+      <instance id="2:128" name="Field Guide / Page Header" x="21" y="21" width="360" height="74" />
+      <instance id="2:131" name="Field Guide / Comic Panel" x="21" y="101" width="360" height="116" />
+      <instance id="2:135" name="Field Guide / Comic Panel" x="21" y="223" width="360" height="101" />
+      <instance id="2:139" name="Field Guide / Comic Panel" x="21" y="330" width="360" height="101" />
+      <instance id="2:143" name="Field Guide / Comic Panel" x="21" y="437" width="360" height="101" />
+      <instance id="2:147" name="Field Guide / Speech Bubble" x="21" y="544" width="320" height="58" />
+      <frame id="23:448" name="Mutagen ooze / top edge" x="5" y="3" width="386" height="34">
+        <vector id="23:449" name="Inked dripping ooze" x="0" y="0" width="386" height="32" />
+        <vector id="23:450" name="Wet highlight" x="8" y="3" width="365" height="2" />
+      </frame>
+      <frame id="23:451" name="Issue badge" x="324" y="30" width="45" height="43">
+        <text id="23:452" name="ISSUE 08" x="6" y="4" width="36" height="13" />
+        <text id="23:453" name="FIELD GUIDE" x="5" y="25" width="34" height="9" />
+      </frame>
+      <frame id="23:454" name="MTG / spell cards tucked in masthead" x="270" y="38" width="40" height="34" />
+      <rounded-rectangle id="23:459" name="Bandana accent / blue" x="26" y="114" width="4" height="90" />
+      <rounded-rectangle id="23:460" name="Bandana accent / orange" x="26" y="236" width="4" height="75" />
+      <rounded-rectangle id="23:461" name="Bandana accent / purple" x="26" y="343" width="4" height="75" />
+      <rounded-rectangle id="23:462" name="Bandana accent / comic-red" x="26" y="450" width="4" height="75" />
+    </frame>
+    <frame id="2:149" name="09 — Choose Your Fighter" x="872" y="1304" width="396" height="612">
+      <vector id="23:463" name="Printed halftone / paper" x="5.349999904632568" y="5.349999904632568" width="386.29998779296875" height="603.2999877929688" />
+      <instance id="2:150" name="Field Guide / Page Header" x="21" y="21" width="360" height="74" />
+      <frame id="2:153" name="Frame" x="21" y="101" width="360" height="39">
+        <text id="2:154" name="RAPHAEL" x="15" y="10" width="50" height="19" />
+        <text id="2:155" name="ATTACK FAST" x="77" y="10" width="51" height="10" />
+        <ellipse id="43:187" name="Fighter portrait" x="318" y="3.5" width="32" height="32" />
+      </frame>
+      <frame id="2:156" name="Frame" x="21" y="146" width="360" height="39">
+        <text id="2:157" name="MICHELANGELO" x="15" y="10" width="87" height="19" />
+        <text id="2:158" name="GROW MUTANTS" x="114" y="10" width="66" height="10" />
+        <ellipse id="43:188" name="Fighter portrait" x="318" y="3.5" width="32" height="32" />
+      </frame>
+      <frame id="2:159" name="Frame" x="21" y="191" width="360" height="39">
+        <text id="2:160" name="CASEY JONES" x="15" y="10" width="76" height="19" />
+        <text id="2:161" name="GEAR UP" x="103" y="10" width="37" height="10" />
+        <ellipse id="43:189" name="Fighter portrait" x="318" y="3.5" width="32" height="32" />
+      </frame>
+      <frame id="2:162" name="Frame" x="21" y="236" width="360" height="39">
+        <text id="2:163" name="LEONARDO" x="15" y="10" width="62" height="19" />
+        <text id="2:164" name="TEAM LEADER" x="89" y="10" width="57" height="10" />
+        <ellipse id="43:190" name="Fighter portrait" x="318" y="3.5" width="32" height="32" />
+      </frame>
+      <frame id="2:165" name="Frame" x="21" y="281" width="360" height="39">
+        <text id="2:166" name="SHREDDER" x="15" y="10" width="60" height="19" />
+        <text id="2:167" name="REMOVE THREATS" x="87" y="10" width="73" height="10" />
+        <ellipse id="43:191" name="Fighter portrait" x="318" y="3.5" width="32" height="32" />
+      </frame>
+      <frame id="2:168" name="Frame" x="21" y="326" width="360" height="39">
+        <text id="2:169" name="BEBOP &amp; ROCKSTEADY" x="15" y="10" width="129" height="19" />
+        <text id="2:170" name="SMASH" x="156" y="10" width="29" height="10" />
+        <ellipse id="43:192" name="Fighter portrait" x="318" y="3.5" width="32" height="32" />
+      </frame>
+      <frame id="2:171" name="Frame" x="21" y="371" width="360" height="39">
+        <text id="2:172" name="DONATELLO" x="15" y="10" width="64" height="19" />
+        <text id="2:173" name="BUILD A MACHINE" x="91" y="10" width="76" height="10" />
+        <ellipse id="43:193" name="Fighter portrait" x="318" y="3.5" width="32" height="32" />
+      </frame>
+      <frame id="2:174" name="Frame" x="21" y="416" width="360" height="39">
+        <text id="2:175" name="SPLINTER" x="15" y="10" width="53" height="19" />
+        <text id="2:176" name="TRICKY NINJA" x="80" y="10" width="57" height="10" />
+        <ellipse id="43:194" name="Fighter portrait" x="318" y="3.5" width="32" height="32" />
+      </frame>
+      <frame id="2:177" name="Frame" x="21" y="461" width="360" height="39">
+        <text id="2:178" name="KRANG" x="15" y="10" width="42" height="19" />
+        <text id="2:179" name="ARTIFACT ENGINE" x="69" y="10" width="74" height="10" />
+        <ellipse id="43:195" name="Fighter portrait" x="318" y="3.5" width="32" height="32" />
+      </frame>
+      <frame id="2:180" name="Frame" x="21" y="506" width="360" height="39">
+        <text id="2:181" name="APRIL O&#39;NEIL" x="15" y="10" width="71" height="19" />
+        <text id="2:182" name="ADAPT + CONTROL" x="98" y="10" width="73" height="10" />
+        <ellipse id="43:196" name="Fighter portrait" x="318" y="3.5" width="32" height="32" />
+      </frame>
+      <frame id="23:464" name="Mutagen ooze / top edge" x="5" y="3" width="386" height="34">
+        <vector id="23:465" name="Inked dripping ooze" x="0" y="0" width="386" height="32" />
+        <vector id="23:466" name="Wet highlight" x="8" y="3" width="365" height="2" />
+      </frame>
+      <frame id="23:467" name="Issue badge" x="324" y="30" width="45" height="43">
+        <text id="23:468" name="ISSUE 09" x="6" y="4" width="36" height="13" />
+        <text id="23:469" name="FIELD GUIDE" x="5" y="25" width="34" height="9" />
+      </frame>
+      <frame id="23:470" name="MTG / spell cards tucked in masthead" x="270" y="38" width="40" height="34" />
+      <frame id="23:475" name="Ooze / bubbling lower margin" x="35" y="594" width="127" height="12" />
+      <frame id="43:197" name="Picker footer / 10 decks" x="21" y="551" width="360" height="28">
+        <text id="43:198" name="10 DECKS • ONE SEWER • PICK A SIDE" x="12" y="8" width="173" height="12" />
+      </frame>
+    </frame>
+    <frame id="2:183" name="10 — Leonardo + Raphael" x="24" y="1944" width="396" height="612">
+      <vector id="23:538" name="Printed halftone / paper" x="5.349999904632568" y="5.349999904632568" width="386.29998779296875" height="603.2999877929688" />
+      <instance id="2:184" name="Field Guide / Page Header" x="21" y="21" width="360" height="74" />
+      <frame id="2:187" name="Frame" x="21" y="107" width="360" height="266">
+        <instance id="2:188" name="Field Guide / Deck Profile" x="0" y="0" width="170" height="266" />
+        <instance id="2:194" name="Field Guide / Deck Profile" x="186" y="0" width="170" height="240" />
+      </frame>
+      <frame id="3:191" name="Comic Matchup Callout" x="21" y="385" width="360" height="63">
+        <text id="3:192" name="LEONARDO + RAPHAEL" x="18" y="14" width="124" height="19" />
+        <text id="3:193" name="Two ways to pressure combat: disciplined teamwork vs. raw momentum." x="18" y="38" width="330" height="11" />
+      </frame>
+      <frame id="23:532" name="Final panel / First game rule" x="21" y="460" width="360" height="132">
+        <rounded-rectangle id="23:533" name="Narration caption" x="0" y="0" width="360" height="37" />
+        <text id="23:534" name="EVERY HERO STARTS SOMEWHERE." x="14" y="7" width="250" height="24" />
+        <text id="23:535" name="Playtest Note" x="14" y="49" width="326" height="30" />
+        <rounded-rectangle id="23:536" name="Continued caption" x="180" y="108" width="180" height="24" />
+        <text id="23:537" name="TO BE CONTINUED... NEXT TURN!" x="190" y="112" width="141" height="15" />
+      </frame>
+      <frame id="23:539" name="Mutagen ooze / top edge" x="5" y="3" width="386" height="34">
+        <vector id="23:540" name="Inked dripping ooze" x="0" y="0" width="386" height="32" />
+        <vector id="23:541" name="Wet highlight" x="8" y="3" width="365" height="2" />
+      </frame>
+      <frame id="23:542" name="Ooze / gutter spill" x="299" y="85" width="68" height="22" />
+      <frame id="23:544" name="MTG / spell cards tucked in masthead" x="270" y="38" width="40" height="34" />
+      <frame id="23:549" name="Issue badge" x="324" y="30" width="45" height="43">
+        <text id="23:550" name="ISSUE 10" x="6" y="4" width="34" height="13" />
+        <text id="23:551" name="FIELD GUIDE" x="5" y="25" width="34" height="9" />
+      </frame>
+      <frame id="23:552" name="MTG / fire mana medallion" x="331" y="123" width="30" height="30" />
+    </frame>
+    <frame id="2:200" name="11 — Donatello + Michelangelo" x="448" y="1944" width="396" height="612">
+      <vector id="23:562" name="Printed halftone / paper" x="5.349999904632568" y="5.349999904632568" width="386.29998779296875" height="603.2999877929688" />
+      <instance id="2:201" name="Field Guide / Page Header" x="21" y="21" width="360" height="74" />
+      <frame id="2:204" name="Frame" x="21" y="107" width="360" height="240">
+        <instance id="2:205" name="Field Guide / Deck Profile" x="0" y="0" width="170" height="240" />
+        <instance id="2:211" name="Field Guide / Deck Profile" x="186" y="0" width="170" height="240" />
+      </frame>
+      <frame id="3:195" name="Comic Matchup Callout" x="21" y="359" width="360" height="63">
+        <text id="3:196" name="DONATELLO + MICHELANGELO" x="18" y="14" width="164" height="19" />
+        <text id="3:197" name="Build a machine or grow a mutant army. Both reward sequencing." x="18" y="38" width="330" height="11" />
+      </frame>
+      <frame id="23:556" name="Final panel / First game rule" x="21" y="434" width="360" height="132">
+        <rounded-rectangle id="23:557" name="Narration caption" x="0" y="0" width="360" height="37" />
+        <text id="23:558" name="EVERY HERO STARTS SOMEWHERE." x="14" y="7" width="250" height="24" />
+        <text id="23:559" name="Playtest Note" x="14" y="49" width="326" height="30" />
+        <rounded-rectangle id="23:560" name="Continued caption" x="180" y="108" width="180" height="24" />
+        <text id="23:561" name="TO BE CONTINUED... NEXT TURN!" x="190" y="112" width="141" height="15" />
+      </frame>
+      <frame id="23:563" name="Mutagen ooze / top edge" x="5" y="3" width="386" height="34">
+        <vector id="23:564" name="Inked dripping ooze" x="0" y="0" width="386" height="32" />
+        <vector id="23:565" name="Wet highlight" x="8" y="3" width="365" height="2" />
+      </frame>
+      <frame id="23:566" name="Ooze / gutter spill" x="299" y="85" width="68" height="22" />
+      <frame id="23:568" name="MTG / spell cards tucked in masthead" x="270" y="38" width="40" height="34" />
+      <frame id="23:573" name="Ooze / bubbling lower margin" x="35" y="594" width="127" height="12" />
+      <frame id="23:586" name="Issue badge" x="324" y="30" width="45" height="43">
+        <text id="23:587" name="ISSUE 11" x="6" y="4" width="32" height="13" />
+        <text id="23:588" name="FIELD GUIDE" x="5" y="25" width="34" height="9" />
+      </frame>
+      <frame id="23:589" name="MTG / water mana medallion" x="145" y="123" width="30" height="30" />
+    </frame>
+    <frame id="2:217" name="12 — Splinter + Shredder" x="872" y="1944" width="396" height="612">
+      <vector id="23:599" name="Printed halftone / paper" x="5.349999904632568" y="5.349999904632568" width="386.29998779296875" height="603.2999877929688" />
+      <instance id="2:218" name="Field Guide / Page Header" x="21" y="21" width="360" height="74" />
+      <frame id="2:221" name="Frame" x="21" y="107" width="360" height="255">
+        <instance id="2:222" name="Field Guide / Deck Profile" x="0" y="0" width="170" height="255" />
+        <instance id="2:228" name="Field Guide / Deck Profile" x="186" y="0" width="170" height="255" />
+      </frame>
+      <frame id="3:199" name="Comic Matchup Callout" x="21" y="374" width="360" height="63">
+        <text id="3:200" name="SPLINTER + SHREDDER" x="18" y="14" width="126" height="19" />
+        <text id="3:201" name="Black decks reward timing: Sneak, removal, death, and leaving the battlefield." x="18" y="38" width="330" height="11" />
+      </frame>
+      <frame id="23:593" name="Final panel / First game rule" x="21" y="449" width="360" height="132">
+        <rounded-rectangle id="23:594" name="Narration caption" x="0" y="0" width="360" height="37" />
+        <text id="23:595" name="EVERY HERO STARTS SOMEWHERE." x="14" y="7" width="250" height="24" />
+        <text id="23:596" name="Playtest Note" x="14" y="49" width="326" height="30" />
+        <rounded-rectangle id="23:597" name="Continued caption" x="180" y="108" width="180" height="24" />
+        <text id="23:598" name="TO BE CONTINUED... NEXT TURN!" x="190" y="112" width="141" height="15" />
+      </frame>
+      <frame id="23:600" name="Mutagen ooze / top edge" x="5" y="3" width="386" height="34">
+        <vector id="23:601" name="Inked dripping ooze" x="0" y="0" width="386" height="32" />
+        <vector id="23:602" name="Wet highlight" x="8" y="3" width="365" height="2" />
+      </frame>
+      <frame id="23:603" name="Ooze / gutter spill" x="299" y="85" width="68" height="22" />
+      <frame id="23:605" name="MTG / spell cards tucked in masthead" x="270" y="38" width="40" height="34" />
+      <frame id="23:610" name="Ooze / bubbling lower margin" x="35" y="594" width="127" height="12" />
+      <frame id="23:623" name="Issue badge" x="324" y="30" width="45" height="43">
+        <text id="23:624" name="ISSUE 12" x="6" y="4" width="34" height="13" />
+        <text id="23:625" name="FIELD GUIDE" x="5" y="25" width="34" height="9" />
+      </frame>
+    </frame>
+    <frame id="2:234" name="13 — Krang + B&amp;R" x="24" y="2584" width="396" height="612">
+      <vector id="23:632" name="Printed halftone / paper" x="5.349999904632568" y="5.349999904632568" width="386.29998779296875" height="603.2999877929688" />
+      <instance id="2:235" name="Field Guide / Page Header" x="21" y="21" width="360" height="74" />
+      <frame id="2:238" name="Frame" x="21" y="107" width="360" height="255">
+        <instance id="2:239" name="Field Guide / Deck Profile" x="0" y="0" width="170" height="255" />
+        <instance id="2:245" name="Field Guide / Deck Profile" x="186" y="0" width="170" height="255" />
+      </frame>
+      <frame id="3:203" name="Comic Matchup Callout" x="21" y="374" width="360" height="63">
+        <text id="3:204" name="KRANG + BEBOP &amp; ROCKSTEADY" x="18" y="14" width="183" height="19" />
+        <text id="3:205" name="Engine vs. brute force. One counts artifacts; the other counts what it can smash." x="18" y="38" width="330" height="11" />
+      </frame>
+      <frame id="23:626" name="Final panel / First game rule" x="21" y="449" width="360" height="132">
+        <rounded-rectangle id="23:627" name="Narration caption" x="0" y="0" width="360" height="37" />
+        <text id="23:628" name="EVERY HERO STARTS SOMEWHERE." x="14" y="7" width="250" height="24" />
+        <text id="23:629" name="Playtest Note" x="14" y="49" width="326" height="30" />
+        <rounded-rectangle id="23:630" name="Continued caption" x="180" y="108" width="180" height="24" />
+        <text id="23:631" name="TO BE CONTINUED... NEXT TURN!" x="190" y="112" width="141" height="15" />
+      </frame>
+      <frame id="23:633" name="Mutagen ooze / top edge" x="5" y="3" width="386" height="34">
+        <vector id="23:634" name="Inked dripping ooze" x="0" y="0" width="386" height="32" />
+        <vector id="23:635" name="Wet highlight" x="8" y="3" width="365" height="2" />
+      </frame>
+      <frame id="23:636" name="Ooze / gutter spill" x="299" y="85" width="68" height="22" />
+      <frame id="23:638" name="MTG / spell cards tucked in masthead" x="270" y="38" width="40" height="34" />
+      <frame id="23:643" name="Ooze / bubbling lower margin" x="35" y="594" width="127" height="12" />
+      <frame id="23:656" name="Issue badge" x="324" y="30" width="45" height="43">
+        <text id="23:657" name="ISSUE 13" x="6" y="4" width="34" height="13" />
+        <text id="23:658" name="FIELD GUIDE" x="5" y="25" width="34" height="9" />
+      </frame>
+      <frame id="23:659" name="MTG / water mana medallion" x="145" y="123" width="30" height="30" />
+    </frame>
+    <frame id="2:251" name="14 — April + Casey" x="448" y="2584" width="396" height="612">
+      <vector id="19:185" name="Printed halftone / paper" x="5.349999904632568" y="5.349999904632568" width="386.29998779296875" height="603.2999877929688" />
+      <instance id="2:252" name="Field Guide / Page Header" x="21" y="21" width="360" height="74" />
+      <frame id="2:255" name="Frame" x="21" y="107" width="360" height="255">
+        <instance id="2:256" name="Field Guide / Deck Profile" x="0" y="0" width="170" height="255" />
+        <instance id="2:262" name="Field Guide / Deck Profile" x="186" y="0" width="170" height="251" />
+      </frame>
+      <frame id="3:207" name="Comic Matchup Callout" x="21" y="374" width="360" height="77">
+        <text id="3:208" name="PATIENCE MEETS PRESSURE" x="18" y="14" width="155" height="22" />
+        <text id="3:209" name="April uses artifacts to stay in control. Casey puts his gear to work on the attack." x="18" y="41" width="330" height="22" />
+      </frame>
+      <frame id="19:186" name="Issue badge" x="324" y="30" width="45" height="43">
+        <text id="19:187" name="ISSUE 14" x="6" y="4" width="34" height="13" />
+        <text id="19:188" name="FIELD GUIDE" x="5" y="25" width="34" height="9" />
+      </frame>
+      <frame id="19:189" name="Final panel / Your origin story" x="21" y="463" width="360" height="132">
+        <rounded-rectangle id="19:190" name="Narration caption" x="0" y="0" width="360" height="37" />
+        <text id="19:191" name="EVERY HERO STARTS SOMEWHERE." x="14" y="7" width="250" height="24" />
+        <text id="3:210" name="Playtest Note" x="14" y="49" width="326" height="45" />
+        <rounded-rectangle id="19:192" name="Continued caption" x="180" y="108" width="180" height="24" />
+        <text id="19:193" name="TO BE CONTINUED... NEXT TURN!" x="190" y="112" width="141" height="15" />
+      </frame>
+      <frame id="23:185" name="Mutagen ooze / top edge" x="5" y="3" width="386" height="34">
+        <vector id="23:186" name="Inked dripping ooze" x="0" y="0" width="386" height="32" />
+        <vector id="23:187" name="Wet highlight" x="8" y="3" width="365" height="2" />
+      </frame>
+      <frame id="23:188" name="Ooze / gutter spill" x="299" y="85" width="68" height="22" />
+      <frame id="23:190" name="MTG / water mana medallion" x="145" y="123" width="30" height="30" />
+      <frame id="23:194" name="MTG / fire mana medallion" x="331" y="123" width="30" height="30" />
+      <frame id="23:198" name="MTG / spell cards tucked in masthead" x="270" y="38" width="40" height="34" />
+      <frame id="23:203" name="Ooze / bubbling lower margin" x="35" y="594" width="127" height="12" />
+    </frame>
+    <frame id="2:268" name="15 — Table Cheat Sheet" x="872" y="2584" width="396" height="612">
+      <vector id="23:488" name="Printed halftone / paper" x="5.349999904632568" y="5.349999904632568" width="386.29998779296875" height="603.2999877929688" />
+      <instance id="2:269" name="Field Guide / Page Header" x="21" y="21" width="360" height="74" />
+      <instance id="2:272" name="Field Guide / Comic Panel" x="21" y="105" width="360" height="109" />
+      <instance id="2:276" name="Field Guide / Comic Panel" x="21" y="224" width="360" height="124" />
+      <instance id="2:280" name="Field Guide / Speech Bubble" x="21" y="358" width="320" height="66" />
+      <instance id="2:282" name="Field Guide / Comic Panel" x="21" y="434" width="360" height="109" />
+      <frame id="23:489" name="Mutagen ooze / top edge" x="5" y="3" width="386" height="34">
+        <vector id="23:490" name="Inked dripping ooze" x="0" y="0" width="386" height="32" />
+        <vector id="23:491" name="Wet highlight" x="8" y="3" width="365" height="2" />
+      </frame>
+      <frame id="23:492" name="Issue badge" x="324" y="30" width="45" height="43">
+        <text id="23:493" name="ISSUE 15" x="6" y="4" width="34" height="13" />
+        <text id="23:494" name="FIELD GUIDE" x="5" y="25" width="34" height="9" />
+      </frame>
+      <frame id="23:495" name="MTG / spell cards tucked in masthead" x="270" y="38" width="40" height="34" />
+      <frame id="23:500" name="Ooze / bubbling lower margin" x="35" y="594" width="127" height="12" />
+      <rounded-rectangle id="23:513" name="Bandana accent / blue" x="26" y="118" width="4" height="83" />
+      <rounded-rectangle id="23:514" name="Bandana accent / orange" x="26" y="237" width="4" height="98" />
+      <rounded-rectangle id="23:515" name="Bandana accent / purple" x="26" y="447" width="4" height="83" />
+    </frame>
+    <frame id="2:286" name="16 — Feedback" x="24" y="3224" width="396" height="612">
+      <vector id="23:516" name="Printed halftone / paper" x="5.349999904632568" y="5.349999904632568" width="386.29998779296875" height="603.2999877929688" />
+      <instance id="2:287" name="Field Guide / Page Header" x="21" y="21" width="360" height="74" />
+      <instance id="2:290" name="Field Guide / Comic Panel" x="21" y="101" width="360" height="95" />
+      <instance id="2:294" name="Field Guide / Comic Panel" x="21" y="202" width="360" height="80" />
+      <instance id="2:298" name="Field Guide / Comic Panel" x="21" y="288" width="360" height="80" />
+      <instance id="2:302" name="Field Guide / Comic Panel" x="21" y="374" width="360" height="80" />
+      <instance id="2:306" name="Field Guide / Speech Bubble" x="21" y="460" width="320" height="58" />
+      <frame id="3:211" name="Write-In Area" x="21" y="524" width="360" height="72">
+        <text id="3:212" name="NOTES FROM THE SEWER" x="15" y="13" width="141" height="19" />
+        <line id="3:213" name="Line" x="15" y="41" width="330" height="0" />
+        <line id="3:214" name="Line" x="15" y="50" width="330" height="0" />
+        <line id="3:215" name="Line" x="15" y="59" width="330" height="0" />
+      </frame>
+      <frame id="23:517" name="Mutagen ooze / top edge" x="5" y="3" width="386" height="34">
+        <vector id="23:518" name="Inked dripping ooze" x="0" y="0" width="386" height="32" />
+        <vector id="23:519" name="Wet highlight" x="8" y="3" width="365" height="2" />
+      </frame>
+      <frame id="23:520" name="Issue badge" x="324" y="30" width="45" height="43">
+        <text id="23:521" name="ISSUE 16" x="6" y="4" width="34" height="13" />
+        <text id="23:522" name="FIELD GUIDE" x="5" y="25" width="34" height="9" />
+      </frame>
+      <frame id="23:523" name="MTG / spell cards tucked in masthead" x="270" y="38" width="40" height="34" />
+      <rounded-rectangle id="23:528" name="Bandana accent / blue" x="26" y="114" width="4" height="69" />
+      <rounded-rectangle id="23:529" name="Bandana accent / orange" x="26" y="215" width="4" height="54" />
+      <rounded-rectangle id="23:530" name="Bandana accent / purple" x="26" y="301" width="4" height="54" />
+      <rounded-rectangle id="23:531" name="Bandana accent / comic-red" x="26" y="387" width="4" height="54" />
+    </frame>
+  </frame>
+  <frame id="33:185" name="09 — CHOOSE YOUR FIGHTER — ART PASS v0.4 DRAFT" x="2022" y="764" width="396" height="612">
+    <vector id="33:186" name="Printed halftone / paper" x="5.349999904632568" y="5.349999904632568" width="386.29998779296875" height="603.2999877929688" />
+    <instance id="33:187" name="Field Guide / Page Header" x="21" y="21" width="360" height="74" />
+    <frame id="33:188" name="Frame" x="21" y="101" width="360" height="39">
+      <text id="33:189" name="RAPHAEL" x="15" y="10" width="50" height="19" />
+      <text id="33:190" name="ATTACK FAST" x="77" y="10" width="51" height="10" />
+      <ellipse id="33:244" name="RAPHAEL / established portrait art" x="316" y="2" width="34" height="34" />
+    </frame>
+    <frame id="33:191" name="Frame" x="21" y="146" width="360" height="39">
+      <text id="33:192" name="MICHELANGELO" x="15" y="10" width="87" height="19" />
+      <text id="33:193" name="GROW MUTANTS" x="114" y="10" width="66" height="10" />
+      <ellipse id="33:245" name="MICHELANGELO / established portrait art" x="316" y="2" width="34" height="34" />
+    </frame>
+    <frame id="33:194" name="Frame" x="21" y="191" width="360" height="39">
+      <text id="33:195" name="CASEY JONES" x="15" y="10" width="76" height="19" />
+      <text id="33:196" name="GEAR UP" x="103" y="10" width="37" height="10" />
+      <ellipse id="33:246" name="CASEY JONES / established portrait art" x="316" y="2" width="34" height="34" />
+    </frame>
+    <frame id="33:197" name="Frame" x="21" y="236" width="360" height="39">
+      <text id="33:198" name="LEONARDO" x="15" y="10" width="62" height="19" />
+      <text id="33:199" name="TEAM LEADER" x="89" y="10" width="57" height="10" />
+      <ellipse id="33:247" name="LEONARDO / established portrait art" x="316" y="2" width="34" height="34" />
+    </frame>
+    <frame id="33:200" name="Frame" x="21" y="281" width="360" height="39">
+      <text id="33:201" name="SHREDDER" x="15" y="10" width="60" height="19" />
+      <text id="33:202" name="REMOVE THREATS" x="87" y="10" width="73" height="10" />
+      <ellipse id="33:248" name="SHREDDER / established portrait art" x="316" y="2" width="34" height="34" />
+    </frame>
+    <frame id="33:203" name="Frame" x="21" y="326" width="360" height="39">
+      <text id="33:204" name="BEBOP &amp; ROCKSTEADY" x="15" y="10" width="129" height="19" />
+      <text id="33:205" name="SMASH" x="156" y="10" width="29" height="10" />
+      <ellipse id="33:249" name="BEBOP &amp; ROCKSTEADY / established portrait art" x="316" y="2" width="34" height="34" />
+    </frame>
+    <frame id="33:206" name="Frame" x="21" y="371" width="360" height="39">
+      <text id="33:207" name="DONATELLO" x="15" y="10" width="64" height="19" />
+      <text id="33:208" name="BUILD A MACHINE" x="91" y="10" width="76" height="10" />
+      <ellipse id="33:250" name="DONATELLO / established portrait art" x="316" y="2" width="34" height="34" />
+    </frame>
+    <frame id="33:209" name="Frame" x="21" y="416" width="360" height="39">
+      <text id="33:210" name="SPLINTER" x="15" y="10" width="53" height="19" />
+      <text id="33:211" name="TRICKY NINJA" x="80" y="10" width="57" height="10" />
+      <ellipse id="33:251" name="SPLINTER / established portrait art" x="316" y="2" width="34" height="34" />
+    </frame>
+    <frame id="33:212" name="Frame" x="21" y="461" width="360" height="39">
+      <text id="33:213" name="KRANG" x="15" y="10" width="42" height="19" />
+      <text id="33:214" name="ARTIFACT ENGINE" x="69" y="10" width="74" height="10" />
+      <ellipse id="33:252" name="KRANG / established portrait art" x="316" y="2" width="34" height="34" />
+    </frame>
+    <frame id="33:215" name="Frame" x="21" y="506" width="360" height="39">
+      <text id="33:216" name="APRIL O&#39;NEIL" x="15" y="10" width="71" height="19" />
+      <text id="33:217" name="ADAPT + CONTROL" x="98" y="10" width="73" height="10" />
+      <ellipse id="33:253" name="APRIL O&#39;NEIL / established portrait art" x="316" y="2" width="34" height="34" />
+    </frame>
+    <frame id="33:218" name="Mutagen ooze / top edge" x="5" y="3" width="386" height="34">
+      <vector id="33:219" name="Inked dripping ooze" x="0" y="0" width="386" height="32" />
+      <vector id="33:220" name="Wet highlight" x="8" y="3" width="365" height="2" />
+    </frame>
+    <frame id="33:221" name="Issue badge" x="324" y="30" width="45" height="43">
+      <text id="33:222" name="ISSUE 09" x="6" y="4" width="36" height="13" />
+      <text id="33:223" name="FIELD GUIDE" x="5" y="25" width="34" height="9" />
+    </frame>
+    <frame id="33:224" name="MTG / spell cards tucked in masthead" x="270" y="38" width="40" height="34" />
+    <frame id="33:229" name="Ooze / bubbling lower margin" x="35" y="594" width="127" height="12" />
+    <frame id="33:254" name="Art Pass / Character Picker Footer" x="21" y="551" width="358" height="26">
+      <text id="33:255" name="10 DECKS • ONE SEWER • PICK A SIDE" x="12" y="7" width="195" height="12" />
+    </frame>
+  </frame>
+  <frame id="33:256" name="02 — WELCOME TO THE SEWER — ART PASS v0.4 DRAFT" x="1800" y="24" width="396" height="612" hidden="true">
+    <vector id="33:257" name="Printed halftone / paper" x="5.349999904632568" y="5.349999904632568" width="386.29998779296875" height="603.2999877929688" />
+    <instance id="33:258" name="Field Guide / Page Header" x="21" y="21" width="360" height="74" />
+    <instance id="33:259" name="Field Guide / Comic Panel" x="21" y="105" width="360" height="124" />
+    <instance id="33:260" name="Field Guide / Speech Bubble" x="21" y="239" width="320" height="66" />
+    <instance id="33:261" name="Field Guide / Comic Panel" x="21" y="315" width="360" height="124" />
+    <instance id="33:262" name="Field Guide / Burst Badge" x="21" y="449" width="128" height="54" />
+    <frame id="33:263" name="Mutagen ooze / top edge" x="5" y="3" width="386" height="34">
+      <vector id="33:264" name="Inked dripping ooze" x="0" y="0" width="386" height="32" />
+      <vector id="33:265" name="Wet highlight" x="8" y="3" width="365" height="2" />
+    </frame>
+    <frame id="33:266" name="Issue badge" x="324" y="30" width="45" height="43">
+      <text id="33:267" name="ISSUE 02" x="6" y="4" width="36" height="13" />
+      <text id="33:268" name="FIELD GUIDE" x="5" y="25" width="34" height="9" />
+    </frame>
+    <frame id="33:269" name="MTG / spell cards tucked in masthead" x="270" y="38" width="40" height="34" />
+    <frame id="33:274" name="Ooze / bubbling lower margin" x="35" y="594" width="127" height="12" />
+    <rounded-rectangle id="33:287" name="Bandana accent / blue" x="26" y="118" width="4" height="98" />
+    <rounded-rectangle id="33:288" name="Bandana accent / orange" x="26" y="328" width="4" height="98" />
+    <ellipse id="33:299" name="LEONARDO / welcome portrait sticker" x="46" y="526" width="48" height="48" />
+    <ellipse id="33:300" name="DONATELLO / welcome portrait sticker" x="129" y="526" width="48" height="48" />
+    <ellipse id="33:301" name="MICHELANGELO / welcome portrait sticker" x="212" y="526" width="48" height="48" />
+    <ellipse id="33:302" name="RAPHAEL / welcome portrait sticker" x="295" y="526" width="48" height="48" />
+  </frame>
+</canvas>

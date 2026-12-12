@@ -1,0 +1,1714 @@
+<canvas id="0:1" name="Page 1" x="0" y="0" width="0" height="0">
+  <frame id="1:2" name="Mutants the Gathering — GUI Strategy Board" x="0" y="0" width="1104" height="1157">
+    <frame id="1:3" name="01 — Design Mission" x="36" y="36" width="1032" height="189">
+      <text id="1:4" name="MUTANTS THE GATHERING / GUI DESIGN HQ" x="32" y="32" width="289" height="16" />
+      <text id="1:5" name="One visual language. Three distinct products." x="32" y="60" width="754" height="41" />
+      <text id="1:6" name="Think big. Build small. Prove everything. • Cowabunga!" x="32" y="113" width="456" height="21" />
+      <text id="1:7" name="Figma owns editable interface concepts, reusable visual patterns, and interaction prototypes. GitHub remains authoritative for accepted specs, code, deck data, simulator evidence, and gates." x="32" y="146" width="1267" height="17" />
+    </frame>
+    <frame id="1:8" name="02 — Product Roadmap" x="36" y="250" width="1032" height="283">
+      <text id="1:9" name="Product priorities" x="0" y="0" width="205" height="29" />
+      <frame id="1:10" name="Product cards" x="0" y="45" width="1032" height="238">
+        <frame id="1:11" name="DECKDAEMON" x="0" y="0" width="316" height="238">
+          <text id="1:12" name="PHASE 1 / FIRST" x="20" y="20" width="100" height="15" />
+          <text id="1:13" name="DECKDAEMON" x="20" y="47" width="182" height="30" />
+          <text id="1:14" name="Start from the existing Windows GUI foundation. Design, then compare with working behavior." x="20" y="89" width="622" height="17" />
+          <text id="1:15" name="• Deck browser &amp; search" x="20" y="118" width="153" height="16" />
+          <text id="1:16" name="• Character identity &amp; deck list" x="20" y="146" width="189" height="16" />
+          <text id="1:17" name="• Prototype version history" x="20" y="174" width="166" height="16" />
+          <text id="1:18" name="• No unapproved deck edits" x="20" y="202" width="173" height="16" />
+        </frame>
+        <frame id="1:19" name="THE SEWER BOARD" x="334" y="0" width="316" height="238">
+          <text id="1:20" name="PHASE 2 / HQ" x="20" y="20" width="86" height="15" />
+          <text id="1:21" name="THE SEWER BOARD" x="20" y="47" width="240" height="30" />
+          <text id="1:22" name="Central status surface with an unmistakable Next Move." x="20" y="89" width="370" height="17" />
+          <text id="1:23" name="• Departments and status gates" x="20" y="118" width="198" height="16" />
+          <text id="1:24" name="• Blockers, milestones, ownership" x="20" y="146" width="208" height="16" />
+          <text id="1:25" name="• Accessible neon treatment" x="20" y="174" width="176" height="16" />
+          <text id="1:26" name="• Status text remains legible" x="20" y="202" width="174" height="16" />
+        </frame>
+        <frame id="1:27" name="CARDCade VIEWER" x="668" y="0" width="316" height="238">
+          <text id="1:28" name="PHASE 3 / LATER" x="20" y="20" width="106" height="15" />
+          <text id="1:29" name="CARDCade VIEWER" x="20" y="47" width="241" height="30" />
+          <text id="1:30" name="A read-only visual window into trusted simulator evidence." x="20" y="89" width="387" height="17" />
+          <text id="1:31" name="• Battlefield, hand and Stack" x="20" y="118" width="177" height="16" />
+          <text id="1:32" name="• Mana, turn steps and event history" x="20" y="146" width="225" height="16" />
+          <text id="1:33" name="• Playback once engine is ready" x="20" y="174" width="198" height="16" />
+          <text id="1:34" name="• Never bypass gameplay gates" x="20" y="202" width="197" height="16" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="1:35" name="03 — Shared Foundations" x="36" y="558" width="1032" height="200">
+      <text id="1:36" name="Shared visual system — proposed, not yet approved" x="26" y="22" width="583" height="28" />
+      <text id="1:37" name="Design tokens: background, surface, text, emphasis, error/warning/success, spacing, radius, typography and density." x="26" y="64" width="830" height="18" />
+      <text id="1:38" name="Reusable patterns: navigation, character header, deck row, card preview, status line, milestone, gate indicator, event timeline and empty/loading/error states." x="26" y="96" width="1109" height="18" />
+      <text id="1:39" name="Product identity: TMNT-inspired neon sewer aesthetic with crisp hierarchy, readable dense tables, accessible contrast and no dependency on character art to understand the UI." x="26" y="128" width="1257" height="18" />
+      <text id="1:40" name="Interaction first: desktop keyboard and mouse, responsive resizing, clear selection/focus, provenance labels, and explicit source/version indicators." x="26" y="160" width="1041" height="18" />
+    </frame>
+    <frame id="1:41" name="04 — Engineering Boundary" x="36" y="783" width="1032" height="149">
+      <text id="1:42" name="IMPORTANT / DESIGN IS NOT ENGINE AUTHORIZATION" x="26" y="22" width="382" height="17" />
+      <text id="1:43" name="Cardcade transaction integrity is blocked pending independent acceptance. Figma designs may proceed without changing gameplay, legal actions, engine semantics or simulation baselines." x="26" y="51" width="1464" height="19" />
+      <text id="1:44" name="The viewer must consume validated, read-only data contracts. It must not write to the simulator or claim that an unverified test result is accepted." x="26" y="82" width="964" height="17" />
+      <text id="1:45" name="GitHub: eggggggman/tmt • HQ Issue #387 • Cardcade PRs #434 and #440 (draft)" x="26" y="111" width="537" height="16" />
+    </frame>
+    <frame id="1:46" name="05 — Next Move" x="36" y="957" width="1032" height="124">
+      <text id="1:47" name="NEXT MOVE → DECKDAEMON CONCEPT V0.1" x="26" y="24" width="317" height="17" />
+      <text id="1:48" name="Audit the existing GUI/screens and data fields. Produce one editable desktop wireframe and a small visual language proposal before building the rest." x="26" y="51" width="1297" height="22" />
+      <text id="1:49" name="Acceptance: readable, responsive, keyboard-friendly, grounded in existing app capabilities, reusable patterns documented, and no backend changes implied." x="26" y="83" width="1040" height="17" />
+    </frame>
+    <text id="1:50" name="DESIGN BRIEF v0.1 • Work in Figma → Accept specs in GitHub → Implement with separate validation" x="36" y="1106" width="588" height="15" />
+  </frame>
+  <symbol id="5:26" name="DECKDAEMON / Deck Selector / base" x="1304" y="0" width="272" height="42" />
+  <symbol id="5:31" name="DECKDAEMON / Status / warning" x="1776" y="0" width="232" height="34" />
+  <frame id="5:33" name="DECKDAEMON — Visual Concept v0.1 / Desktop 1440" x="1240" y="0" width="1440" height="987">
+    <frame id="5:34" name="Top Bar" x="32" y="32" width="1376" height="83">
+      <frame id="5:35" name="Brand" x="12" y="12" width="650" height="59">
+        <text id="5:36" name="DECKDAEMON" x="0" y="0" width="240" height="40" />
+        <text id="5:37" name="MUTANTS THE GATHERING   /" x="0" y="44" width="397" height="15" />
+      </frame>
+      <frame id="5:38" name="Header Right" x="762" y="12" width="590" height="36">
+        <text id="5:39" name="GATE B  •  READ-ONLY CONC" x="0" y="0" width="225" height="17" />
+        <text id="5:40" name="NO GAMEPLAY  /  NO DECK E" x="0" y="23" width="329" height="13" />
+      </frame>
+    </frame>
+    <frame id="5:41" name="Application Content" x="32" y="135" width="1330" height="760">
+      <frame id="5:42" name="Fixed Deck Navigator" x="0" y="0" width="302" height="653">
+        <text id="5:43" name="THE ROSTER" x="16" y="16" width="126" height="24" />
+        <text id="5:44" name="Preserved Prototype 0.1 •" x="16" y="49" width="210" height="13" />
+        <instance id="5:45" name="Select APRIL O’NEIL" x="16" y="71" width="272" height="42" />
+        <instance id="5:50" name="Select BEBOP &amp; ROCKSTEADY" x="16" y="122" width="272" height="42" />
+        <instance id="5:55" name="Select CASEY JONES" x="16" y="173" width="272" height="42" />
+        <instance id="5:60" name="Select DONATELLO" x="16" y="224" width="272" height="42" />
+        <instance id="5:65" name="Select KRANG" x="16" y="275" width="272" height="42" />
+        <instance id="5:70" name="Select LEONARDO" x="16" y="326" width="272" height="42" />
+        <instance id="5:75" name="Select MICHELANGELO" x="16" y="377" width="272" height="42" />
+        <instance id="5:80" name="Select RAPHAEL" x="16" y="428" width="272" height="42" />
+        <instance id="5:85" name="Select SHREDDER" x="16" y="479" width="272" height="42" />
+        <instance id="5:90" name="Select SPLINTER" x="16" y="530" width="272" height="42" />
+        <frame id="5:95" name="Historical Baseline 005 button" x="16" y="581" width="272" height="56">
+          <text id="5:96" name="HISTORICAL BASELINE 005" x="12" y="12" width="175" height="16" />
+          <text id="5:97" name="Existing manifest • not l" x="12" y="32" width="161" height="12" />
+        </frame>
+      </frame>
+      <frame id="5:98" name="Deck Inspector Content" x="322" y="0" width="1008" height="760">
+        <frame id="5:99" name="Selected Deck Overview" x="0" y="0" width="1008" height="273">
+          <frame id="5:100" name="Character Artwork - Approved Source Slot" x="0" y="0" width="204" height="273">
+            <text id="5:101" name="LEONARDO" x="14" y="14" width="130" height="28" />
+            <text id="5:102" name="PORTRAIT ART" x="14" y="60" width="97" height="16" />
+            <text id="5:103" name="Source: Field Guide 0.3" x="14" y="94" width="110" height="12" />
+            <text id="5:104" name="Art reference / editable " x="14" y="124" width="130" height="12" />
+            <ellipse id="5:144" name="LEONARDO — Field Guide established art / reused" x="14" y="154" width="105" height="105" />
+          </frame>
+          <frame id="5:105" name="Deck Identity" x="218" y="0" width="735" height="215">
+            <text id="5:106" name="SELECTED DECK  /  01 OF 1" x="18" y="18" width="151" height="13" />
+            <text id="5:107" name="LEONARDO" x="18" y="46" width="180" height="39" />
+            <text id="5:108" name="WHITE   •   TEAMWORK / CO" x="18" y="100" width="308" height="17" />
+            <text id="5:109" name="Preserved Prototype 0.1  " x="18" y="132" width="355" height="16" />
+            <instance id="5:110" name="DECKDAEMON / Status / warning" x="18" y="163" width="232" height="34" />
+          </frame>
+        </frame>
+        <frame id="5:112" name="Evidence Metadata" x="0" y="289" width="1008" height="156">
+          <text id="5:113" name="SOURCE &amp; PROVENANCE" x="20" y="20" width="222" height="22" />
+          <text id="5:114" name="Relative file  decks/leon" x="20" y="50" width="296" height="16" />
+          <text id="5:115" name="Snapshot root  Explicitly" x="20" y="74" width="416" height="16" />
+          <text id="5:116" name="Observed SHA-256  Display" x="20" y="98" width="526" height="15" />
+          <text id="5:117" name="Verification  No independ" x="20" y="121" width="423" height="15" />
+        </frame>
+        <frame id="5:118" name="Evidence Read-Only Viewer" x="0" y="461" width="1008" height="299">
+          <frame id="5:119" name="Viewer Title Bar" x="20" y="20" width="968" height="21">
+            <text id="5:120" name="EVIDENCE   /   READ ONLY" x="0" y="0" width="214" height="21" />
+            <text id="5:121" name="INERT TEXT ONLY" x="774" y="0" width="106" height="15" />
+          </frame>
+          <frame id="5:122" name="Evidence Text Preview" x="20" y="55" width="968" height="197">
+            <text id="5:123" name="DESIGN PREVIEW  —  NO LOC" x="20" y="20" width="380" height="18" />
+            <text id="5:124" name="When launched with an exp" x="20" y="49" width="450" height="17" />
+            <text id="5:125" name="selected Prototype 0.1 so" x="20" y="77" width="401" height="17" />
+            <text id="5:126" name="There is no editing, game" x="20" y="105" width="462" height="16" />
+            <text id="5:127" name="Missing, malformed or dis" x="20" y="132" width="308" height="16" />
+            <text id="5:128" name="REJECTED — EVIDENCE NOT V" x="20" y="159" width="284" height="18" />
+          </frame>
+          <text id="5:129" name="Example source path and l" x="20" y="266" width="435" height="13" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="5:130" name="Status Bar" x="32" y="915" width="1376" height="40">
+      <text id="5:131" name="INSPECTION ONLY — NO GAME" x="12" y="12" width="234" height="16" />
+      <text id="5:132" name="SOURCE CLASS: HISTORICAL " x="371" y="12" width="270" height="15" />
+      <text id="5:133" name="DESIGN v0.1  •  1440 × 90" x="766" y="12" width="215" height="15" />
+    </frame>
+  </frame>
+  <frame id="5:134" name="DECKDAEMON / Reusable components v0.1" x="2720" y="20" width="310" height="192">
+    <text id="5:135" name="LOCAL COMPONENTS" x="16" y="16" width="186" height="21" />
+    <text id="5:136" name="Selector row • Status lab" x="16" y="53" width="152" height="15" />
+    <instance id="5:137" name="DECKDAEMON / Deck Selector / base" x="16" y="84" width="272" height="42" />
+    <instance id="5:142" name="DECKDAEMON / Status / warning" x="16" y="142" width="232" height="34" />
+  </frame>
+  <frame id="6:48" name="DECKDAEMON — Visual Concept v0.1 / Compact Desktop" x="1240" y="1240" width="1100" height="739">
+    <frame id="6:49" name="Compact / Masthead" x="24" y="24" width="1052" height="50">
+      <text id="6:50" name="DECKDAEMON  /  HISTORICAL IN" x="0" y="0" width="527" height="30" />
+      <text id="6:51" name="COMPACT DESKTOP  •  GATE B R" x="0" y="35" width="358" height="15" />
+    </frame>
+    <frame id="6:52" name="Compact / Content" x="24" y="94" width="1052" height="586">
+      <frame id="6:53" name="Compact / Fixed allowlist navigator" x="0" y="0" width="302" height="586">
+        <text id="6:54" name="TEN HISTORICAL DECKS" x="14" y="14" width="204" height="21" />
+        <instance id="6:55" name="Compact / APRIL O’NEIL" x="14" y="42" width="272" height="42" />
+        <instance id="6:60" name="Compact / BEBOP &amp; ROCKSTEADY" x="14" y="91" width="272" height="42" />
+        <instance id="6:65" name="Compact / CASEY JONES" x="14" y="140" width="272" height="42" />
+        <instance id="6:70" name="Compact / DONATELLO" x="14" y="189" width="272" height="42" />
+        <instance id="6:75" name="Compact / KRANG" x="14" y="238" width="272" height="42" />
+        <instance id="6:80" name="Compact / LEONARDO" x="14" y="287" width="272" height="42" />
+        <instance id="6:85" name="Compact / MICHELANGELO" x="14" y="336" width="272" height="42" />
+        <instance id="6:90" name="Compact / RAPHAEL" x="14" y="385" width="272" height="42" />
+        <instance id="6:95" name="Compact / SHREDDER" x="14" y="434" width="272" height="42" />
+        <instance id="6:100" name="Compact / SPLINTER" x="14" y="483" width="272" height="42" />
+        <frame id="6:105" name="Compact / Baseline 005 button" x="14" y="532" width="272" height="40">
+          <text id="6:106" name="HISTORICAL BASELINE 005" x="12" y="12" width="175" height="16" />
+        </frame>
+      </frame>
+      <frame id="6:107" name="Compact / Main evidence pane" x="318" y="0" width="690" height="435">
+        <frame id="6:108" name="Compact / Header" x="0" y="0" width="646" height="133">
+          <text id="6:109" name="LEONARDO" x="14" y="14" width="146" height="31" />
+          <text id="6:110" name="Preserved Prototype 0.1 / Wh" x="14" y="57" width="272" height="16" />
+          <instance id="6:111" name="DECKDAEMON / Status / warning" x="14" y="85" width="232" height="34" />
+        </frame>
+        <frame id="6:113" name="Compact / Metadata" x="0" y="148" width="646" height="96">
+          <text id="6:114" name="SOURCE &amp; PROVENANCE" x="14" y="14" width="197" height="19" />
+          <text id="6:115" name="decks/leonardo/PROTOTYPE_0.1" x="14" y="42" width="218" height="16" />
+          <text id="6:116" name="Explicit snapshot root • No " x="14" y="67" width="317" height="15" />
+        </frame>
+        <frame id="6:117" name="Compact / Viewer" x="0" y="259" width="646" height="176">
+          <text id="6:118" name="EVIDENCE — READ ONLY" x="14" y="14" width="209" height="21" />
+          <text id="6:119" name="DESIGN PREVIEW: NO LOCAL SNA" x="14" y="51" width="342" height="17" />
+          <text id="6:120" name="Original source text is show" x="14" y="84" width="299" height="16" />
+          <text id="6:121" name="Invalid sources → REJECTED —" x="14" y="116" width="332" height="15" />
+          <text id="6:122" name="Scrollable, inert text. No g" x="14" y="147" width="305" height="15" />
+        </frame>
+      </frame>
+    </frame>
+    <text id="6:123" name="DESIGN INTENT  •  1100px com" x="24" y="700" width="378" height="15" />
+  </frame>
+  <frame id="6:124" name="DECKDAEMON v0.1 — HQ handoff specification" x="2860" y="1240" width="585" height="742">
+    <text id="6:125" name="VISUAL CONCEPT v0.1" x="30" y="30" width="156" height="17" />
+    <text id="6:126" name="DECISION REQUIRED  /  HQ REV" x="30" y="62" width="412" height="29" />
+    <text id="6:127" name="01  Source-of-truth behavior" x="30" y="106" width="252" height="22" />
+    <text id="6:128" name="Gate B: Tkinter read-only vi" x="30" y="143" width="384" height="17" />
+    <text id="6:129" name="Fixed 10 preserved Prototype" x="30" y="175" width="455" height="16" />
+    <text id="6:130" name="Missing or malformed evidenc" x="30" y="206" width="422" height="16" />
+    <text id="6:131" name="02  Visual system" x="30" y="237" width="157" height="22" />
+    <text id="6:132" name="Comic-inspired ooze green, i" x="30" y="274" width="454" height="16" />
+    <text id="6:133" name="Reusable deck selector / pro" x="30" y="305" width="459" height="16" />
+    <text id="6:134" name="Existing Field Guide Leonard" x="30" y="336" width="465" height="16" />
+    <text id="6:135" name="03  Responsive intent" x="30" y="367" width="191" height="22" />
+    <text id="6:136" name="Desktop wide: 1440px; compac" x="30" y="404" width="448" height="16" />
+    <text id="6:137" name="Minimum-window implementatio" x="30" y="435" width="504" height="16" />
+    <text id="6:138" name="04  Implementation constrain" x="30" y="466" width="277" height="22" />
+    <text id="6:139" name="No changes to engine, decks," x="30" y="503" width="402" height="16" />
+    <text id="6:140" name="No EXE/installer or Gate C a" x="30" y="534" width="400" height="16" />
+    <text id="6:141" name="05  Acceptance checklist" x="30" y="565" width="224" height="22" />
+    <text id="6:142" name="Readable at normal zoom; key" x="30" y="602" width="433" height="16" />
+    <text id="6:143" name="All ten fixed roster entries" x="30" y="633" width="416" height="16" />
+    <text id="6:144" name="Artwork licensed/approved fo" x="30" y="664" width="413" height="16" />
+    <text id="6:145" name="NEXT MOVE  →  HQ accepts/rev" x="30" y="695" width="535" height="17" />
+  </frame>
+  <frame id="8:89" name="DECKDAEMON — Visual Concept v0.3 / Desktop 1440" x="3900" y="0" width="1440" height="987">
+    <frame id="8:90" name="Top Bar" x="32" y="32" width="1376" height="83">
+      <frame id="8:91" name="Brand" x="14" y="6" width="650" height="59">
+        <text id="8:92" name="DECKDAEMON" x="0" y="0" width="240" height="40" />
+        <text id="8:93" name="MUTANTS THE GATHERING   /" x="0" y="44" width="397" height="15" />
+      </frame>
+      <frame id="8:94" name="Header Right" x="764" y="14" width="590" height="36">
+        <text id="8:95" name="GATE B  •  READ-ONLY CONC" x="0" y="0" width="225" height="17" />
+        <text id="8:96" name="NO GAMEPLAY  /  NO DECK E" x="0" y="23" width="329" height="13" />
+      </frame>
+      <rounded-rectangle id="14:191" name="Rectangle" x="1" y="1" width="1374" height="1" />
+      <rounded-rectangle id="14:192" name="Rectangle" x="1" y="1" width="1" height="81" />
+    </frame>
+    <frame id="8:97" name="Application Content" x="32" y="135" width="1376" height="760">
+      <frame id="8:98" name="Fixed Deck Navigator" x="0" y="0" width="302" height="760">
+        <text id="8:99" name="THE ROSTER" x="19" y="19" width="126" height="24" />
+        <text id="8:100" name="Preserved Prototype 0.1 •" x="19" y="52" width="210" height="13" />
+        <instance id="8:101" name="Select APRIL O’NEIL" x="19" y="74" width="272" height="42" />
+        <instance id="8:102" name="Select BEBOP &amp; ROCKSTEADY" x="19" y="125" width="272" height="42" />
+        <instance id="8:103" name="Select CASEY JONES" x="19" y="176" width="272" height="42" />
+        <instance id="8:104" name="Select DONATELLO" x="19" y="227" width="272" height="42" />
+        <instance id="8:105" name="Select KRANG" x="19" y="278" width="272" height="42" />
+        <instance id="8:106" name="Select LEONARDO" x="19" y="329" width="272" height="42" />
+        <instance id="8:107" name="Select MICHELANGELO" x="19" y="380" width="272" height="42" />
+        <instance id="8:108" name="Select RAPHAEL" x="19" y="431" width="272" height="42" />
+        <instance id="8:109" name="Select SHREDDER" x="19" y="482" width="272" height="42" />
+        <instance id="8:110" name="Select SPLINTER" x="19" y="533" width="272" height="42" />
+        <frame id="8:111" name="Historical Baseline 005 button" x="19" y="584" width="272" height="60">
+          <text id="8:112" name="HISTORICAL BASELINE 005" x="14" y="14" width="175" height="16" />
+          <text id="8:113" name="Existing manifest • not l" x="14" y="34" width="161" height="12" />
+        </frame>
+        <instance id="10:173" name="v0.2 portrait / APRIL O’NEIL" x="249" y="78" width="34" height="34" />
+        <instance id="10:179" name="v0.2 portrait / BEBOP &amp; ROCKSTEADY" x="249" y="129" width="34" height="34" />
+        <instance id="10:185" name="v0.2 portrait / CASEY JONES" x="249" y="180" width="34" height="34" />
+        <instance id="10:191" name="v0.2 portrait / DONATELLO" x="249" y="231" width="34" height="34" />
+        <instance id="10:197" name="v0.2 portrait / KRANG" x="249" y="282" width="34" height="34" />
+        <instance id="10:203" name="v0.2 portrait / LEONARDO" x="249" y="333" width="34" height="34" />
+        <instance id="10:209" name="v0.2 portrait / MICHELANGELO" x="249" y="384" width="34" height="34" />
+        <instance id="10:215" name="v0.2 portrait / RAPHAEL" x="249" y="435" width="34" height="34" />
+        <instance id="10:221" name="v0.2 portrait / SHREDDER" x="249" y="486" width="34" height="34" />
+        <instance id="10:227" name="v0.2 portrait / SPLINTER" x="249" y="537" width="34" height="34" />
+        <frame id="13:191" name="THE ROSTER / angled panel header" x="0" y="0" width="302" height="32">
+          <vector id="13:192" name="Vector" x="0" y="0" width="302" height="32" />
+          <text id="13:193" name="THE ROSTER" x="12" y="5" width="101" height="24" />
+        </frame>
+        <frame id="14:205" name="Local archive state" x="16" y="677" width="270" height="66">
+          <text id="14:206" name="LOCAL ARCHIVE / NOT LOADED" x="12" y="8" width="186" height="17" />
+          <text id="14:207" name="Explicit snapshot root required" x="12" y="34" width="159" height="16" />
+        </frame>
+      </frame>
+      <frame id="8:114" name="Deck Inspector Content" x="322" y="0" width="1054" height="760">
+        <frame id="8:115" name="Selected Deck Overview" x="0" y="0" width="1054" height="258">
+          <frame id="8:116" name="Character Artwork - Approved Source Slot" x="0" y="0" width="270" height="258">
+            <frame id="13:197" name="Halftone / identity only" x="0" y="0" width="270" height="258">
+              <ellipse id="13:198" name="Ellipse" x="0" y="0" width="3" height="3" />
+              <ellipse id="13:199" name="Ellipse" x="12" y="0" width="3" height="3" />
+              <ellipse id="13:200" name="Ellipse" x="24" y="0" width="3" height="3" />
+              <ellipse id="13:201" name="Ellipse" x="36" y="0" width="3" height="3" />
+              <ellipse id="13:202" name="Ellipse" x="48" y="0" width="3" height="3" />
+              <ellipse id="13:203" name="Ellipse" x="60" y="0" width="3" height="3" />
+              <ellipse id="13:204" name="Ellipse" x="72" y="0" width="3" height="3" />
+              <ellipse id="13:205" name="Ellipse" x="84" y="0" width="3" height="3" />
+              <ellipse id="13:206" name="Ellipse" x="96" y="0" width="3" height="3" />
+              <ellipse id="13:207" name="Ellipse" x="108" y="0" width="3" height="3" />
+              <ellipse id="13:208" name="Ellipse" x="120" y="0" width="3" height="3" />
+              <ellipse id="13:209" name="Ellipse" x="132" y="0" width="3" height="3" />
+              <ellipse id="13:210" name="Ellipse" x="144" y="0" width="3" height="3" />
+              <ellipse id="13:211" name="Ellipse" x="156" y="0" width="3" height="3" />
+              <ellipse id="13:212" name="Ellipse" x="168" y="0" width="3" height="3" />
+              <ellipse id="13:213" name="Ellipse" x="180" y="0" width="3" height="3" />
+              <ellipse id="13:214" name="Ellipse" x="192" y="0" width="3" height="3" />
+              <ellipse id="13:215" name="Ellipse" x="204" y="0" width="3" height="3" />
+              <ellipse id="13:216" name="Ellipse" x="216" y="0" width="3" height="3" />
+              <ellipse id="13:217" name="Ellipse" x="228" y="0" width="3" height="3" />
+              <ellipse id="13:218" name="Ellipse" x="240" y="0" width="3" height="3" />
+              <ellipse id="13:219" name="Ellipse" x="252" y="0" width="3" height="3" />
+              <ellipse id="13:220" name="Ellipse" x="264" y="0" width="3" height="3" />
+              <ellipse id="13:221" name="Ellipse" x="6" y="12" width="3" height="3" />
+              <ellipse id="13:222" name="Ellipse" x="18" y="12" width="3" height="3" />
+              <ellipse id="13:223" name="Ellipse" x="30" y="12" width="3" height="3" />
+              <ellipse id="13:224" name="Ellipse" x="42" y="12" width="3" height="3" />
+              <ellipse id="13:225" name="Ellipse" x="54" y="12" width="3" height="3" />
+              <ellipse id="13:226" name="Ellipse" x="66" y="12" width="3" height="3" />
+              <ellipse id="13:227" name="Ellipse" x="78" y="12" width="3" height="3" />
+              <ellipse id="13:228" name="Ellipse" x="90" y="12" width="3" height="3" />
+              <ellipse id="13:229" name="Ellipse" x="102" y="12" width="3" height="3" />
+              <ellipse id="13:230" name="Ellipse" x="114" y="12" width="3" height="3" />
+              <ellipse id="13:231" name="Ellipse" x="126" y="12" width="3" height="3" />
+              <ellipse id="13:232" name="Ellipse" x="138" y="12" width="3" height="3" />
+              <ellipse id="13:233" name="Ellipse" x="150" y="12" width="3" height="3" />
+              <ellipse id="13:234" name="Ellipse" x="162" y="12" width="3" height="3" />
+              <ellipse id="13:235" name="Ellipse" x="174" y="12" width="3" height="3" />
+              <ellipse id="13:236" name="Ellipse" x="186" y="12" width="3" height="3" />
+              <ellipse id="13:237" name="Ellipse" x="198" y="12" width="3" height="3" />
+              <ellipse id="13:238" name="Ellipse" x="210" y="12" width="3" height="3" />
+              <ellipse id="13:239" name="Ellipse" x="222" y="12" width="3" height="3" />
+              <ellipse id="13:240" name="Ellipse" x="234" y="12" width="3" height="3" />
+              <ellipse id="13:241" name="Ellipse" x="246" y="12" width="3" height="3" />
+              <ellipse id="13:242" name="Ellipse" x="258" y="12" width="3" height="3" />
+              <ellipse id="13:243" name="Ellipse" x="270" y="12" width="3" height="3" />
+              <ellipse id="13:244" name="Ellipse" x="0" y="24" width="3" height="3" />
+              <ellipse id="13:245" name="Ellipse" x="12" y="24" width="3" height="3" />
+              <ellipse id="13:246" name="Ellipse" x="24" y="24" width="3" height="3" />
+              <ellipse id="13:247" name="Ellipse" x="36" y="24" width="3" height="3" />
+              <ellipse id="13:248" name="Ellipse" x="48" y="24" width="3" height="3" />
+              <ellipse id="13:249" name="Ellipse" x="60" y="24" width="3" height="3" />
+              <ellipse id="13:250" name="Ellipse" x="72" y="24" width="3" height="3" />
+              <ellipse id="13:251" name="Ellipse" x="84" y="24" width="3" height="3" />
+              <ellipse id="13:252" name="Ellipse" x="96" y="24" width="3" height="3" />
+              <ellipse id="13:253" name="Ellipse" x="108" y="24" width="3" height="3" />
+              <ellipse id="13:254" name="Ellipse" x="120" y="24" width="3" height="3" />
+              <ellipse id="13:255" name="Ellipse" x="132" y="24" width="3" height="3" />
+              <ellipse id="13:256" name="Ellipse" x="144" y="24" width="3" height="3" />
+              <ellipse id="13:257" name="Ellipse" x="156" y="24" width="3" height="3" />
+              <ellipse id="13:258" name="Ellipse" x="168" y="24" width="3" height="3" />
+              <ellipse id="13:259" name="Ellipse" x="180" y="24" width="3" height="3" />
+              <ellipse id="13:260" name="Ellipse" x="192" y="24" width="3" height="3" />
+              <ellipse id="13:261" name="Ellipse" x="204" y="24" width="3" height="3" />
+              <ellipse id="13:262" name="Ellipse" x="216" y="24" width="3" height="3" />
+              <ellipse id="13:263" name="Ellipse" x="228" y="24" width="3" height="3" />
+              <ellipse id="13:264" name="Ellipse" x="240" y="24" width="3" height="3" />
+              <ellipse id="13:265" name="Ellipse" x="252" y="24" width="3" height="3" />
+              <ellipse id="13:266" name="Ellipse" x="264" y="24" width="3" height="3" />
+              <ellipse id="13:267" name="Ellipse" x="6" y="36" width="3" height="3" />
+              <ellipse id="13:268" name="Ellipse" x="18" y="36" width="3" height="3" />
+              <ellipse id="13:269" name="Ellipse" x="30" y="36" width="3" height="3" />
+              <ellipse id="13:270" name="Ellipse" x="42" y="36" width="3" height="3" />
+              <ellipse id="13:271" name="Ellipse" x="54" y="36" width="3" height="3" />
+              <ellipse id="13:272" name="Ellipse" x="66" y="36" width="3" height="3" />
+              <ellipse id="13:273" name="Ellipse" x="78" y="36" width="3" height="3" />
+              <ellipse id="13:274" name="Ellipse" x="90" y="36" width="3" height="3" />
+              <ellipse id="13:275" name="Ellipse" x="102" y="36" width="3" height="3" />
+              <ellipse id="13:276" name="Ellipse" x="114" y="36" width="3" height="3" />
+              <ellipse id="13:277" name="Ellipse" x="126" y="36" width="3" height="3" />
+              <ellipse id="13:278" name="Ellipse" x="138" y="36" width="3" height="3" />
+              <ellipse id="13:279" name="Ellipse" x="150" y="36" width="3" height="3" />
+              <ellipse id="13:280" name="Ellipse" x="162" y="36" width="3" height="3" />
+              <ellipse id="13:281" name="Ellipse" x="174" y="36" width="3" height="3" />
+              <ellipse id="13:282" name="Ellipse" x="186" y="36" width="3" height="3" />
+              <ellipse id="13:283" name="Ellipse" x="198" y="36" width="3" height="3" />
+              <ellipse id="13:284" name="Ellipse" x="210" y="36" width="3" height="3" />
+              <ellipse id="13:285" name="Ellipse" x="222" y="36" width="3" height="3" />
+              <ellipse id="13:286" name="Ellipse" x="234" y="36" width="3" height="3" />
+              <ellipse id="13:287" name="Ellipse" x="246" y="36" width="3" height="3" />
+              <ellipse id="13:288" name="Ellipse" x="258" y="36" width="3" height="3" />
+              <ellipse id="13:289" name="Ellipse" x="270" y="36" width="3" height="3" />
+              <ellipse id="13:290" name="Ellipse" x="0" y="48" width="3" height="3" />
+              <ellipse id="13:291" name="Ellipse" x="12" y="48" width="3" height="3" />
+              <ellipse id="13:292" name="Ellipse" x="24" y="48" width="3" height="3" />
+              <ellipse id="13:293" name="Ellipse" x="36" y="48" width="3" height="3" />
+              <ellipse id="13:294" name="Ellipse" x="48" y="48" width="3" height="3" />
+              <ellipse id="13:295" name="Ellipse" x="60" y="48" width="3" height="3" />
+              <ellipse id="13:296" name="Ellipse" x="72" y="48" width="3" height="3" />
+              <ellipse id="13:297" name="Ellipse" x="84" y="48" width="3" height="3" />
+              <ellipse id="13:298" name="Ellipse" x="96" y="48" width="3" height="3" />
+              <ellipse id="13:299" name="Ellipse" x="108" y="48" width="3" height="3" />
+              <ellipse id="13:300" name="Ellipse" x="120" y="48" width="3" height="3" />
+              <ellipse id="13:301" name="Ellipse" x="132" y="48" width="3" height="3" />
+              <ellipse id="13:302" name="Ellipse" x="144" y="48" width="3" height="3" />
+              <ellipse id="13:303" name="Ellipse" x="156" y="48" width="3" height="3" />
+              <ellipse id="13:304" name="Ellipse" x="168" y="48" width="3" height="3" />
+              <ellipse id="13:305" name="Ellipse" x="180" y="48" width="3" height="3" />
+              <ellipse id="13:306" name="Ellipse" x="192" y="48" width="3" height="3" />
+              <ellipse id="13:307" name="Ellipse" x="204" y="48" width="3" height="3" />
+              <ellipse id="13:308" name="Ellipse" x="216" y="48" width="3" height="3" />
+              <ellipse id="13:309" name="Ellipse" x="228" y="48" width="3" height="3" />
+              <ellipse id="13:310" name="Ellipse" x="240" y="48" width="3" height="3" />
+              <ellipse id="13:311" name="Ellipse" x="252" y="48" width="3" height="3" />
+              <ellipse id="13:312" name="Ellipse" x="264" y="48" width="3" height="3" />
+              <ellipse id="13:313" name="Ellipse" x="6" y="60" width="3" height="3" />
+              <ellipse id="13:314" name="Ellipse" x="18" y="60" width="3" height="3" />
+              <ellipse id="13:315" name="Ellipse" x="30" y="60" width="3" height="3" />
+              <ellipse id="13:316" name="Ellipse" x="42" y="60" width="3" height="3" />
+              <ellipse id="13:317" name="Ellipse" x="54" y="60" width="3" height="3" />
+              <ellipse id="13:318" name="Ellipse" x="66" y="60" width="3" height="3" />
+              <ellipse id="13:319" name="Ellipse" x="78" y="60" width="3" height="3" />
+              <ellipse id="13:320" name="Ellipse" x="90" y="60" width="3" height="3" />
+              <ellipse id="13:321" name="Ellipse" x="102" y="60" width="3" height="3" />
+              <ellipse id="13:322" name="Ellipse" x="114" y="60" width="3" height="3" />
+              <ellipse id="13:323" name="Ellipse" x="126" y="60" width="3" height="3" />
+              <ellipse id="13:324" name="Ellipse" x="138" y="60" width="3" height="3" />
+              <ellipse id="13:325" name="Ellipse" x="150" y="60" width="3" height="3" />
+              <ellipse id="13:326" name="Ellipse" x="162" y="60" width="3" height="3" />
+              <ellipse id="13:327" name="Ellipse" x="174" y="60" width="3" height="3" />
+              <ellipse id="13:328" name="Ellipse" x="186" y="60" width="3" height="3" />
+              <ellipse id="13:329" name="Ellipse" x="198" y="60" width="3" height="3" />
+              <ellipse id="13:330" name="Ellipse" x="210" y="60" width="3" height="3" />
+              <ellipse id="13:331" name="Ellipse" x="222" y="60" width="3" height="3" />
+              <ellipse id="13:332" name="Ellipse" x="234" y="60" width="3" height="3" />
+              <ellipse id="13:333" name="Ellipse" x="246" y="60" width="3" height="3" />
+              <ellipse id="13:334" name="Ellipse" x="258" y="60" width="3" height="3" />
+              <ellipse id="13:335" name="Ellipse" x="270" y="60" width="3" height="3" />
+              <ellipse id="13:336" name="Ellipse" x="0" y="72" width="3" height="3" />
+              <ellipse id="13:337" name="Ellipse" x="12" y="72" width="3" height="3" />
+              <ellipse id="13:338" name="Ellipse" x="24" y="72" width="3" height="3" />
+              <ellipse id="13:339" name="Ellipse" x="36" y="72" width="3" height="3" />
+              <ellipse id="13:340" name="Ellipse" x="48" y="72" width="3" height="3" />
+              <ellipse id="13:341" name="Ellipse" x="60" y="72" width="3" height="3" />
+              <ellipse id="13:342" name="Ellipse" x="72" y="72" width="3" height="3" />
+              <ellipse id="13:343" name="Ellipse" x="84" y="72" width="3" height="3" />
+              <ellipse id="13:344" name="Ellipse" x="96" y="72" width="3" height="3" />
+              <ellipse id="13:345" name="Ellipse" x="108" y="72" width="3" height="3" />
+              <ellipse id="13:346" name="Ellipse" x="120" y="72" width="3" height="3" />
+              <ellipse id="13:347" name="Ellipse" x="132" y="72" width="3" height="3" />
+              <ellipse id="13:348" name="Ellipse" x="144" y="72" width="3" height="3" />
+              <ellipse id="13:349" name="Ellipse" x="156" y="72" width="3" height="3" />
+              <ellipse id="13:350" name="Ellipse" x="168" y="72" width="3" height="3" />
+              <ellipse id="13:351" name="Ellipse" x="180" y="72" width="3" height="3" />
+              <ellipse id="13:352" name="Ellipse" x="192" y="72" width="3" height="3" />
+              <ellipse id="13:353" name="Ellipse" x="204" y="72" width="3" height="3" />
+              <ellipse id="13:354" name="Ellipse" x="216" y="72" width="3" height="3" />
+              <ellipse id="13:355" name="Ellipse" x="228" y="72" width="3" height="3" />
+              <ellipse id="13:356" name="Ellipse" x="240" y="72" width="3" height="3" />
+              <ellipse id="13:357" name="Ellipse" x="252" y="72" width="3" height="3" />
+              <ellipse id="13:358" name="Ellipse" x="264" y="72" width="3" height="3" />
+              <ellipse id="13:359" name="Ellipse" x="6" y="84" width="3" height="3" />
+              <ellipse id="13:360" name="Ellipse" x="18" y="84" width="3" height="3" />
+              <ellipse id="13:361" name="Ellipse" x="30" y="84" width="3" height="3" />
+              <ellipse id="13:362" name="Ellipse" x="42" y="84" width="3" height="3" />
+              <ellipse id="13:363" name="Ellipse" x="54" y="84" width="3" height="3" />
+              <ellipse id="13:364" name="Ellipse" x="66" y="84" width="3" height="3" />
+              <ellipse id="13:365" name="Ellipse" x="78" y="84" width="3" height="3" />
+              <ellipse id="13:366" name="Ellipse" x="90" y="84" width="3" height="3" />
+              <ellipse id="13:367" name="Ellipse" x="102" y="84" width="3" height="3" />
+              <ellipse id="13:368" name="Ellipse" x="114" y="84" width="3" height="3" />
+              <ellipse id="13:369" name="Ellipse" x="126" y="84" width="3" height="3" />
+              <ellipse id="13:370" name="Ellipse" x="138" y="84" width="3" height="3" />
+              <ellipse id="13:371" name="Ellipse" x="150" y="84" width="3" height="3" />
+              <ellipse id="13:372" name="Ellipse" x="162" y="84" width="3" height="3" />
+              <ellipse id="13:373" name="Ellipse" x="174" y="84" width="3" height="3" />
+              <ellipse id="13:374" name="Ellipse" x="186" y="84" width="3" height="3" />
+              <ellipse id="13:375" name="Ellipse" x="198" y="84" width="3" height="3" />
+              <ellipse id="13:376" name="Ellipse" x="210" y="84" width="3" height="3" />
+              <ellipse id="13:377" name="Ellipse" x="222" y="84" width="3" height="3" />
+              <ellipse id="13:378" name="Ellipse" x="234" y="84" width="3" height="3" />
+              <ellipse id="13:379" name="Ellipse" x="246" y="84" width="3" height="3" />
+              <ellipse id="13:380" name="Ellipse" x="258" y="84" width="3" height="3" />
+              <ellipse id="13:381" name="Ellipse" x="270" y="84" width="3" height="3" />
+              <ellipse id="13:382" name="Ellipse" x="0" y="96" width="3" height="3" />
+              <ellipse id="13:383" name="Ellipse" x="12" y="96" width="3" height="3" />
+              <ellipse id="13:384" name="Ellipse" x="24" y="96" width="3" height="3" />
+              <ellipse id="13:385" name="Ellipse" x="36" y="96" width="3" height="3" />
+              <ellipse id="13:386" name="Ellipse" x="48" y="96" width="3" height="3" />
+              <ellipse id="13:387" name="Ellipse" x="60" y="96" width="3" height="3" />
+              <ellipse id="13:388" name="Ellipse" x="72" y="96" width="3" height="3" />
+              <ellipse id="13:389" name="Ellipse" x="84" y="96" width="3" height="3" />
+              <ellipse id="13:390" name="Ellipse" x="96" y="96" width="3" height="3" />
+              <ellipse id="13:391" name="Ellipse" x="108" y="96" width="3" height="3" />
+              <ellipse id="13:392" name="Ellipse" x="120" y="96" width="3" height="3" />
+              <ellipse id="13:393" name="Ellipse" x="132" y="96" width="3" height="3" />
+              <ellipse id="13:394" name="Ellipse" x="144" y="96" width="3" height="3" />
+              <ellipse id="13:395" name="Ellipse" x="156" y="96" width="3" height="3" />
+              <ellipse id="13:396" name="Ellipse" x="168" y="96" width="3" height="3" />
+              <ellipse id="13:397" name="Ellipse" x="180" y="96" width="3" height="3" />
+              <ellipse id="13:398" name="Ellipse" x="192" y="96" width="3" height="3" />
+              <ellipse id="13:399" name="Ellipse" x="204" y="96" width="3" height="3" />
+              <ellipse id="13:400" name="Ellipse" x="216" y="96" width="3" height="3" />
+              <ellipse id="13:401" name="Ellipse" x="228" y="96" width="3" height="3" />
+              <ellipse id="13:402" name="Ellipse" x="240" y="96" width="3" height="3" />
+              <ellipse id="13:403" name="Ellipse" x="252" y="96" width="3" height="3" />
+              <ellipse id="13:404" name="Ellipse" x="264" y="96" width="3" height="3" />
+              <ellipse id="13:405" name="Ellipse" x="6" y="108" width="3" height="3" />
+              <ellipse id="13:406" name="Ellipse" x="18" y="108" width="3" height="3" />
+              <ellipse id="13:407" name="Ellipse" x="30" y="108" width="3" height="3" />
+              <ellipse id="13:408" name="Ellipse" x="42" y="108" width="3" height="3" />
+              <ellipse id="13:409" name="Ellipse" x="54" y="108" width="3" height="3" />
+              <ellipse id="13:410" name="Ellipse" x="66" y="108" width="3" height="3" />
+              <ellipse id="13:411" name="Ellipse" x="78" y="108" width="3" height="3" />
+              <ellipse id="13:412" name="Ellipse" x="90" y="108" width="3" height="3" />
+              <ellipse id="13:413" name="Ellipse" x="102" y="108" width="3" height="3" />
+              <ellipse id="13:414" name="Ellipse" x="114" y="108" width="3" height="3" />
+              <ellipse id="13:415" name="Ellipse" x="126" y="108" width="3" height="3" />
+              <ellipse id="13:416" name="Ellipse" x="138" y="108" width="3" height="3" />
+              <ellipse id="13:417" name="Ellipse" x="150" y="108" width="3" height="3" />
+              <ellipse id="13:418" name="Ellipse" x="162" y="108" width="3" height="3" />
+              <ellipse id="13:419" name="Ellipse" x="174" y="108" width="3" height="3" />
+              <ellipse id="13:420" name="Ellipse" x="186" y="108" width="3" height="3" />
+              <ellipse id="13:421" name="Ellipse" x="198" y="108" width="3" height="3" />
+              <ellipse id="13:422" name="Ellipse" x="210" y="108" width="3" height="3" />
+              <ellipse id="13:423" name="Ellipse" x="222" y="108" width="3" height="3" />
+              <ellipse id="13:424" name="Ellipse" x="234" y="108" width="3" height="3" />
+              <ellipse id="13:425" name="Ellipse" x="246" y="108" width="3" height="3" />
+              <ellipse id="13:426" name="Ellipse" x="258" y="108" width="3" height="3" />
+              <ellipse id="13:427" name="Ellipse" x="270" y="108" width="3" height="3" />
+              <ellipse id="13:428" name="Ellipse" x="0" y="120" width="3" height="3" />
+              <ellipse id="13:429" name="Ellipse" x="12" y="120" width="3" height="3" />
+              <ellipse id="13:430" name="Ellipse" x="24" y="120" width="3" height="3" />
+              <ellipse id="13:431" name="Ellipse" x="36" y="120" width="3" height="3" />
+              <ellipse id="13:432" name="Ellipse" x="48" y="120" width="3" height="3" />
+              <ellipse id="13:433" name="Ellipse" x="60" y="120" width="3" height="3" />
+              <ellipse id="13:434" name="Ellipse" x="72" y="120" width="3" height="3" />
+              <ellipse id="13:435" name="Ellipse" x="84" y="120" width="3" height="3" />
+              <ellipse id="13:436" name="Ellipse" x="96" y="120" width="3" height="3" />
+              <ellipse id="13:437" name="Ellipse" x="108" y="120" width="3" height="3" />
+              <ellipse id="13:438" name="Ellipse" x="120" y="120" width="3" height="3" />
+              <ellipse id="13:439" name="Ellipse" x="132" y="120" width="3" height="3" />
+              <ellipse id="13:440" name="Ellipse" x="144" y="120" width="3" height="3" />
+              <ellipse id="13:441" name="Ellipse" x="156" y="120" width="3" height="3" />
+              <ellipse id="13:442" name="Ellipse" x="168" y="120" width="3" height="3" />
+              <ellipse id="13:443" name="Ellipse" x="180" y="120" width="3" height="3" />
+              <ellipse id="13:444" name="Ellipse" x="192" y="120" width="3" height="3" />
+              <ellipse id="13:445" name="Ellipse" x="204" y="120" width="3" height="3" />
+              <ellipse id="13:446" name="Ellipse" x="216" y="120" width="3" height="3" />
+              <ellipse id="13:447" name="Ellipse" x="228" y="120" width="3" height="3" />
+              <ellipse id="13:448" name="Ellipse" x="240" y="120" width="3" height="3" />
+              <ellipse id="13:449" name="Ellipse" x="252" y="120" width="3" height="3" />
+              <ellipse id="13:450" name="Ellipse" x="264" y="120" width="3" height="3" />
+              <ellipse id="13:451" name="Ellipse" x="6" y="132" width="3" height="3" />
+              <ellipse id="13:452" name="Ellipse" x="18" y="132" width="3" height="3" />
+              <ellipse id="13:453" name="Ellipse" x="30" y="132" width="3" height="3" />
+              <ellipse id="13:454" name="Ellipse" x="42" y="132" width="3" height="3" />
+              <ellipse id="13:455" name="Ellipse" x="54" y="132" width="3" height="3" />
+              <ellipse id="13:456" name="Ellipse" x="66" y="132" width="3" height="3" />
+              <ellipse id="13:457" name="Ellipse" x="78" y="132" width="3" height="3" />
+              <ellipse id="13:458" name="Ellipse" x="90" y="132" width="3" height="3" />
+              <ellipse id="13:459" name="Ellipse" x="102" y="132" width="3" height="3" />
+              <ellipse id="13:460" name="Ellipse" x="114" y="132" width="3" height="3" />
+              <ellipse id="13:461" name="Ellipse" x="126" y="132" width="3" height="3" />
+              <ellipse id="13:462" name="Ellipse" x="138" y="132" width="3" height="3" />
+              <ellipse id="13:463" name="Ellipse" x="150" y="132" width="3" height="3" />
+              <ellipse id="13:464" name="Ellipse" x="162" y="132" width="3" height="3" />
+              <ellipse id="13:465" name="Ellipse" x="174" y="132" width="3" height="3" />
+              <ellipse id="13:466" name="Ellipse" x="186" y="132" width="3" height="3" />
+              <ellipse id="13:467" name="Ellipse" x="198" y="132" width="3" height="3" />
+              <ellipse id="13:468" name="Ellipse" x="210" y="132" width="3" height="3" />
+              <ellipse id="13:469" name="Ellipse" x="222" y="132" width="3" height="3" />
+              <ellipse id="13:470" name="Ellipse" x="234" y="132" width="3" height="3" />
+              <ellipse id="13:471" name="Ellipse" x="246" y="132" width="3" height="3" />
+              <ellipse id="13:472" name="Ellipse" x="258" y="132" width="3" height="3" />
+              <ellipse id="13:473" name="Ellipse" x="270" y="132" width="3" height="3" />
+              <ellipse id="13:474" name="Ellipse" x="0" y="144" width="3" height="3" />
+              <ellipse id="13:475" name="Ellipse" x="12" y="144" width="3" height="3" />
+              <ellipse id="13:476" name="Ellipse" x="24" y="144" width="3" height="3" />
+              <ellipse id="13:477" name="Ellipse" x="36" y="144" width="3" height="3" />
+              <ellipse id="13:478" name="Ellipse" x="48" y="144" width="3" height="3" />
+              <ellipse id="13:479" name="Ellipse" x="60" y="144" width="3" height="3" />
+              <ellipse id="13:480" name="Ellipse" x="72" y="144" width="3" height="3" />
+              <ellipse id="13:481" name="Ellipse" x="84" y="144" width="3" height="3" />
+              <ellipse id="13:482" name="Ellipse" x="96" y="144" width="3" height="3" />
+              <ellipse id="13:483" name="Ellipse" x="108" y="144" width="3" height="3" />
+              <ellipse id="13:484" name="Ellipse" x="120" y="144" width="3" height="3" />
+              <ellipse id="13:485" name="Ellipse" x="132" y="144" width="3" height="3" />
+              <ellipse id="13:486" name="Ellipse" x="144" y="144" width="3" height="3" />
+              <ellipse id="13:487" name="Ellipse" x="156" y="144" width="3" height="3" />
+              <ellipse id="13:488" name="Ellipse" x="168" y="144" width="3" height="3" />
+              <ellipse id="13:489" name="Ellipse" x="180" y="144" width="3" height="3" />
+              <ellipse id="13:490" name="Ellipse" x="192" y="144" width="3" height="3" />
+              <ellipse id="13:491" name="Ellipse" x="204" y="144" width="3" height="3" />
+              <ellipse id="13:492" name="Ellipse" x="216" y="144" width="3" height="3" />
+              <ellipse id="13:493" name="Ellipse" x="228" y="144" width="3" height="3" />
+              <ellipse id="13:494" name="Ellipse" x="240" y="144" width="3" height="3" />
+              <ellipse id="13:495" name="Ellipse" x="252" y="144" width="3" height="3" />
+              <ellipse id="13:496" name="Ellipse" x="264" y="144" width="3" height="3" />
+              <ellipse id="13:497" name="Ellipse" x="6" y="156" width="3" height="3" />
+              <ellipse id="13:498" name="Ellipse" x="18" y="156" width="3" height="3" />
+              <ellipse id="13:499" name="Ellipse" x="30" y="156" width="3" height="3" />
+              <ellipse id="13:500" name="Ellipse" x="42" y="156" width="3" height="3" />
+              <ellipse id="13:501" name="Ellipse" x="54" y="156" width="3" height="3" />
+              <ellipse id="13:502" name="Ellipse" x="66" y="156" width="3" height="3" />
+              <ellipse id="13:503" name="Ellipse" x="78" y="156" width="3" height="3" />
+              <ellipse id="13:504" name="Ellipse" x="90" y="156" width="3" height="3" />
+              <ellipse id="13:505" name="Ellipse" x="102" y="156" width="3" height="3" />
+              <ellipse id="13:506" name="Ellipse" x="114" y="156" width="3" height="3" />
+              <ellipse id="13:507" name="Ellipse" x="126" y="156" width="3" height="3" />
+              <ellipse id="13:508" name="Ellipse" x="138" y="156" width="3" height="3" />
+              <ellipse id="13:509" name="Ellipse" x="150" y="156" width="3" height="3" />
+              <ellipse id="13:510" name="Ellipse" x="162" y="156" width="3" height="3" />
+              <ellipse id="13:511" name="Ellipse" x="174" y="156" width="3" height="3" />
+              <ellipse id="13:512" name="Ellipse" x="186" y="156" width="3" height="3" />
+              <ellipse id="13:513" name="Ellipse" x="198" y="156" width="3" height="3" />
+              <ellipse id="13:514" name="Ellipse" x="210" y="156" width="3" height="3" />
+              <ellipse id="13:515" name="Ellipse" x="222" y="156" width="3" height="3" />
+              <ellipse id="13:516" name="Ellipse" x="234" y="156" width="3" height="3" />
+              <ellipse id="13:517" name="Ellipse" x="246" y="156" width="3" height="3" />
+              <ellipse id="13:518" name="Ellipse" x="258" y="156" width="3" height="3" />
+              <ellipse id="13:519" name="Ellipse" x="270" y="156" width="3" height="3" />
+              <ellipse id="13:520" name="Ellipse" x="0" y="168" width="3" height="3" />
+              <ellipse id="13:521" name="Ellipse" x="12" y="168" width="3" height="3" />
+              <ellipse id="13:522" name="Ellipse" x="24" y="168" width="3" height="3" />
+              <ellipse id="13:523" name="Ellipse" x="36" y="168" width="3" height="3" />
+              <ellipse id="13:524" name="Ellipse" x="48" y="168" width="3" height="3" />
+              <ellipse id="13:525" name="Ellipse" x="60" y="168" width="3" height="3" />
+              <ellipse id="13:526" name="Ellipse" x="72" y="168" width="3" height="3" />
+              <ellipse id="13:527" name="Ellipse" x="84" y="168" width="3" height="3" />
+              <ellipse id="13:528" name="Ellipse" x="96" y="168" width="3" height="3" />
+              <ellipse id="13:529" name="Ellipse" x="108" y="168" width="3" height="3" />
+              <ellipse id="13:530" name="Ellipse" x="120" y="168" width="3" height="3" />
+              <ellipse id="13:531" name="Ellipse" x="132" y="168" width="3" height="3" />
+              <ellipse id="13:532" name="Ellipse" x="144" y="168" width="3" height="3" />
+              <ellipse id="13:533" name="Ellipse" x="156" y="168" width="3" height="3" />
+              <ellipse id="13:534" name="Ellipse" x="168" y="168" width="3" height="3" />
+              <ellipse id="13:535" name="Ellipse" x="180" y="168" width="3" height="3" />
+              <ellipse id="13:536" name="Ellipse" x="192" y="168" width="3" height="3" />
+              <ellipse id="13:537" name="Ellipse" x="204" y="168" width="3" height="3" />
+              <ellipse id="13:538" name="Ellipse" x="216" y="168" width="3" height="3" />
+              <ellipse id="13:539" name="Ellipse" x="228" y="168" width="3" height="3" />
+              <ellipse id="13:540" name="Ellipse" x="240" y="168" width="3" height="3" />
+              <ellipse id="13:541" name="Ellipse" x="252" y="168" width="3" height="3" />
+              <ellipse id="13:542" name="Ellipse" x="264" y="168" width="3" height="3" />
+              <ellipse id="13:543" name="Ellipse" x="6" y="180" width="3" height="3" />
+              <ellipse id="13:544" name="Ellipse" x="18" y="180" width="3" height="3" />
+              <ellipse id="13:545" name="Ellipse" x="30" y="180" width="3" height="3" />
+              <ellipse id="13:546" name="Ellipse" x="42" y="180" width="3" height="3" />
+              <ellipse id="13:547" name="Ellipse" x="54" y="180" width="3" height="3" />
+              <ellipse id="13:548" name="Ellipse" x="66" y="180" width="3" height="3" />
+              <ellipse id="13:549" name="Ellipse" x="78" y="180" width="3" height="3" />
+              <ellipse id="13:550" name="Ellipse" x="90" y="180" width="3" height="3" />
+              <ellipse id="13:551" name="Ellipse" x="102" y="180" width="3" height="3" />
+              <ellipse id="13:552" name="Ellipse" x="114" y="180" width="3" height="3" />
+              <ellipse id="13:553" name="Ellipse" x="126" y="180" width="3" height="3" />
+              <ellipse id="13:554" name="Ellipse" x="138" y="180" width="3" height="3" />
+              <ellipse id="13:555" name="Ellipse" x="150" y="180" width="3" height="3" />
+              <ellipse id="13:556" name="Ellipse" x="162" y="180" width="3" height="3" />
+              <ellipse id="13:557" name="Ellipse" x="174" y="180" width="3" height="3" />
+              <ellipse id="13:558" name="Ellipse" x="186" y="180" width="3" height="3" />
+              <ellipse id="13:559" name="Ellipse" x="198" y="180" width="3" height="3" />
+              <ellipse id="13:560" name="Ellipse" x="210" y="180" width="3" height="3" />
+              <ellipse id="13:561" name="Ellipse" x="222" y="180" width="3" height="3" />
+              <ellipse id="13:562" name="Ellipse" x="234" y="180" width="3" height="3" />
+              <ellipse id="13:563" name="Ellipse" x="246" y="180" width="3" height="3" />
+              <ellipse id="13:564" name="Ellipse" x="258" y="180" width="3" height="3" />
+              <ellipse id="13:565" name="Ellipse" x="270" y="180" width="3" height="3" />
+              <ellipse id="13:566" name="Ellipse" x="0" y="192" width="3" height="3" />
+              <ellipse id="13:567" name="Ellipse" x="12" y="192" width="3" height="3" />
+              <ellipse id="13:568" name="Ellipse" x="24" y="192" width="3" height="3" />
+              <ellipse id="13:569" name="Ellipse" x="36" y="192" width="3" height="3" />
+              <ellipse id="13:570" name="Ellipse" x="48" y="192" width="3" height="3" />
+              <ellipse id="13:571" name="Ellipse" x="60" y="192" width="3" height="3" />
+              <ellipse id="13:572" name="Ellipse" x="72" y="192" width="3" height="3" />
+              <ellipse id="13:573" name="Ellipse" x="84" y="192" width="3" height="3" />
+              <ellipse id="13:574" name="Ellipse" x="96" y="192" width="3" height="3" />
+              <ellipse id="13:575" name="Ellipse" x="108" y="192" width="3" height="3" />
+              <ellipse id="13:576" name="Ellipse" x="120" y="192" width="3" height="3" />
+              <ellipse id="13:577" name="Ellipse" x="132" y="192" width="3" height="3" />
+              <ellipse id="13:578" name="Ellipse" x="144" y="192" width="3" height="3" />
+              <ellipse id="13:579" name="Ellipse" x="156" y="192" width="3" height="3" />
+              <ellipse id="13:580" name="Ellipse" x="168" y="192" width="3" height="3" />
+              <ellipse id="13:581" name="Ellipse" x="180" y="192" width="3" height="3" />
+              <ellipse id="13:582" name="Ellipse" x="192" y="192" width="3" height="3" />
+              <ellipse id="13:583" name="Ellipse" x="204" y="192" width="3" height="3" />
+              <ellipse id="13:584" name="Ellipse" x="216" y="192" width="3" height="3" />
+              <ellipse id="13:585" name="Ellipse" x="228" y="192" width="3" height="3" />
+              <ellipse id="13:586" name="Ellipse" x="240" y="192" width="3" height="3" />
+              <ellipse id="13:587" name="Ellipse" x="252" y="192" width="3" height="3" />
+              <ellipse id="13:588" name="Ellipse" x="264" y="192" width="3" height="3" />
+              <ellipse id="13:589" name="Ellipse" x="6" y="204" width="3" height="3" />
+              <ellipse id="13:590" name="Ellipse" x="18" y="204" width="3" height="3" />
+              <ellipse id="13:591" name="Ellipse" x="30" y="204" width="3" height="3" />
+              <ellipse id="13:592" name="Ellipse" x="42" y="204" width="3" height="3" />
+              <ellipse id="13:593" name="Ellipse" x="54" y="204" width="3" height="3" />
+              <ellipse id="13:594" name="Ellipse" x="66" y="204" width="3" height="3" />
+              <ellipse id="13:595" name="Ellipse" x="78" y="204" width="3" height="3" />
+              <ellipse id="13:596" name="Ellipse" x="90" y="204" width="3" height="3" />
+              <ellipse id="13:597" name="Ellipse" x="102" y="204" width="3" height="3" />
+              <ellipse id="13:598" name="Ellipse" x="114" y="204" width="3" height="3" />
+              <ellipse id="13:599" name="Ellipse" x="126" y="204" width="3" height="3" />
+              <ellipse id="13:600" name="Ellipse" x="138" y="204" width="3" height="3" />
+              <ellipse id="13:601" name="Ellipse" x="150" y="204" width="3" height="3" />
+              <ellipse id="13:602" name="Ellipse" x="162" y="204" width="3" height="3" />
+              <ellipse id="13:603" name="Ellipse" x="174" y="204" width="3" height="3" />
+              <ellipse id="13:604" name="Ellipse" x="186" y="204" width="3" height="3" />
+              <ellipse id="13:605" name="Ellipse" x="198" y="204" width="3" height="3" />
+              <ellipse id="13:606" name="Ellipse" x="210" y="204" width="3" height="3" />
+              <ellipse id="13:607" name="Ellipse" x="222" y="204" width="3" height="3" />
+              <ellipse id="13:608" name="Ellipse" x="234" y="204" width="3" height="3" />
+              <ellipse id="13:609" name="Ellipse" x="246" y="204" width="3" height="3" />
+              <ellipse id="13:610" name="Ellipse" x="258" y="204" width="3" height="3" />
+              <ellipse id="13:611" name="Ellipse" x="270" y="204" width="3" height="3" />
+              <ellipse id="13:612" name="Ellipse" x="0" y="216" width="3" height="3" />
+              <ellipse id="13:613" name="Ellipse" x="12" y="216" width="3" height="3" />
+              <ellipse id="13:614" name="Ellipse" x="24" y="216" width="3" height="3" />
+              <ellipse id="13:615" name="Ellipse" x="36" y="216" width="3" height="3" />
+              <ellipse id="13:616" name="Ellipse" x="48" y="216" width="3" height="3" />
+              <ellipse id="13:617" name="Ellipse" x="60" y="216" width="3" height="3" />
+              <ellipse id="13:618" name="Ellipse" x="72" y="216" width="3" height="3" />
+              <ellipse id="13:619" name="Ellipse" x="84" y="216" width="3" height="3" />
+              <ellipse id="13:620" name="Ellipse" x="96" y="216" width="3" height="3" />
+              <ellipse id="13:621" name="Ellipse" x="108" y="216" width="3" height="3" />
+              <ellipse id="13:622" name="Ellipse" x="120" y="216" width="3" height="3" />
+              <ellipse id="13:623" name="Ellipse" x="132" y="216" width="3" height="3" />
+              <ellipse id="13:624" name="Ellipse" x="144" y="216" width="3" height="3" />
+              <ellipse id="13:625" name="Ellipse" x="156" y="216" width="3" height="3" />
+              <ellipse id="13:626" name="Ellipse" x="168" y="216" width="3" height="3" />
+              <ellipse id="13:627" name="Ellipse" x="180" y="216" width="3" height="3" />
+              <ellipse id="13:628" name="Ellipse" x="192" y="216" width="3" height="3" />
+              <ellipse id="13:629" name="Ellipse" x="204" y="216" width="3" height="3" />
+              <ellipse id="13:630" name="Ellipse" x="216" y="216" width="3" height="3" />
+              <ellipse id="13:631" name="Ellipse" x="228" y="216" width="3" height="3" />
+              <ellipse id="13:632" name="Ellipse" x="240" y="216" width="3" height="3" />
+              <ellipse id="13:633" name="Ellipse" x="252" y="216" width="3" height="3" />
+              <ellipse id="13:634" name="Ellipse" x="264" y="216" width="3" height="3" />
+              <ellipse id="13:635" name="Ellipse" x="6" y="228" width="3" height="3" />
+              <ellipse id="13:636" name="Ellipse" x="18" y="228" width="3" height="3" />
+              <ellipse id="13:637" name="Ellipse" x="30" y="228" width="3" height="3" />
+              <ellipse id="13:638" name="Ellipse" x="42" y="228" width="3" height="3" />
+              <ellipse id="13:639" name="Ellipse" x="54" y="228" width="3" height="3" />
+              <ellipse id="13:640" name="Ellipse" x="66" y="228" width="3" height="3" />
+              <ellipse id="13:641" name="Ellipse" x="78" y="228" width="3" height="3" />
+              <ellipse id="13:642" name="Ellipse" x="90" y="228" width="3" height="3" />
+              <ellipse id="13:643" name="Ellipse" x="102" y="228" width="3" height="3" />
+              <ellipse id="13:644" name="Ellipse" x="114" y="228" width="3" height="3" />
+              <ellipse id="13:645" name="Ellipse" x="126" y="228" width="3" height="3" />
+              <ellipse id="13:646" name="Ellipse" x="138" y="228" width="3" height="3" />
+              <ellipse id="13:647" name="Ellipse" x="150" y="228" width="3" height="3" />
+              <ellipse id="13:648" name="Ellipse" x="162" y="228" width="3" height="3" />
+              <ellipse id="13:649" name="Ellipse" x="174" y="228" width="3" height="3" />
+              <ellipse id="13:650" name="Ellipse" x="186" y="228" width="3" height="3" />
+              <ellipse id="13:651" name="Ellipse" x="198" y="228" width="3" height="3" />
+              <ellipse id="13:652" name="Ellipse" x="210" y="228" width="3" height="3" />
+              <ellipse id="13:653" name="Ellipse" x="222" y="228" width="3" height="3" />
+              <ellipse id="13:654" name="Ellipse" x="234" y="228" width="3" height="3" />
+              <ellipse id="13:655" name="Ellipse" x="246" y="228" width="3" height="3" />
+              <ellipse id="13:656" name="Ellipse" x="258" y="228" width="3" height="3" />
+              <ellipse id="13:657" name="Ellipse" x="270" y="228" width="3" height="3" />
+              <ellipse id="13:658" name="Ellipse" x="0" y="240" width="3" height="3" />
+              <ellipse id="13:659" name="Ellipse" x="12" y="240" width="3" height="3" />
+              <ellipse id="13:660" name="Ellipse" x="24" y="240" width="3" height="3" />
+              <ellipse id="13:661" name="Ellipse" x="36" y="240" width="3" height="3" />
+              <ellipse id="13:662" name="Ellipse" x="48" y="240" width="3" height="3" />
+              <ellipse id="13:663" name="Ellipse" x="60" y="240" width="3" height="3" />
+              <ellipse id="13:664" name="Ellipse" x="72" y="240" width="3" height="3" />
+              <ellipse id="13:665" name="Ellipse" x="84" y="240" width="3" height="3" />
+              <ellipse id="13:666" name="Ellipse" x="96" y="240" width="3" height="3" />
+              <ellipse id="13:667" name="Ellipse" x="108" y="240" width="3" height="3" />
+              <ellipse id="13:668" name="Ellipse" x="120" y="240" width="3" height="3" />
+              <ellipse id="13:669" name="Ellipse" x="132" y="240" width="3" height="3" />
+              <ellipse id="13:670" name="Ellipse" x="144" y="240" width="3" height="3" />
+              <ellipse id="13:671" name="Ellipse" x="156" y="240" width="3" height="3" />
+              <ellipse id="13:672" name="Ellipse" x="168" y="240" width="3" height="3" />
+              <ellipse id="13:673" name="Ellipse" x="180" y="240" width="3" height="3" />
+              <ellipse id="13:674" name="Ellipse" x="192" y="240" width="3" height="3" />
+              <ellipse id="13:675" name="Ellipse" x="204" y="240" width="3" height="3" />
+              <ellipse id="13:676" name="Ellipse" x="216" y="240" width="3" height="3" />
+              <ellipse id="13:677" name="Ellipse" x="228" y="240" width="3" height="3" />
+              <ellipse id="13:678" name="Ellipse" x="240" y="240" width="3" height="3" />
+              <ellipse id="13:679" name="Ellipse" x="252" y="240" width="3" height="3" />
+              <ellipse id="13:680" name="Ellipse" x="264" y="240" width="3" height="3" />
+              <ellipse id="13:681" name="Ellipse" x="6" y="252" width="3" height="3" />
+              <ellipse id="13:682" name="Ellipse" x="18" y="252" width="3" height="3" />
+              <ellipse id="13:683" name="Ellipse" x="30" y="252" width="3" height="3" />
+              <ellipse id="13:684" name="Ellipse" x="42" y="252" width="3" height="3" />
+              <ellipse id="13:685" name="Ellipse" x="54" y="252" width="3" height="3" />
+              <ellipse id="13:686" name="Ellipse" x="66" y="252" width="3" height="3" />
+              <ellipse id="13:687" name="Ellipse" x="78" y="252" width="3" height="3" />
+              <ellipse id="13:688" name="Ellipse" x="90" y="252" width="3" height="3" />
+              <ellipse id="13:689" name="Ellipse" x="102" y="252" width="3" height="3" />
+              <ellipse id="13:690" name="Ellipse" x="114" y="252" width="3" height="3" />
+              <ellipse id="13:691" name="Ellipse" x="126" y="252" width="3" height="3" />
+              <ellipse id="13:692" name="Ellipse" x="138" y="252" width="3" height="3" />
+              <ellipse id="13:693" name="Ellipse" x="150" y="252" width="3" height="3" />
+              <ellipse id="13:694" name="Ellipse" x="162" y="252" width="3" height="3" />
+              <ellipse id="13:695" name="Ellipse" x="174" y="252" width="3" height="3" />
+              <ellipse id="13:696" name="Ellipse" x="186" y="252" width="3" height="3" />
+              <ellipse id="13:697" name="Ellipse" x="198" y="252" width="3" height="3" />
+              <ellipse id="13:698" name="Ellipse" x="210" y="252" width="3" height="3" />
+              <ellipse id="13:699" name="Ellipse" x="222" y="252" width="3" height="3" />
+              <ellipse id="13:700" name="Ellipse" x="234" y="252" width="3" height="3" />
+              <ellipse id="13:701" name="Ellipse" x="246" y="252" width="3" height="3" />
+              <ellipse id="13:702" name="Ellipse" x="258" y="252" width="3" height="3" />
+              <ellipse id="13:703" name="Ellipse" x="270" y="252" width="3" height="3" />
+            </frame>
+            <ellipse id="8:121" name="LEONARDO — Field Guide established art / reused" x="42" y="27" width="190" height="190" />
+            <text id="8:117" name="LEONARDO" x="14" y="4" width="62" height="16" />
+            <text id="8:118" name="PORTRAIT ART" x="14" y="224" width="93" height="16" />
+            <text id="8:119" name="Source: Field Guide 0.3" x="137" y="226" width="123" height="14" />
+            <text id="8:120" name="Art reference / editable " x="12" y="243" width="250" height="12" />
+          </frame>
+          <frame id="8:122" name="Deck Identity" x="270" y="0" width="784" height="258">
+            <text id="8:123" name="SELECTED DECK  /  01 OF 1" x="18" y="18" width="151" height="13" hidden="true" />
+            <text id="8:124" name="LEONARDO" x="24" y="46" width="292" height="75" />
+            <text id="8:125" name="WHITE   •   TEAMWORK / CO" x="26" y="129" width="700" height="20" />
+            <text id="8:126" name="Preserved Prototype 0.1  " x="26" y="165" width="700" height="19" />
+            <instance id="8:127" name="DECKDAEMON / Status / warning" x="26" y="204" width="232" height="34" />
+            <frame id="13:704" name="CHARACTER DOSSIER / 01 OF 10 / angled panel header" x="0" y="0" width="390" height="32">
+              <vector id="13:705" name="Vector" x="0" y="0" width="390" height="32" />
+              <text id="13:706" name="CHARACTER DOSSIER / 01 OF 10" x="12" y="5" width="208" height="20" />
+            </frame>
+            <text id="13:707" name="HISTORICAL DECK / PROTOTYPE 0.1" x="428" y="216" width="330" height="15" />
+            <rounded-rectangle id="13:708" name="Rectangle" x="26" y="119" width="720" height="1" />
+          </frame>
+        </frame>
+        <frame id="8:128" name="Evidence Metadata" x="0" y="274" width="1054" height="142">
+          <text id="8:129" name="SOURCE &amp; PROVENANCE" x="20" y="20" width="222" height="22" hidden="true" />
+          <text id="8:130" name="Relative file  decks/leon" x="18" y="43" width="1000" height="21" />
+          <text id="8:131" name="Snapshot root  Explicitly" x="18" y="72" width="1000" height="20" />
+          <text id="8:132" name="Observed SHA-256  Display" x="18" y="100" width="620" height="18" />
+          <text id="8:133" name="Verification  No independ" x="666" y="95" width="368" height="36" />
+          <frame id="13:709" name="SOURCE &amp; PROVENANCE / angled panel header" x="0" y="0" width="290" height="32">
+            <vector id="13:710" name="Vector" x="0" y="0" width="290" height="32" />
+            <text id="13:711" name="SOURCE &amp; PROVENANCE" x="12" y="5" width="161" height="20" />
+          </frame>
+          <rounded-rectangle id="14:197" name="Rectangle" x="1" y="1" width="1052" height="1" />
+          <rounded-rectangle id="14:198" name="Rectangle" x="1" y="1" width="1" height="140" />
+        </frame>
+        <frame id="8:134" name="Evidence Read-Only Viewer" x="0" y="432" width="1054" height="328">
+          <frame id="8:135" name="Viewer Title Bar" x="0" y="0" width="1054" height="38">
+            <text id="8:136" name="EVIDENCE   /   READ ONLY" x="16" y="7" width="189" height="22" />
+            <text id="8:137" name="INERT TEXT ONLY" x="916" y="10" width="88" height="16" />
+          </frame>
+          <frame id="14:208" name="Active document tab" x="12" y="39" width="216" height="35" />
+          <frame id="8:138" name="Evidence Text Preview" x="12" y="80" width="1030" height="210">
+            <text id="8:139" name="DESIGN PREVIEW  —  NO LOC" x="60" y="14" width="940" height="21" />
+            <text id="8:140" name="When launched with an exp" x="60" y="52" width="940" height="23" />
+            <text id="8:141" name="selected Prototype 0.1 so" x="60" y="80" width="940" height="23" />
+            <text id="8:142" name="There is no editing, game" x="60" y="112" width="940" height="23" />
+            <text id="8:143" name="Missing, malformed or dis" x="60" y="144" width="940" height="23" />
+            <text id="8:144" name="REJECTED — EVIDENCE NOT V" x="60" y="174" width="940" height="23" />
+            <text id="13:715" name="01" x="14" y="14" width="15" height="20" />
+            <text id="13:716" name="02" x="14" y="52" width="16" height="20" />
+            <text id="13:717" name="03" x="14" y="80" width="17" height="20" />
+            <text id="13:718" name="04" x="14" y="112" width="17" height="20" />
+            <text id="13:719" name="05" x="14" y="144" width="17" height="20" />
+            <text id="13:720" name="06" x="14" y="174" width="17" height="20" />
+            <rounded-rectangle id="13:721" name="Rectangle" x="44" y="0" width="1" height="210" />
+          </frame>
+          <text id="8:145" name="Example source path and l" x="16" y="301" width="1000" height="16" />
+          <text id="13:713" name="UTF-8 / LOCAL SOURCE / READ ONLY" x="690" y="46" width="213" height="17" />
+          <rounded-rectangle id="13:714" name="Rectangle" x="12" y="74" width="1030" height="1" />
+          <text id="13:722" name="PREVIEW / NOT A VERIFIED SNAPSHOT" x="735" y="301" width="192" height="15" />
+          <rounded-rectangle id="14:201" name="Rectangle" x="1" y="1" width="1052" height="1" />
+          <rounded-rectangle id="14:202" name="Rectangle" x="1" y="1" width="1" height="326" />
+          <text id="13:712" name="PROTOTYPE_0.1.txt" x="26" y="46" width="114" height="18" />
+          <text id="14:209" name="NO SOURCE LOADED" x="772" y="9" width="113" height="16" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="8:146" name="Status Bar" x="32" y="915" width="1376" height="40">
+      <text id="8:147" name="INSPECTION ONLY — NO GAME" x="14" y="14" width="234" height="16" />
+      <text id="8:148" name="SOURCE CLASS: HISTORICAL " x="373" y="14" width="270" height="15" />
+      <text id="8:149" name="DESIGN v0.1  •  1440 × 90" x="768" y="14" width="162" height="15" />
+      <rounded-rectangle id="14:195" name="Rectangle" x="1" y="1" width="1374" height="1" />
+      <rounded-rectangle id="14:196" name="Rectangle" x="1" y="1" width="1" height="38" />
+    </frame>
+    <frame id="13:970" name="Mutagen signal / decorative" x="1282" y="43" width="112" height="30" />
+  </frame>
+  <frame id="8:150" name="DECKDAEMON — Visual Concept v0.3 / Compact Desktop" x="3900" y="1240" width="1100" height="749">
+    <frame id="8:151" name="Compact / Masthead" x="24" y="24" width="1052" height="50">
+      <text id="8:152" name="DECKDAEMON  /  HISTORICAL IN" x="12" y="4" width="463" height="33" />
+      <text id="8:153" name="COMPACT DESKTOP  •  GATE B R" x="12" y="32" width="298" height="15" />
+      <rounded-rectangle id="14:193" name="Rectangle" x="1" y="1" width="1050" height="1" />
+      <rounded-rectangle id="14:194" name="Rectangle" x="1" y="1" width="1" height="48" />
+    </frame>
+    <frame id="8:154" name="Compact / Content" x="24" y="94" width="1052" height="596">
+      <frame id="8:155" name="Compact / Fixed allowlist navigator" x="0" y="0" width="302" height="596">
+        <text id="8:156" name="TEN HISTORICAL DECKS" x="17" y="17" width="204" height="21" />
+        <instance id="8:157" name="Compact / APRIL O’NEIL" x="17" y="45" width="272" height="42" />
+        <instance id="8:158" name="Compact / BEBOP &amp; ROCKSTEADY" x="17" y="94" width="272" height="42" />
+        <instance id="8:159" name="Compact / CASEY JONES" x="17" y="143" width="272" height="42" />
+        <instance id="8:160" name="Compact / DONATELLO" x="17" y="192" width="272" height="42" />
+        <instance id="8:161" name="Compact / KRANG" x="17" y="241" width="272" height="42" />
+        <instance id="8:162" name="Compact / LEONARDO" x="17" y="290" width="272" height="42" />
+        <instance id="8:163" name="Compact / MICHELANGELO" x="17" y="339" width="272" height="42" />
+        <instance id="8:164" name="Compact / RAPHAEL" x="17" y="388" width="272" height="42" />
+        <instance id="8:165" name="Compact / SHREDDER" x="17" y="437" width="272" height="42" />
+        <instance id="8:166" name="Compact / SPLINTER" x="17" y="486" width="272" height="42" />
+        <frame id="8:167" name="Compact / Baseline 005 button" x="17" y="535" width="272" height="44">
+          <text id="8:168" name="HISTORICAL BASELINE 005" x="14" y="14" width="175" height="16" />
+        </frame>
+        <instance id="10:175" name="v0.2 compact portrait / APRIL O’NEIL" x="247" y="49" width="34" height="34" />
+        <instance id="10:181" name="v0.2 compact portrait / BEBOP &amp; ROCKSTEADY" x="247" y="98" width="34" height="34" />
+        <instance id="10:187" name="v0.2 compact portrait / CASEY JONES" x="247" y="147" width="34" height="34" />
+        <instance id="10:193" name="v0.2 compact portrait / DONATELLO" x="247" y="196" width="34" height="34" />
+        <instance id="10:199" name="v0.2 compact portrait / KRANG" x="247" y="245" width="34" height="34" />
+        <instance id="10:205" name="v0.2 compact portrait / LEONARDO" x="247" y="294" width="34" height="34" />
+        <instance id="10:211" name="v0.2 compact portrait / MICHELANGELO" x="247" y="343" width="34" height="34" />
+        <instance id="10:217" name="v0.2 compact portrait / RAPHAEL" x="247" y="392" width="34" height="34" />
+        <instance id="10:223" name="v0.2 compact portrait / SHREDDER" x="247" y="441" width="34" height="34" />
+        <instance id="10:229" name="v0.2 compact portrait / SPLINTER" x="247" y="490" width="34" height="34" />
+        <frame id="13:194" name="THE ROSTER / 10 / angled panel header" x="0" y="0" width="302" height="32">
+          <vector id="13:195" name="Vector" x="0" y="0" width="302" height="32" />
+          <text id="13:196" name="THE ROSTER / 10" x="12" y="5" width="134" height="24" />
+        </frame>
+      </frame>
+      <frame id="8:169" name="Compact / Main evidence pane" x="318" y="0" width="734" height="596">
+        <frame id="8:170" name="Compact / Header" x="0" y="0" width="734" height="174">
+          <text id="8:171" name="LEONARDO" x="194" y="39" width="203" height="52" />
+          <text id="8:172" name="Preserved Prototype 0.1 / Wh" x="196" y="97" width="272" height="19" />
+          <instance id="8:173" name="DECKDAEMON / Status / warning" x="196" y="128" width="232" height="32" />
+          <frame id="13:723" name="Leonardo / Field Guide portrait dossier" x="0" y="0" width="174" height="174">
+            <frame id="13:724" name="Halftone / identity only" x="0" y="0" width="174" height="174" />
+            <ellipse id="13:950" name="LEONARDO — Field Guide established art / reused" x="20" y="15" width="134" height="134" />
+            <text id="13:951" name="FIELD GUIDE / v0.3" x="19" y="151" width="83" height="14" />
+          </frame>
+          <frame id="13:952" name="CHARACTER DOSSIER / 01 OF 10 / angled panel header" x="174" y="0" width="360" height="32">
+            <vector id="13:953" name="Vector" x="0" y="0" width="360" height="32" />
+            <text id="13:954" name="CHARACTER DOSSIER / 01 OF 10" x="12" y="5" width="192" height="18" />
+          </frame>
+          <text id="13:955" name="WHITE / TEAMWORK" x="482" y="136" width="113" height="17" />
+        </frame>
+        <frame id="8:174" name="Compact / Metadata" x="0" y="186" width="734" height="96">
+          <text id="8:175" name="SOURCE &amp; PROVENANCE" x="14" y="14" width="197" height="19" hidden="true" />
+          <text id="8:176" name="decks/leonardo/PROTOTYPE_0.1" x="16" y="39" width="218" height="19" />
+          <text id="8:177" name="Explicit snapshot root • No " x="16" y="66" width="317" height="17" />
+          <frame id="13:956" name="SOURCE &amp; PROVENANCE / angled panel header" x="0" y="0" width="270" height="32">
+            <vector id="13:957" name="Vector" x="0" y="0" width="270" height="32" />
+            <text id="13:958" name="SOURCE &amp; PROVENANCE" x="12" y="5" width="148" height="18" />
+          </frame>
+          <rounded-rectangle id="14:199" name="Rectangle" x="1" y="1" width="732" height="1" />
+          <rounded-rectangle id="14:200" name="Rectangle" x="1" y="1" width="1" height="94" />
+        </frame>
+        <frame id="8:178" name="Compact / Viewer" x="0" y="294" width="734" height="302">
+          <frame id="13:959" name="Document toolbar" x="0" y="0" width="734" height="38" />
+          <frame id="14:211" name="Active document tab" x="12" y="39" width="216" height="35" />
+          <text id="8:179" name="EVIDENCE — READ ONLY" x="14" y="7" width="184" height="22" />
+          <text id="13:961" name="UTF-8 / INERT TEXT" x="566" y="46" width="99" height="15" />
+          <rounded-rectangle id="13:962" name="Rectangle" x="12" y="73" width="710" height="1" />
+          <frame id="13:963" name="Scrollable evidence document / no source loaded" x="12" y="80" width="710" height="188">
+            <text id="8:180" name="DESIGN PREVIEW: NO LOCAL SNA" x="54" y="12" width="635" height="21" />
+            <text id="13:964" name="01" x="12" y="12" width="14" height="20" />
+            <text id="8:181" name="Original source text is show" x="54" y="48" width="635" height="21" />
+            <text id="13:965" name="02" x="12" y="48" width="15" height="21" />
+            <text id="8:182" name="Invalid sources → REJECTED —" x="54" y="86" width="635" height="21" />
+            <text id="13:966" name="03" x="12" y="86" width="16" height="18" />
+            <text id="8:183" name="Scrollable, inert text. No g" x="54" y="124" width="635" height="21" />
+            <text id="13:967" name="04" x="12" y="124" width="16" height="18" />
+            <rounded-rectangle id="14:210" name="Rectangle" x="40" y="0" width="1" height="188" />
+          </frame>
+          <text id="13:968" name="DESIGN PREVIEW / NO VERIFIED SNAPSHOT" x="16" y="278" width="212" height="15" />
+          <text id="13:969" name="READ ONLY" x="644" y="278" width="57" height="15" />
+          <rounded-rectangle id="14:203" name="Rectangle" x="1" y="1" width="732" height="1" />
+          <rounded-rectangle id="14:204" name="Rectangle" x="1" y="1" width="1" height="290" />
+          <text id="13:960" name="PROTOTYPE_0.1.txt" x="26" y="46" width="114" height="18" />
+          <text id="14:212" name="NO SOURCE LOADED" x="572" y="11" width="103" height="15" />
+        </frame>
+      </frame>
+    </frame>
+    <text id="8:184" name="DESIGN INTENT  •  1100px com" x="24" y="710" width="270" height="15" />
+    <frame id="13:978" name="Mutagen signal / decorative" x="942" y="31" width="112" height="30" />
+  </frame>
+  <symbol id="10:171" name="DECKDAEMON / Character Avatar / APRIL O’NEIL" x="5700" y="80" width="34" height="34" />
+  <symbol id="10:177" name="DECKDAEMON / Character Avatar / BEBOP &amp; ROCKSTEADY" x="5700" y="129" width="34" height="34" />
+  <symbol id="10:183" name="DECKDAEMON / Character Avatar / CASEY JONES" x="5700" y="178" width="34" height="34" />
+  <symbol id="10:189" name="DECKDAEMON / Character Avatar / DONATELLO" x="5700" y="227" width="34" height="34" />
+  <symbol id="10:195" name="DECKDAEMON / Character Avatar / KRANG" x="5700" y="276" width="34" height="34" />
+  <symbol id="10:201" name="DECKDAEMON / Character Avatar / LEONARDO" x="5700" y="325" width="34" height="34" />
+  <symbol id="10:207" name="DECKDAEMON / Character Avatar / MICHELANGELO" x="5700" y="374" width="34" height="34" />
+  <symbol id="10:213" name="DECKDAEMON / Character Avatar / RAPHAEL" x="5700" y="423" width="34" height="34" />
+  <symbol id="10:219" name="DECKDAEMON / Character Avatar / SHREDDER" x="5700" y="472" width="34" height="34" />
+  <symbol id="10:225" name="DECKDAEMON / Character Avatar / SPLINTER" x="5700" y="521" width="34" height="34" />
+  <frame id="37:191" name="DECKDAEMON v0.4 / Full / 1440 × 987" x="6000" y="0" width="1440" height="987">
+    <frame id="37:1933" name="Masthead" x="24" y="24" width="1392" height="72">
+      <text id="37:1945" name="DECKDAEMON / HISTORICAL INSPECTION" x="16" y="9" width="536" height="38" />
+      <text id="37:1946" name="MUTANTS THE GATHERING / GATE B READ ONLY" x="16" y="46" width="296" height="17" />
+      <text id="37:1947" name="NO GAMEPLAY / NO DECK EDITING" x="1092" y="47" width="205" height="17" />
+      <rounded-rectangle id="37:1948" name="Panel rule" x="0" y="0" width="1392" height="1" />
+    </frame>
+    <frame id="37:1934" name="Character navigation" x="24" y="112" width="308" height="819">
+      <text id="37:1949" name="THE ROSTER / 10" x="12" y="10" width="150" height="26" />
+      <text id="37:1950" name="Preserved Prototype 0.1 / Fixed allowlist" x="12" y="38" width="207" height="16" />
+      <frame id="37:1951" name="Bounded character roster — independent scroll region" x="12" y="64" width="284" height="599">
+        <instance id="37:1952" name="Select APRIL O’NEIL" x="0" y="0" width="284" height="40" />
+        <instance id="37:1960" name="Select BEBOP &amp; ROCKSTEADY" x="0" y="48" width="284" height="40" />
+        <instance id="37:1968" name="Select CASEY JONES" x="0" y="96" width="284" height="40" />
+        <instance id="37:1976" name="Select DONATELLO" x="0" y="144" width="284" height="40" />
+        <instance id="37:1984" name="Select KRANG" x="0" y="192" width="284" height="40" />
+        <instance id="37:1992" name="Select LEONARDO" x="0" y="240" width="284" height="40" />
+        <instance id="37:2000" name="Select MICHELANGELO" x="0" y="288" width="284" height="40" />
+        <instance id="37:2008" name="Select RAPHAEL" x="0" y="336" width="284" height="40" />
+        <instance id="37:2016" name="Select SHREDDER" x="0" y="384" width="284" height="40" />
+        <instance id="37:2024" name="Select SPLINTER" x="0" y="432" width="284" height="40" />
+      </frame>
+      <rounded-rectangle id="37:2032" name="Panel rule" x="12" y="665" width="284" height="1" />
+      <instance id="37:2033" name="DECKDAEMON v0.4 / Historical baseline navigation" x="12" y="675" width="284" height="56" />
+      <frame id="37:2036" name="Local archive status" x="12" y="743" width="284" height="64">
+        <text id="37:2037" name="LOCAL ARCHIVE / NOT LOADED" x="12" y="9" width="186" height="17" />
+        <text id="37:2038" name="Explicit snapshot root required at launch" x="12" y="34" width="210" height="16" />
+      </frame>
+    </frame>
+    <frame id="37:1935" name="Historical inspector" x="348" y="112" width="1068" height="819">
+      <instance id="37:2052" name="DECKDAEMON v0.4 / Dossier / Full" x="0" y="0" width="1068" height="208" />
+      <frame id="37:2062" name="Source and provenance" x="0" y="220" width="1068" height="156">
+        <frame id="37:2063" name="Provenance section heading" x="0" y="0" width="1068" height="28">
+          <text id="37:2064" name="SOURCE &amp; PROVENANCE" x="12" y="4" width="148" height="17" />
+        </frame>
+        <text id="37:2065" name="REQUESTED" x="12" y="38" width="61" height="15" />
+        <text id="37:2066" name="decks/leonardo/PROTOTYPE_0.1.txt" x="118" y="36" width="934" height="17" />
+        <text id="37:2067" name="INSPECTED" x="12" y="66" width="57" height="15" />
+        <text id="37:2068" name="None — no local source loaded in this design preview" x="118" y="64" width="934" height="17" />
+        <text id="37:2069" name="SNAPSHOT ROOT" x="12" y="94" width="87" height="15" />
+        <text id="37:2070" name="Explicit local directory required at launch" x="118" y="92" width="934" height="17" />
+        <text id="37:2071" name="No independent trusted digest supplied. No verification is implied." x="12" y="129" width="343" height="16" />
+      </frame>
+      <instance id="37:2084" name="DECKDAEMON v0.4 / Evidence reader / Full" x="0" y="388" width="1068" height="431" />
+    </frame>
+    <frame id="37:1936" name="Read-only status bar" x="24" y="939" width="1392" height="24">
+      <text id="37:2039" name="INSPECTION ONLY — NO GAMEPLAY" x="12" y="4" width="198" height="16" />
+      <text id="37:2040" name="HISTORICAL / PROTOTYPE 0.1" x="556" y="4" width="157" height="16" />
+      <text id="37:2041" name="v0.4 REVIEW • 1440 × 987" x="1190" y="4" width="139" height="16" />
+    </frame>
+  </frame>
+  <frame id="37:864" name="DECKDAEMON v0.4 / Standard / 1320 × 820" x="7600" y="0" width="1320" height="820">
+    <frame id="37:1937" name="Masthead" x="16" y="16" width="1288" height="72">
+      <text id="37:2096" name="DECKDAEMON / HISTORICAL INSPECTION" x="16" y="9" width="536" height="38" />
+      <text id="37:2097" name="MUTANTS THE GATHERING / GATE B READ ONLY" x="16" y="46" width="296" height="17" />
+      <text id="37:2098" name="NO GAMEPLAY / NO DECK EDITING" x="988" y="47" width="205" height="17" />
+      <rounded-rectangle id="37:2099" name="Panel rule" x="0" y="0" width="1288" height="1" />
+    </frame>
+    <frame id="37:1938" name="Character navigation" x="16" y="104" width="308" height="668">
+      <text id="37:2100" name="THE ROSTER / 10" x="12" y="10" width="150" height="26" />
+      <text id="37:2101" name="Preserved Prototype 0.1 / Fixed allowlist" x="12" y="38" width="207" height="16" />
+      <frame id="37:2102" name="Bounded character roster — independent scroll region" x="12" y="64" width="284" height="448">
+        <instance id="37:2103" name="Select APRIL O’NEIL" x="0" y="0" width="284" height="40" />
+        <instance id="37:2111" name="Select BEBOP &amp; ROCKSTEADY" x="0" y="44" width="284" height="40" />
+        <instance id="37:2119" name="Select CASEY JONES" x="0" y="88" width="284" height="40" />
+        <instance id="37:2127" name="Select DONATELLO" x="0" y="132" width="284" height="40" />
+        <instance id="37:2135" name="Select KRANG" x="0" y="176" width="284" height="40" />
+        <instance id="37:2143" name="Select LEONARDO" x="0" y="220" width="284" height="40" />
+        <instance id="37:2151" name="Select MICHELANGELO" x="0" y="264" width="284" height="40" />
+        <instance id="37:2159" name="Select RAPHAEL" x="0" y="308" width="284" height="40" />
+        <instance id="37:2167" name="Select SHREDDER" x="0" y="352" width="284" height="40" />
+        <instance id="37:2175" name="Select SPLINTER" x="0" y="396" width="284" height="40" />
+      </frame>
+      <rounded-rectangle id="37:2183" name="Panel rule" x="12" y="514" width="284" height="1" />
+      <instance id="37:2184" name="DECKDAEMON v0.4 / Historical baseline navigation" x="12" y="524" width="284" height="56" />
+      <frame id="37:2187" name="Local archive status" x="12" y="592" width="284" height="64">
+        <text id="37:2188" name="LOCAL ARCHIVE / NOT LOADED" x="12" y="9" width="186" height="17" />
+        <text id="37:2189" name="Explicit snapshot root required at launch" x="12" y="34" width="210" height="16" />
+      </frame>
+    </frame>
+    <frame id="37:1939" name="Historical inspector" x="340" y="104" width="964" height="668">
+      <instance id="37:2203" name="DECKDAEMON v0.4 / Dossier / Standard" x="0" y="0" width="964" height="172" />
+      <frame id="37:2213" name="Source and provenance" x="0" y="184" width="964" height="156">
+        <frame id="37:2214" name="Provenance section heading" x="0" y="0" width="964" height="28">
+          <text id="37:2215" name="SOURCE &amp; PROVENANCE" x="12" y="4" width="148" height="17" />
+        </frame>
+        <text id="37:2216" name="REQUESTED" x="12" y="38" width="61" height="15" />
+        <text id="37:2217" name="decks/leonardo/PROTOTYPE_0.1.txt" x="118" y="36" width="830" height="17" />
+        <text id="37:2218" name="INSPECTED" x="12" y="66" width="57" height="15" />
+        <text id="37:2219" name="None — no local source loaded in this design preview" x="118" y="64" width="830" height="17" />
+        <text id="37:2220" name="SNAPSHOT ROOT" x="12" y="94" width="87" height="15" />
+        <text id="37:2221" name="Explicit local directory required at launch" x="118" y="92" width="830" height="17" />
+        <text id="37:2222" name="No independent trusted digest supplied. No verification is implied." x="12" y="129" width="343" height="16" />
+      </frame>
+      <instance id="37:2235" name="DECKDAEMON v0.4 / Evidence reader / Standard" x="0" y="352" width="964" height="316" />
+    </frame>
+    <frame id="37:1940" name="Read-only status bar" x="16" y="780" width="1288" height="24">
+      <text id="37:2190" name="INSPECTION ONLY — NO GAMEPLAY" x="12" y="4" width="198" height="16" />
+      <text id="37:2191" name="HISTORICAL / PROTOTYPE 0.1" x="515" y="4" width="157" height="16" />
+      <text id="37:2192" name="v0.4 REVIEW • 1320 × 820" x="1086" y="4" width="139" height="16" />
+    </frame>
+  </frame>
+  <frame id="37:1537" name="DECKDAEMON v0.4 / Compact / 1100 × 720" x="9080" y="0" width="1100" height="720">
+    <frame id="37:1941" name="Masthead" x="16" y="16" width="1068" height="72">
+      <text id="37:2247" name="DECKDAEMON / HISTORICAL INSPECTION" x="16" y="9" width="453" height="32" />
+      <text id="37:2248" name="MUTANTS THE GATHERING / GATE B READ ONLY" x="16" y="46" width="296" height="17" />
+      <text id="37:2249" name="NO GAMEPLAY / NO DECK EDITING" x="768" y="47" width="205" height="17" />
+      <rounded-rectangle id="37:2250" name="Panel rule" x="0" y="0" width="1068" height="1" />
+    </frame>
+    <frame id="37:1942" name="Character navigation" x="16" y="104" width="308" height="568">
+      <text id="37:2251" name="THE ROSTER / 10" x="12" y="10" width="150" height="26" />
+      <text id="37:2252" name="Preserved Prototype 0.1 / Fixed allowlist" x="12" y="38" width="207" height="16" />
+      <frame id="37:2253" name="Bounded character roster — independent scroll region" x="12" y="64" width="284" height="418">
+        <instance id="37:2254" name="Select APRIL O’NEIL" x="0" y="0" width="284" height="40" />
+        <instance id="37:2262" name="Select BEBOP &amp; ROCKSTEADY" x="0" y="42" width="284" height="40" />
+        <instance id="37:2270" name="Select CASEY JONES" x="0" y="84" width="284" height="40" />
+        <instance id="37:2278" name="Select DONATELLO" x="0" y="126" width="284" height="40" />
+        <instance id="37:2286" name="Select KRANG" x="0" y="168" width="284" height="40" />
+        <instance id="37:2294" name="Select LEONARDO" x="0" y="210" width="284" height="40" />
+        <instance id="37:2302" name="Select MICHELANGELO" x="0" y="252" width="284" height="40" />
+        <instance id="37:2310" name="Select RAPHAEL" x="0" y="294" width="284" height="40" />
+        <instance id="37:2318" name="Select SHREDDER" x="0" y="336" width="284" height="40" />
+        <instance id="37:2326" name="Select SPLINTER" x="0" y="378" width="284" height="40" />
+      </frame>
+      <rounded-rectangle id="37:2334" name="Panel rule" x="12" y="490" width="284" height="1" />
+      <instance id="37:2335" name="DECKDAEMON v0.4 / Historical baseline navigation" x="12" y="500" width="284" height="56" />
+    </frame>
+    <frame id="37:1943" name="Historical inspector" x="340" y="104" width="744" height="568">
+      <instance id="37:2351" name="DECKDAEMON v0.4 / Dossier / Compact" x="0" y="0" width="744" height="144" />
+      <frame id="37:2361" name="Source and provenance" x="0" y="156" width="744" height="148">
+        <frame id="37:2362" name="Provenance section heading" x="0" y="0" width="744" height="28">
+          <text id="37:2363" name="SOURCE &amp; PROVENANCE" x="12" y="4" width="148" height="17" />
+        </frame>
+        <text id="37:2364" name="REQUESTED" x="12" y="38" width="61" height="15" />
+        <text id="37:2365" name="decks/leonardo/PROTOTYPE_0.1.txt" x="118" y="36" width="610" height="17" />
+        <text id="37:2366" name="INSPECTED" x="12" y="66" width="57" height="15" />
+        <text id="37:2367" name="None — no local source loaded in this design preview" x="118" y="64" width="610" height="17" />
+        <text id="37:2368" name="SNAPSHOT ROOT" x="12" y="94" width="87" height="15" />
+        <text id="37:2369" name="Explicit local directory required at launch" x="118" y="92" width="610" height="17" />
+        <text id="37:2370" name="No independent trusted digest supplied. No verification is implied." x="12" y="121" width="343" height="16" />
+      </frame>
+      <instance id="37:2383" name="DECKDAEMON v0.4 / Evidence reader / Compact" x="0" y="316" width="744" height="252" />
+    </frame>
+    <frame id="37:1944" name="Read-only status bar" x="16" y="680" width="1068" height="24">
+      <text id="37:2338" name="INSPECTION ONLY — NO GAMEPLAY" x="12" y="4" width="198" height="16" />
+      <text id="37:2339" name="HISTORICAL / PROTOTYPE 0.1" x="427" y="4" width="157" height="16" />
+      <text id="37:2340" name="v0.4 REVIEW • 1100 × 720" x="866" y="4" width="137" height="16" />
+    </frame>
+  </frame>
+  <frame id="37:1901" name="DECKDAEMON v0.4 — Reusable interface components" x="6000" y="2400" width="3100" height="1640">
+    <text id="37:1902" name="DECKDAEMON / SHARED INTERFACE KIT" x="24" y="20" width="517" height="31" />
+    <text id="37:1903" name="v0.4 • Review candidate • DECKDAEMON, Sewer Board &amp; future viewer reuse" x="24" y="58" width="514" height="17" />
+    <frame id="37:1925" name="DECKDAEMON v0.4 / Roster row" x="24" y="110" width="308" height="168">
+      <symbol id="37:1904" name="State=Default" x="12" y="12" width="284" height="40" />
+      <symbol id="37:1911" name="State=Selected" x="12" y="64" width="284" height="40" />
+      <symbol id="37:1918" name="State=Focus" x="12" y="116" width="284" height="40" />
+    </frame>
+    <symbol id="37:1926" name="DECKDAEMON v0.4 / Historical baseline navigation" x="368" y="110" width="284" height="56" />
+    <instance id="37:1929" name="DECKDAEMON / Status / warning" x="368" y="192" width="232" height="34" />
+    <text id="37:1931" name="LOAD RESULT ≠ TRUST" x="368" y="248" width="159" height="17" />
+    <text id="37:1932" name="Loaded does not mean independently verified." x="368" y="274" width="264" height="15" />
+    <symbol id="37:2042" name="DECKDAEMON v0.4 / Dossier / Full" x="24" y="350" width="1068" height="208" />
+    <symbol id="37:2072" name="DECKDAEMON v0.4 / Evidence reader / Full" x="24" y="950" width="1068" height="431" />
+    <symbol id="37:2193" name="DECKDAEMON v0.4 / Dossier / Standard" x="24" y="580" width="964" height="172" />
+    <symbol id="37:2223" name="DECKDAEMON v0.4 / Evidence reader / Standard" x="1120" y="350" width="964" height="316" />
+    <symbol id="37:2341" name="DECKDAEMON v0.4 / Dossier / Compact" x="24" y="774" width="744" height="144" />
+    <symbol id="37:2371" name="DECKDAEMON v0.4 / Evidence reader / Compact" x="2120" y="350" width="744" height="252" />
+    <text id="37:2395" name="STATE CONTRACT / LOAD RESULT AND TRUST ARE SEPARATE" x="1120" y="720" width="610" height="29" />
+    <symbol id="37:2396" name="DECKDAEMON v0.4 / Evidence status / NOT LOADED" x="1120" y="766" width="1060" height="78" />
+    <symbol id="37:2399" name="DECKDAEMON v0.4 / Evidence status / SOURCE LOADED" x="1120" y="860" width="1060" height="78" />
+    <symbol id="37:2402" name="DECKDAEMON v0.4 / Evidence status / SOURCE REJECTED" x="1120" y="954" width="1060" height="78" />
+    <symbol id="37:2405" name="DECKDAEMON v0.4 / Evidence status / VERIFIED — ONLY IF ESTABLISHED" x="1120" y="1048" width="1060" height="78" />
+    <text id="37:3932" name="REDUCED-HEIGHT ROSTER / SCROLLED TO END" x="2250" y="720" width="423" height="22" />
+    <text id="37:3933" name="Scaling fallback • pinned Baseline • focus remains visible" x="2250" y="752" width="324" height="15" />
+    <frame id="37:3934" name="Reduced-height roster — end position design" x="2250" y="788" width="308" height="400">
+      <text id="37:3935" name="THE ROSTER / 10" x="12" y="10" width="150" height="22" />
+      <text id="37:3936" name="END POSITION / CHARACTERS 05–10" x="12" y="38" width="196" height="13" />
+      <frame id="37:3937" name="Independent roster viewport" x="12" y="64" width="284" height="250">
+        <instance id="37:3938" name="DECKDAEMON v0.4 / Roster row" x="0" y="-168" width="284" height="40" />
+        <instance id="37:3946" name="DECKDAEMON v0.4 / Roster row" x="0" y="-126" width="284" height="40" />
+        <instance id="37:3954" name="DECKDAEMON v0.4 / Roster row" x="0" y="-84" width="284" height="40" />
+        <instance id="37:3962" name="DECKDAEMON v0.4 / Roster row" x="0" y="-42" width="284" height="40" />
+        <instance id="37:3970" name="DECKDAEMON v0.4 / Roster row" x="0" y="0" width="284" height="40" />
+        <instance id="37:3978" name="DECKDAEMON v0.4 / Roster row" x="0" y="42" width="284" height="40" />
+        <instance id="37:3986" name="DECKDAEMON v0.4 / Roster row" x="0" y="84" width="284" height="40" />
+        <instance id="37:3994" name="DECKDAEMON v0.4 / Roster row" x="0" y="126" width="284" height="40" />
+        <instance id="37:4002" name="DECKDAEMON v0.4 / Roster row" x="0" y="168" width="284" height="40" />
+        <instance id="37:4010" name="DECKDAEMON v0.4 / Roster row" x="0" y="210" width="284" height="40" />
+      </frame>
+      <frame id="37:4018" name="Roster scrollbar track" x="299" y="64" width="5" height="250">
+        <frame id="37:4019" name="Roster scrollbar thumb at end" x="0" y="100" width="5" height="150" />
+      </frame>
+      <instance id="37:4020" name="DECKDAEMON v0.4 / Historical baseline navigation" x="12" y="332" width="284" height="56" />
+    </frame>
+    <text id="37:4023" name="↑ ↓ / Home / End reveal the focused character. Baseline is outside the roster scroll area." x="2250" y="1210" width="505" height="15" />
+  </frame>
+  <spec-block id="37:5548" name="DECKDAEMON v0.4 — Review &amp; developer handoff" x="9300" y="2400" width="850" height="1100">
+    <spec-block id="37:5549" name="Heading 1" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5550" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5551" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5552" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5553" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5554" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5555" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5556" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5557" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5558" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5559" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5560" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5561" x="9300" y="2400" width="0" height="0" hidden="true">
+      <spec-block id="37:5562" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5563" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5564" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5565" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5566" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5567" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5568" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5569" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5570" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5571" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5572" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5573" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5574" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5575" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5576" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5577" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5578" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5579" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5580" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5581" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5582" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5583" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5584" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5585" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5586" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5587" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5588" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5589" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5590" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5591" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5592" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5593" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5594" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5595" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5596" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5597" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5598" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5599" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5600" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5601" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5602" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5603" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5604" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5605" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5606" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5607" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5608" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5609" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5610" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5611" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5612" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5613" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5614" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5615" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5616" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5617" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+    </spec-block>
+    <spec-block id="37:5618" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5619" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5620" x="9300" y="2400" width="0" height="0" hidden="true">
+      <spec-block id="37:5621" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5622" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5623" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5624" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5625" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5626" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5627" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5628" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5629" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5630" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5631" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5632" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5633" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5634" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5635" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5636" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5637" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5638" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5639" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5640" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5641" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5642" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5643" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5644" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5645" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5646" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5647" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5648" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5649" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5650" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5651" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5652" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5653" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5654" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5655" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5656" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5657" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5658" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5659" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5660" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5661" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5662" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5663" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5664" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5665" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5666" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5667" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5668" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5669" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5670" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5671" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5672" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5673" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5674" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5675" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5676" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5677" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5678" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5679" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5680" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5681" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5682" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5683" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5684" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5685" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5686" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5687" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5688" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5689" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5690" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5691" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5692" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5693" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5694" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5695" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5696" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5697" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5698" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5699" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5700" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5701" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5702" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5703" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5704" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5705" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5706" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5707" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5708" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5709" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5710" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5711" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5712" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5713" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5714" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5715" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5716" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5717" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5718" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5719" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5720" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5721" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5722" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5723" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5724" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5725" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5726" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5727" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5728" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5729" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5730" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5731" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5732" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5733" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5734" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5735" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5736" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5737" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5738" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5739" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5740" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5741" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5742" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5743" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5744" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5745" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5746" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5747" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5748" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5749" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5750" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5751" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5752" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5753" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5754" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5755" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5756" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5757" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5758" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5759" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5760" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5761" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5762" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5763" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5764" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5765" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5766" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5767" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5768" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5769" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5770" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5771" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5772" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5773" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+    </spec-block>
+    <spec-block id="37:5774" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5775" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5776" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5777" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5778" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5779" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5780" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5781" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5782" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5783" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5784" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5785" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5786" x="9300" y="2400" width="0" height="0" hidden="true">
+      <spec-block id="37:5787" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5788" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5789" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5790" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5791" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5792" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5793" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5794" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5795" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5796" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5797" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5798" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5799" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5800" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5801" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5802" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5803" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5804" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5805" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5806" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5807" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5808" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5809" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5810" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5811" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5812" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5813" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5814" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+    </spec-block>
+    <spec-block id="37:5815" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5816" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5817" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5818" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5819" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5820" x="9300" y="2400" width="0" height="0" hidden="true">
+      <spec-block id="37:5821" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5822" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5823" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5824" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5825" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5826" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5827" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5828" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5829" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5830" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5831" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5832" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5833" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5834" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5835" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5836" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5837" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5838" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5839" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5840" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5841" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5842" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5843" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5844" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5845" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5846" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5847" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5848" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5849" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5850" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5851" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5852" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5853" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5854" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5855" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5856" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5857" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5858" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5859" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5860" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5861" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5862" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5863" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5864" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5865" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+    </spec-block>
+    <spec-block id="37:5866" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5867" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5868" x="9300" y="2400" width="0" height="0" hidden="true">
+      <spec-block id="37:5869" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5870" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5871" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5872" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5873" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5874" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5875" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5876" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5877" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5878" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5879" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5880" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5881" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5882" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5883" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5884" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5885" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5886" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5887" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5888" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5889" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5890" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5891" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5892" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5893" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5894" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5895" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5896" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5897" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5898" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5899" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5900" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5901" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5902" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5903" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+      <spec-block id="37:5904" x="9300" y="2400" width="0" height="0" hidden="true">
+        <spec-block id="37:5905" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5906" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5907" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5908" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+        <spec-block id="37:5909" x="9300" y="2400" width="0" height="0" hidden="true">
+          <spec-block id="37:5910" x="9300" y="2400" width="0" height="0" hidden="true" />
+        </spec-block>
+      </spec-block>
+    </spec-block>
+    <spec-block id="37:5911" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5912" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5913" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5914" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5915" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5916" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5917" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5918" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5919" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5920" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5921" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5922" x="9300" y="2400" width="0" height="0" hidden="true" />
+    <spec-block id="37:5923" x="9300" y="2400" width="0" height="0" hidden="true" />
+  </spec-block>
+</canvas>
