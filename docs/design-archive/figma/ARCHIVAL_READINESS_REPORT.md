@@ -1,6 +1,6 @@
-# Figma independence and archival readiness (preliminary)
+# Figma independence and archival readiness
 
-Prepared 2026-12-12 for HQ review. Preliminary because the Field Guide 0.3 documentation has not yet been integrated into this repository.
+Prepared 2026-12-12 for HQ's final review. All three native files are now verified and documented in this archive. This report becomes final when HQ accepts PR #452.
 
 ## Summary
 
@@ -8,7 +8,9 @@ Prepared 2026-12-12 for HQ review. Preliminary because the Field Guide 0.3 docum
 |---|---|---|---|---|
 | GUI Design HQ & Roadmap (DECKDAEMON) | Saved; SHA-256 `dfe6a954…6bba` | **Passed** (this PR) | **Complete** in this folder | **Yes** |
 | DECKDAEMON Visual Concept v0.1 (HQ Review) | Saved; SHA-256 `965f1276…d087` | **Passed** (this PR) | **Complete** in this folder | **Yes** (historical reference) |
-| Field Guide 0.3 (with The Underground Press) | Saved; permanently preserved on CARDCADE | **Passed** on CARDCADE | **Pending integration** into `field-guide-0.3/` | Expected yes, to be confirmed when its reports are integrated |
+| Field Guide 0.3 (with The Underground Press) | Saved; SHA-256 `2ca0f394…74610ac`; permanently preserved on CARDCADE | **Passed** on CARDCADE; package re-verified here (25 of 25 checksums) | **Complete** in [`field-guide-0.3/`](field-guide-0.3/) | **Yes**, as a source of record (fonts and vectors excepted, below) |
+
+Field Guide work can also continue from GitHub alone for layout, text, components, tokens and styles: every one of the file's 1,449 layers, all live text (including the hidden 02 art pass) and its design system are in `field-guide-0.3/`. Its images are indexed with checksums but kept outside the repository. The Underground Press pages are inventoried as archive material only.
 
 DECKDAEMON work can continue from GitHub alone: every v0.4 screen, component, state, variable, text string and layer style is now in plain text, and the full-resolution portraits are on draft PR #449. The native `.fig` copies remain the only source of vector geometry and the small Leonardo Field Guide image.
 
@@ -35,7 +37,8 @@ Authority: [`STATUS_REGISTER.md`](STATUS_REGISTER.md).
 | Layer styling (auto-layout, radii, strokes, fills) | `native/*.native-layers.json` |
 | Specifications | [`specs/`](specs/) (v0.4 spec confirmed against the native file) |
 | Renders | [`renders/`](renders/) (15 PNG, 1x) |
-| Artwork inventory and checksums | [`ARTWORK_INVENTORY.md`](ARTWORK_INVENTORY.md) |
+| Artwork inventory and checksums | [`ARTWORK_INVENTORY.md`](ARTWORK_INVENTORY.md), [`field-guide-0.3/images/image_index.csv`](field-guide-0.3/images/image_index.csv) |
+| Field Guide recovery record | [`field-guide-0.3/`](field-guide-0.3/) and its delivery manifest [`FIELD_GUIDE_0_3_SHA256SUMS.txt`](FIELD_GUIDE_0_3_SHA256SUMS.txt) |
 | Fonts and licences | [`FONTS.md`](FONTS.md) |
 | Native archive locations and checksums | [`EXTERNAL_ARCHIVES.md`](EXTERNAL_ARCHIVES.md) |
 | Reproducible recovery | [`native/README.md`](native/README.md) and [`native/tools/fig_archive_tool.py`](native/tools/fig_archive_tool.py) |
@@ -46,19 +49,19 @@ Authority: [`STATUS_REGISTER.md`](STATUS_REGISTER.md).
 2. **Portrait resolution in Figma.** The avatar fills are the 1024 × 1024 originals, not 32 × 32.
 3. **Field Guide file title.** Recorded as "Mutants the Gathering — Field Guide 0.3".
 4. **Primitive variables and the v0.1 palette** added to the token record.
+5. **Field Guide recovery integrated.** The 25-file package from CARDCADE was checked against its manifest and added unchanged, filling the gaps for the hidden 02 art pass, live text, 268 layers the connection missed, the Field Guide design system and its image checksums.
 
 ## Remaining gaps
 
-1. **Field Guide documentation** is pending integration into the reserved `field-guide-0.3/` folder, including its verification report, layer inventory, image checksums and the full SHA-256 of its `.fig`.
-2. **Local paths** of the HQ and DECKDAEMON v0.1 `.fig` copies on the owner's machine are not recorded; only the Google Drive copies are.
-3. **Missing page renders.** The repository has 1x renders only. The 2x PNG and PDF exports in [`MANUAL_EXPORT_CHECKLIST.md`](MANUAL_EXPORT_CHECKLIST.md) were not made; the 26 components and the hidden Field Guide page 02 have no individual renders here. These need Figma before 2026-12-27 or a later re-import.
-4. **Raw vector data.** Icons, halftone dots and brush strokes exist only as Figma geometry inside the `.fig` files; there are no SVGs.
-5. **Free Figma re-import** of the `.fig` files has not been tested.
-6. **Restricted font.** Turtles (Field Guide cover) has no licence; it must not be bundled. The other Field Guide font licences were reported, not read.
-7. **Version history and comments** are not kept in a `.fig` local copy.
-8. **Rejected colour decision.** HQ to choose between Figma `#d85c4a` and code `#ff765f` before the v0.4 evidence states are implemented.
-9. **Artwork rights** remain unresolved (Issue #450).
+1. **Local paths** of the HQ and DECKDAEMON v0.1 `.fig` copies on the owner's machine are not recorded; only the Google Drive copies are.
+2. **Missing page renders.** The repository has 1x renders only. The 2x PNG and PDF exports in [`MANUAL_EXPORT_CHECKLIST.md`](MANUAL_EXPORT_CHECKLIST.md) were not made; the 26 DECKDAEMON components and the hidden Field Guide page 02 have no renders. These need Figma before 2026-12-27 or a later re-import.
+3. **Raw vector data.** Icons, halftone dots, brush strokes and ooze shapes exist only as Figma geometry inside the `.fig` files and the CARDCADE archive; there are no SVGs.
+4. **Free Figma re-import** of the `.fig` files has not been tested.
+5. **Fonts.** Turtles (Field Guide cover) has no licence and must not be bundled. The OFL licence files of the other Field Guide families were referenced, not read.
+6. **Version history and comments** are not kept in a `.fig` local copy.
+7. **Rejected colour decision.** HQ to choose between Figma `#d85c4a` and code `#ff765f` before the v0.4 evidence states are implemented.
+8. **Artwork rights** remain unresolved (Issue #450), including the two Field Guide cover-montage portraits that exist only in the `.fig`.
 
 ## Readiness
 
-The DECKDAEMON part of the archive is ready for HQ's final review. The archive as a whole becomes final once the Field Guide documentation is added to `field-guide-0.3/` and reviewed. PR #452 stays in draft.
+The archive is ready for HQ's final review. None of the remaining gaps blocks continuing development from GitHub; items 2 to 4 are the last chance to use paid Figma before 2026-12-27. PR #452 stays in draft until HQ decides.

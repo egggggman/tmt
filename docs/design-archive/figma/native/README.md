@@ -13,7 +13,7 @@ This folder records what the native Figma files contain, checked without Figma, 
 | [`VARIABLES_AND_TEXT_STYLES.md`](VARIABLES_AND_TEXT_STYLES.md) | Both files' variables (primitives and aliases) and every font, size and line-height combination in use |
 | [`tools/fig_archive_tool.py`](tools/fig_archive_tool.py) | The read-only decoder used to produce everything above |
 
-The Field Guide 0.3 file (shared with The Underground Press) was verified and preserved separately on the owner's machine (CARDCADE). Its repository documentation is pending integration and is reserved for `../field-guide-0.3/`; see [`../STATUS_REGISTER.md`](../STATUS_REGISTER.md).
+The Field Guide 0.3 file (shared with The Underground Press) was verified and preserved separately on the owner's machine (CARDCADE). Its documentation is in [`../field-guide-0.3/`](../field-guide-0.3/), which also gives its own recovery method; see [`../STATUS_REGISTER.md`](../STATUS_REGISTER.md).
 
 ## Method
 

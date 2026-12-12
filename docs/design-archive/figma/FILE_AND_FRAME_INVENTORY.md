@@ -140,6 +140,7 @@ Components on this page (1):
 - File key: `4uyw9NxWRCAaP3dD3iO1Wn`
 - Products: New Player Field Guide, The Underground Press (closed; archive only)
 - Status: Field Guide 0.3 board plus v0.4 art-pass drafts; Underground Press pages archived without inspection
+- Native recovery: every layer (1,449), all live text, the hidden 02 art pass and the file's design system are in [`field-guide-0.3/`](field-guide-0.3/). The table below is the connection's view and lacks 268 Field Guide layers.
 
 ### Page `0:1` Page 1
 

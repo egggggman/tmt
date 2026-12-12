@@ -1,0 +1,154 @@
+[
+ {
+  "family": "Archivo",
+  "style": "Bold",
+  "references_by_area": {
+   "internal_shared": 2,
+   "field_guide": 10
+  }
+ },
+ {
+  "family": "Archivo",
+  "style": "Regular",
+  "references_by_area": {
+   "internal_shared": 1
+  }
+ },
+ {
+  "family": "Bangers",
+  "style": "Regular",
+  "references_by_area": {
+   "field_guide": 145,
+   "internal_shared": 7,
+   "underground_press_archive_only": 10
+  }
+ },
+ {
+  "family": "Bebas Neue",
+  "style": "Regular",
+  "references_by_area": {
+   "internal_shared": 1,
+   "field_guide": 2,
+   "underground_press_archive_only": 7
+  }
+ },
+ {
+  "family": "Comic Neue",
+  "style": "Bold",
+  "references_by_area": {
+   "field_guide": 98,
+   "internal_shared": 5
+  }
+ },
+ {
+  "family": "Comic Neue",
+  "style": "Regular",
+  "references_by_area": {
+   "field_guide": 58,
+   "internal_shared": 5
+  }
+ },
+ {
+  "family": "Cormorant Unicase",
+  "style": "Medium",
+  "references_by_area": {
+   "field_guide": 1
+  }
+ },
+ {
+  "family": "IBM Plex Mono",
+  "style": "Medium",
+  "references_by_area": {
+   "underground_press_archive_only": 69,
+   "internal_shared": 1
+  }
+ },
+ {
+  "family": "Inter",
+  "style": "Bold",
+  "references_by_area": {
+   "field_guide": 1
+  }
+ },
+ {
+  "family": "Inter",
+  "style": "Medium",
+  "references_by_area": {
+   "internal_shared": 1
+  }
+ },
+ {
+  "family": "Inter",
+  "style": "Regular",
+  "references_by_area": {
+   "field_guide": 9,
+   "underground_press_archive_only": 130,
+   "internal_shared": 1
+  }
+ },
+ {
+  "family": "Libre Baskerville",
+  "style": "Bold",
+  "references_by_area": {
+   "underground_press_archive_only": 10,
+   "internal_shared": 2
+  }
+ },
+ {
+  "family": "PT Sans Narrow",
+  "style": "Bold",
+  "references_by_area": {
+   "underground_press_archive_only": 10
+  }
+ },
+ {
+  "family": "PT Serif",
+  "style": "Bold Italic",
+  "references_by_area": {
+   "underground_press_archive_only": 2
+  }
+ },
+ {
+  "family": "PT Serif",
+  "style": "Italic",
+  "references_by_area": {
+   "underground_press_archive_only": 1
+  }
+ },
+ {
+  "family": "PT Serif",
+  "style": "Regular",
+  "references_by_area": {
+   "underground_press_archive_only": 17
+  }
+ },
+ {
+  "family": "Source Serif 4",
+  "style": "Bold",
+  "references_by_area": {
+   "underground_press_archive_only": 49,
+   "internal_shared": 1
+  }
+ },
+ {
+  "family": "Source Serif 4",
+  "style": "Italic",
+  "references_by_area": {
+   "internal_shared": 1
+  }
+ },
+ {
+  "family": "Source Serif 4",
+  "style": "Regular",
+  "references_by_area": {
+   "internal_shared": 3
+  }
+ },
+ {
+  "family": "Turtles",
+  "style": "Regular",
+  "references_by_area": {
+   "field_guide": 1
+  }
+ }
+]

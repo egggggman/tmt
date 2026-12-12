@@ -5,7 +5,7 @@ Deadline: the Figma subscription ends **2026-12-27**. Finish every native export
 **Status on 2026-12-12.** All three native `.fig` copies have been saved by HQ and verified:
 
 - GUI Design HQ & Roadmap and DECKDAEMON v0.1: verified in this PR ([`native/`](native/)).
-- Mutants the Gathering — Field Guide 0.3: recovery verified and permanently preserved on CARDCADE; repository documentation pending integration.
+- Mutants the Gathering — Field Guide 0.3: recovery verified and permanently preserved on CARDCADE; its documentation is in [`field-guide-0.3/`](field-guide-0.3/).
 
 The "Save local copy" steps below are therefore done. The 2x PNG, PDF and SVG exports are still open and still need Figma before 2026-12-27. Checksums and locations are in [`EXTERNAL_ARCHIVES.md`](EXTERNAL_ARCHIVES.md).
 
@@ -82,7 +82,7 @@ Steps:
 |---|---|---|---|---|
 | Mutants the Gathering — GUI Design HQ & Roadmap.fig | Google Drive `tmnt`; local path not recorded | 12,636,002 | `dfe6a954b3c1c4a90769e0a9087c8d8f8ab0f8c6baa010964ca537e348b36bba` | Not re-imported; decoded and verified without Figma 2026-12-12 |
 | Mutants the Gathering — DECKDAEMON Visual Concept v0.1 (HQ Review).fig | Google Drive `tmnt`; local path not recorded | 87,106 | `965f12763daf78047462f4fa3181393da171625a4b6eb377dd2fd5ed3052d087` | Not re-imported; decoded and verified without Figma 2026-12-12 |
-| Mutants the Gathering — Field Guide 0.3.fig | CARDCADE archive (see [`EXTERNAL_ARCHIVES.md`](EXTERNAL_ARCHIVES.md)); Google Drive `tmnt` | 34,617,913 | begins `2CA0F394`, ends `4610AC`; full value pending | Verified on CARDCADE 2026-12-12; re-import not reported |
+| Mutants the Gathering — Field Guide 0.3.fig | CARDCADE archive (see [`EXTERNAL_ARCHIVES.md`](EXTERNAL_ARCHIVES.md)); Google Drive `tmnt` | 34,617,913 | `2ca0f3948267eb86d791b2dd55c7bfc5fe86c6a93663460fb8b57ae2074610ac` | Verified on CARDCADE 2026-12-12; re-import not reported |
 
 ## What a local copy does not keep
 

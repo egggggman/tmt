@@ -25,7 +25,7 @@ HQ's acceptance comment also listed non-blocking caveats for implementation: 125
 | DECKDAEMON v0.1 (HQ file frames and standalone file) | Superseded |
 | GUI Strategy Board shared visual system | Marked "proposed, not yet approved" on the board; no later decision recorded here |
 | New Player Field Guide 0.3 | Board complete in Figma; v0.4 art pass is a draft for pages 02 and 09 |
-| The Underground Press | Integration closed; archived by page name only (its pages are inside the Field Guide `.fig`, kept as archive only) |
+| The Underground Press | Integration closed. Its pages are inside the Field Guide `.fig` and are inventoried in `field-guide-0.3/` as archive material only; not reviewed, reopened or redesigned |
 | Sewer Board, Cardcade Viewer | Roadmap cards only; no screens drawn |
 
 ## Native Figma archives
@@ -34,7 +34,7 @@ HQ's acceptance comment also listed non-blocking caveats for implementation: 125
 |---|---|---|
 | GUI Design HQ & Roadmap | **Verified** in this PR; sufficient for development without Figma | [`native/GUI_DESIGN_HQ_VERIFICATION.md`](native/GUI_DESIGN_HQ_VERIFICATION.md) |
 | DECKDAEMON Visual Concept v0.1 (HQ Review) | **Verified** in this PR; superseded, kept as history | [`native/DECKDAEMON_V0_1_VERIFICATION.md`](native/DECKDAEMON_V0_1_VERIFICATION.md) |
-| Mutants the Gathering — Field Guide 0.3 | **Recovery verified and permanently preserved** (CARDCADE archive); **repository documentation pending integration** into the reserved folder `field-guide-0.3/` | [`EXTERNAL_ARCHIVES.md`](EXTERNAL_ARCHIVES.md) |
+| Mutants the Gathering — Field Guide 0.3 | **Recovery verified and permanently preserved** (CARDCADE archive); **documentation integrated** in this PR, package verified against its manifest | [`field-guide-0.3/`](field-guide-0.3/), [`EXTERNAL_ARCHIVES.md`](EXTERNAL_ARCHIVES.md) |
 
 CARDCADE is on hold. No clone, worktree, push, credential configuration or repository synchronisation is authorised on that machine at this stage.
 
@@ -46,4 +46,4 @@ CARDCADE is on hold. No clone, worktree, push, credential configuration or repos
 | Turtles font (Field Guide cover) | **Restricted.** Not to be bundled without documented permission. See [`FONTS.md`](FONTS.md) |
 | Artwork rights | Unresolved, Issue #450. See [`ARTWORK_INVENTORY.md`](ARTWORK_INVENTORY.md) |
 
-Overall readiness: [`ARCHIVAL_READINESS_REPORT.md`](ARCHIVAL_READINESS_REPORT.md) (preliminary).
+Overall readiness: [`ARCHIVAL_READINESS_REPORT.md`](ARCHIVAL_READINESS_REPORT.md).

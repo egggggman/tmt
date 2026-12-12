@@ -1,0 +1,43 @@
+{
+ "file_version": 110,
+ "schema_definitions": 675,
+ "nodes": 1449,
+ "blobs": 1286,
+ "types": {
+  "DOCUMENT": 1,
+  "CANVAS": 13,
+  "VARIABLE_SET": 2,
+  "VARIABLE": 20,
+  "TEXT": 449,
+  "FRAME": 326,
+  "SYMBOL": 22,
+  "ELLIPSE": 209,
+  "ROUNDED_RECTANGLE": 186,
+  "INSTANCE": 81,
+  "LINE": 3,
+  "VECTOR": 137
+ },
+ "pages": 13,
+ "text_layers": 449,
+ "text_records_incl_overrides": 649,
+ "variables": 20,
+ "styles": 14,
+ "components": 22,
+ "vector_records": 907,
+ "images_present": 24,
+ "images_referenced": 24,
+ "images_missing": [],
+ "images_unreferenced": [],
+ "hidden_nodes": [
+  "Internal Only Canvas",
+  "Page 1 / — COMPONENTS —",
+  "Page 1 / 02 — WELCOME TO THE SEWER — ART PASS v0.4 DRAFT"
+ ],
+ "fonts": 20,
+ "area_counts": {
+  "document": 1,
+  "field_guide": 789,
+  "internal_shared": 60,
+  "underground_press_archive_only": 599
+ }
+}

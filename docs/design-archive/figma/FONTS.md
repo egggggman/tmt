@@ -11,9 +11,9 @@ No font files are stored in this archive or anywhere under `docs/design-archive/
 
 The application on `main` uses Segoe UI and Consolas, which are Windows system fonts. They are used as installed and must not be bundled or redistributed.
 
-## Field Guide 0.3 and The Underground Press (reported by the CARDCADE recovery)
+## Field Guide 0.3 and The Underground Press (from the CARDCADE recovery)
 
-The CARDCADE recovery found 20 font and style combinations. Licences below are as reported; the licence files themselves have **not** been read yet and should be confirmed when the Field Guide documentation is integrated.
+The recovery found 12 families in 20 family and style combinations. The full table, with a licence reference for each family, is [`field-guide-0.3/FONTS.md`](field-guide-0.3/FONTS.md); per-area counts are in [`field-guide-0.3/design_system/fonts_used.json`](field-guide-0.3/design_system/fonts_used.json). The OFL licence files were not read during the recovery or in this review, so confirm each one before bundling.
 
 | Font | Used in | Licence as reported | Status |
 |---|---|---|---|

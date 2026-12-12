@@ -1,0 +1,3 @@
+# Field Guide 0.3 recovery package: keep the delivered bytes (CRLF and BOM files) so the manifest checksums stay valid.
+field-guide-0.3/** -text whitespace=cr-at-eol,-blank-at-eof
+FIELD_GUIDE_0_3_SHA256SUMS.txt -text whitespace=cr-at-eol

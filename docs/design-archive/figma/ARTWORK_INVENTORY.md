@@ -31,13 +31,20 @@ No embedded images. The portrait position is a labelled placeholder (`1:18`).
 
 ## Field Guide 0.3 and The Underground Press
 
-24 embedded images (12 Field Guide, 12 Underground Press), recovered and preserved on CARDCADE in `C:\projects\tmt-figma-archive\2026-12\field-guide-0.3-recovery\`. Their checksums are part of that archive's `SHA256SUMS.txt` and will be added here with the Field Guide documentation in `field-guide-0.3/` (pending integration).
+24 embedded images (12 Field Guide, 12 Underground Press), recovered and preserved on CARDCADE in `C:\projects\tmt-figma-archive\2026-12\field-guide-0.3-recovery\`. All 24, with SHA-1, SHA-256, size and every use, are in [`field-guide-0.3/images/image_index.csv`](field-guide-0.3/images/image_index.csv).
+
+Field Guide images, compared with the HQ file:
+
+- **10 portraits** are byte-identical to the ten HQ avatars above (and so to PR #449's `originals_1024/`). The hidden 02 art pass reuses four of them as stickers (Leonardo, Raphael, Donatello, Michelangelo).
+- **2 cover-montage portraits exist only in the `.fig`:** April O'Neil (SHA-1 `20b3c8656f4bc2e44d2f79b345654ade14cb3575`, SHA-256 `f28c1e0b0ad5d4f15285a393176377a5f44d22f5269fd786a3a901d0a4066555`, 2,031,948 bytes) and Casey Jones (SHA-1 `eb4faedcfafb53058998feae867cbbf060d8c4f5`, SHA-256 `ec756e2f6a87134380ae14d8e7a3867afa7ee3a8020eb1ea09a2fbaf59917a2c`, 2,189,996 bytes), both 1024 × 1024. Neither is on `main` or the #449 branch.
+
+The 12 Underground Press images (one golden image, ten UP-012A page proofs, one contact sheet) are archive material only.
 
 ## Artwork that exists only outside `main`
 
 1. **Ten 1024 × 1024 portraits:** in the HQ `.fig` and on unmerged draft PR #449 only.
 2. **92 × 106 Leonardo Field Guide art:** in the HQ `.fig` only.
-3. **Field Guide and Underground Press images:** in the Field Guide `.fig` and the CARDCADE recovery archive only.
+3. **Field Guide cover-montage portraits (2) and Underground Press images (12):** in the Field Guide `.fig` and the CARDCADE recovery archive only.
 4. **Vector decoration:** the v0.3 "Mutagen signal / decorative" group (`13:970`), the v0.4 halftone dot groups, brush strokes and other vector shapes are stored only as raw Figma geometry inside the `.fig` files. No SVG exports exist.
 
 Artwork rights are unresolved (Issue #450). Nothing in this inventory clears any image for distribution.
