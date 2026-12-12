@@ -1,6 +1,6 @@
 # DECKDAEMON v0.3 versus v0.4: review package
 
-Prepared 2026-12-12 for HQ review. This package records what exists; it does not accept v0.4. Under the archival directive, v0.4 is not treated as accepted merely because parts of it are already implemented.
+Prepared 2026-12-12 for HQ review; status corrected after HQ's review of PR #452. The v0.4 **visual design is accepted as an engineering reference** (HQ, Issue #447, 2026-12-01). v0.4 engineering work is authorized only through separately scoped implementation directives, and complete v0.4 implementation, packaging and release are **not approved**. Partial code on draft PR #449 does not change that. Authoritative record: [`STATUS_REGISTER.md`](STATUS_REGISTER.md).
 
 ## 1. Implementation baseline
 
@@ -13,14 +13,14 @@ Prepared 2026-12-12 for HQ review. This package records what exists; it does not
 | v0.3 design-to-code map | `docs/DECKDAEMON_0_3_GUI_SOURCE_MAP.md` (Figma nodes `8:89`, `8:98`, `8:114`, `8:115`/`8:116`, `8:150` → `gui.py`) |
 | Earlier PRs | #438 Gate B viewer (merged 2026-11-27, head `08d28ee3`); #443 closed unmerged v0.3 draft (`feature/deckdaemon-v03-figma-windows-gui`, head `4dfa91d4`) |
 | v0.4 work in progress | Draft PR #449 "DECKDAEMON v0.4: bounded scrollable roster (Issue #448)", branch `agent/deckdaemon-v04-roster-448`, head `8da97544c430dc1981e37c05259eee0f86a88759` (2026-12-01). Not merged; preserved untouched by this archive. |
-| v0.4 issues | #447 design review gate; #448 bounded layout directive; #450 portrait resolution and rights gate |
-| v0.4 design acceptance | #447 comment of 2026-12-01: v0.4 visual design accepted *as a reference for engineering*; no source change, merge or release authorized |
+| v0.4 issues | #447 design review gate (visual design accepted 2026-12-01); #448 bounded layout directive; #450 portrait resolution and rights gate |
+| v0.4 status | Visual design ACCEPTED as engineering reference (#447 comment, 2026-12-01). Engineering work only through separately scoped directives. PR #449 draft, unmerged, not independently Windows-validated. Complete implementation, packaging and release NOT APPROVED. |
 
 ## 2. Side-by-side renders
 
 All renders are 1x PNG screenshots taken through the Figma connection.
 
-| Size | v0.3 (accepted) | v0.4 (review candidate) |
+| Size | v0.3 (accepted, implemented) | v0.4 (visual design accepted as engineering reference) |
 |---|---|---|
 | Full 1440 × 987 | ![v0.3 full](renders/deckdaemon-v0.3-full-1440x987.png) `8:89` | ![v0.4 full](renders/deckdaemon-v0.4-full-1440x987.png) `37:191` |
 | Standard 1320 × 820 | no v0.3 frame (the app's default window is 1320 × 820) | ![v0.4 standard](renders/deckdaemon-v0.4-standard-1320x820.png) `37:864` |
@@ -47,7 +47,7 @@ Taken from the v0.4 spec (`specs/DECKDAEMON_V0_4_HANDOFF.md`), with the problem 
 
 ## 4. v0.4 implementation matrix
 
-"Main" is `ee9bafed` (v0.3). "#449" is branch `agent/deckdaemon-v04-roster-448` at `8da97544`. States: **Implemented** (in accepted code), **Partial** (some of it in code, not accepted), **Design-only** (in Figma, no code), **Spec-only** (in words, not drawn).
+"Main" is `ee9bafed` (v0.3). "#449" is branch `agent/deckdaemon-v04-roster-448` at `8da97544`. States: **Implemented** (in accepted code), **Partial** (some of it in code; that code is not merged or approved), **Design-only** (in Figma, no code), **Spec-only** (in words, not drawn).
 
 | v0.4 item | Main (v0.3) | Draft #449 | State |
 |---|---|---|---|
@@ -70,13 +70,13 @@ Taken from the v0.4 spec (`specs/DECKDAEMON_V0_4_HANDOFF.md`), with the problem 
 
 ## 5. Discrepancies found
 
-1. **Acceptance wording.** The Figma spec still says "not approved for implementation", while #447 accepted the visual design as an engineering reference on 2026-12-01. HQ should decide which wording is authoritative and update one of them.
+1. **Acceptance wording (resolved).** The Figma spec still says "DESIGN REVIEW CANDIDATE — not approved for implementation". HQ ruled on 2026-12-12 that the #447 comment of 2026-12-01 is authoritative: the visual design is accepted as an engineering reference. The original Figma line is kept verbatim in the transcription; the corrected status is in `STATUS_REGISTER.md`.
 2. **v0.3 compact height.** The v0.3 Figma compact frame is 1100 × 749; the Windows tests and v0.4 use 1100 × 720.
 3. **Stale status bar label.** The v0.3 full frame's status bar text node `8:149` still reads "DESIGN v0.1 • 1440 × 90…".
 4. **Fonts.** Figma uses Inter and Roboto Mono; the app on `main` and on #449 uses Segoe UI and Consolas.
 5. **Minimum window.** The app's minimum of 980 × 650 is below v0.4's 1000-DIP drawer threshold, but no drawer exists in code.
 6. **Portrait resolution.** Figma's avatar fills are 32 × 32 and the Leonardo dossier fill is 92 × 106; the 1024-px originals exist only on the #449 branch.
-7. **Repository name typo.** The GUI Strategy Board (`1:45`) says `eggggggman/tmt`; the v0.4 spec and the real repository are `egggggman/tmt`.
+7. **Repository name typo.** The GUI Strategy Board (`1:45`) says `eggggggman/tmt`. The real repository is `egggggman/tmt`. HQ's #447 comment also reported a typo in the written handoff; the spec text read on 2026-12-12 already shows `egggggman/tmt`.
 8. **Drawer not drawn.** The narrow-window drawer is described in the spec but has no Figma frame.
 
 ## 6. Open design questions for HQ
@@ -87,7 +87,7 @@ Taken from the v0.4 spec (`specs/DECKDAEMON_V0_4_HANDOFF.md`), with the problem 
 4. Does the drawer need a drawn design before implementation, or is the written spec enough?
 5. Can "VERIFIED — ONLY IF ESTABLISHED" ever appear with the current trust model, or should it be left out of the build?
 6. Which portraits are cleared for use, and at what resolution (#450)?
-7. Should the Figma spec status line be updated to match #447 before the subscription ends?
+7. Optional: update the Figma spec status line to match #447 before the subscription ends. Not required, because `STATUS_REGISTER.md` now records the decision.
 
 ## 7. Not covered here
 

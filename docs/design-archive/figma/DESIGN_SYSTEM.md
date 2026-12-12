@@ -2,7 +2,7 @@
 
 Captured 2026-12-12 through the read-only Figma connection. Machine-readable values are in [`design_tokens.json`](design_tokens.json). Node IDs refer to "GUI Design HQ & Roadmap" (`qToGMEZKe2X74Yu6ba0eJ7`) unless stated.
 
-**Status.** Colour and radius tokens are accepted (they shipped in v0.3 on `main` and match the code exactly). Everything marked *v0.4* is a review candidate and is not accepted for implementation.
+**Status.** Colour and radius tokens are accepted (they shipped in v0.3 on `main` and match the code exactly). Everything marked *v0.4* is an accepted visual design reference (HQ, Issue #447, 2026-12-01). Implementing it is authorized only through separately scoped directives, and complete v0.4 implementation, packaging and release are not approved. See [`STATUS_REGISTER.md`](STATUS_REGISTER.md).
 
 ## 1. Colour tokens
 

@@ -3,7 +3,13 @@
 > **Archive header (added 2026-12-12, not part of the Figma text).**
 > Source: Figma file "GUI Design HQ & Roadmap" (`qToGMEZKe2X74Yu6ba0eJ7`), spec block node `37:5548`, "DECKDAEMON v0.4 — Review & developer handoff". Read through the Figma connection as written text and copied below without edits.
 >
-> **Acceptance status at capture time.** The spec's own status line still says "not approved for implementation". On 2026-12-01 a comment on Issue #447 accepted the v0.4 *visual design* as a reference for engineering, with no source change, merge or release authorized. Implementation is **not** accepted: PR #449 is a draft and its Windows tests were not run. Treat this document as the design reference under review, not as an accepted implementation spec. See `../V0_3_VS_V0_4_REVIEW.md`.
+> **Current status (editorial; supersedes the status line in the transcription below).** See [`../STATUS_REGISTER.md`](../STATUS_REGISTER.md).
+> - v0.4 visual design: **ACCEPTED as engineering reference** (HQ, Issue #447, 2026-12-01).
+> - v0.4 engineering work: authorized only through separately scoped implementation directives.
+> - PR #449 bounded roster implementation: DRAFT, unmerged, not independently Windows-validated.
+> - Complete v0.4 implementation, packaging and release: **NOT APPROVED**.
+>
+> The line "Status: DESIGN REVIEW CANDIDATE — not approved for implementation." below is the original Figma text, written before the 2026-12-01 decision. It is kept verbatim as a historical transcription.
 
 ---
 

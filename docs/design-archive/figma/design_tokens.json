@@ -1,6 +1,6 @@
 {
   "$schema_note": "W3C Design Tokens Community Group format ($value/$type). Captured 2026-12-12 from Figma variables in GUI Design HQ & Roadmap (qToGMEZKe2X74Yu6ba0eJ7) via the Figma connection, and cross-checked against src/deckdaemon_viewer/gui.py on main (ee9bafed).",
-  "$status": "Colour and radius tokens: accepted with v0.3 (identical in Figma and code). Typography, spacing and layout groups: v0.4 review candidate, not accepted for implementation.",
+  "$status": "Colour and radius tokens: accepted with v0.3 (identical in Figma and code). Typography, spacing and layout groups: v0.4 visual design accepted as engineering reference (HQ, Issue #447, 2026-12-01); implementation authorized only through separately scoped directives; complete v0.4 implementation, packaging and release not approved. See STATUS_REGISTER.md.",
   "color": {
     "surface": {
       "window": {"$type": "color", "$value": "#0b151a", "$extensions": {"figma": "surface/window", "code": "_INK"}},

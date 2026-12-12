@@ -9,7 +9,7 @@ Relationships: there is no separate "Cardcade GUI" Figma file. The repo's "Cardc
 - Link: https://www.figma.com/design/qToGMEZKe2X74Yu6ba0eJ7
 - File key: `qToGMEZKe2X74Yu6ba0eJ7`
 - Products: DECKDAEMON / Cardcade GUI, GUI strategy (Sewer Board, Cardcade Viewer roadmap only)
-- Status: Primary DECKDAEMON design home; v0.3 accepted and implemented; v0.4 review candidate
+- Status: Primary DECKDAEMON design home; v0.3 accepted and implemented; v0.4 visual design accepted as engineering reference (HQ, Issue #447, 2026-12-01), implementation only through separately scoped directives, full implementation and release not approved (see STATUS_REGISTER.md)
 
 ### Page `0:1` Page 1
 

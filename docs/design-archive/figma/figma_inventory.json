@@ -12,7 +12,7 @@
         "DECKDAEMON / Cardcade GUI",
         "GUI strategy (Sewer Board, Cardcade Viewer roadmap only)"
       ],
-      "status": "Primary DECKDAEMON design home; v0.3 accepted and implemented; v0.4 review candidate",
+      "status": "Primary DECKDAEMON design home; v0.3 accepted and implemented; v0.4 visual design accepted as engineering reference (HQ, Issue #447, 2026-12-01), implementation only through separately scoped directives, full implementation and release not approved (see STATUS_REGISTER.md)",
       "pages": [
         {
           "id": "0:1",

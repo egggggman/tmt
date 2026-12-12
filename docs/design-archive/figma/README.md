@@ -4,12 +4,17 @@
 
 **Scope.** Documentation, design specifications, portable renders and archival records only. Nothing here changes the production application, the Cardcade engine, deck lists, Baseline 005 or simulation behaviour. Nothing in Figma was edited. The v0.4 implementation branch (`agent/deckdaemon-v04-roster-448`, draft PR #449) was left untouched.
 
-## Acceptance status at capture
+## Acceptance status
+
+The authoritative record is [`STATUS_REGISTER.md`](STATUS_REGISTER.md). Original Figma wording in `specs/` is kept as written, even where the register supersedes it.
 
 | Design | Status |
 |---|---|
 | DECKDAEMON v0.3 | **Accepted and implemented** on `main` (`ee9bafed8f0e665713b0486278220a25eb91e523`, PR #444, 2026-11-28) |
-| DECKDAEMON v0.4 | **Review candidate.** Visual design accepted as an engineering reference in Issue #447 (2026-12-01); implementation not accepted. Partly built on draft PR #449, not Windows-validated. This archive does not treat v0.4 as accepted. |
+| DECKDAEMON v0.4 visual design | **Accepted as engineering reference** (HQ, Issue #447, 2026-12-01) |
+| DECKDAEMON v0.4 engineering work | Authorized only through separately scoped implementation directives |
+| PR #449 bounded roster | Draft, unmerged, not independently Windows-validated |
+| Complete v0.4 implementation, packaging and release | **Not approved** |
 | DECKDAEMON v0.1 (both files) | Superseded |
 | New Player Field Guide 0.3 | Board complete in Figma; v0.4 art pass is a draft for two pages |
 | The Underground Press | Integration closed. Page names listed only; contents not opened or exported. |
@@ -19,6 +24,7 @@
 
 | Path | What it is | Format |
 |---|---|---|
+| [`STATUS_REGISTER.md`](STATUS_REGISTER.md) | Authoritative acceptance status for every design in this archive | Markdown |
 | [`FILE_AND_FRAME_INVENTORY.md`](FILE_AND_FRAME_INVENTORY.md) | Every Figma file, page, top-level frame and component with node IDs and sizes | Markdown |
 | [`figma_inventory.json`](figma_inventory.json) | The same inventory, machine-readable | JSON |
 | [`metadata/`](metadata/) | Full node trees (every layer: ID, type, name, position, size) for the three inspected pages | XML |
