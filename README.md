@@ -12,6 +12,17 @@ Theme, synergy, balance, character identity, mechanical coherence, and fun are f
 
 Mutants the Gathering is an independent, non-commercial fan project. It is not affiliated with, endorsed by, sponsored by, or presented as authorized by the owners of Teenage Mutant Ninja Turtles, Magic: The Gathering, Scryfall, or any other referenced third-party property.
 
+## Play the tabletop game
+
+[**Open the Cardcade Readiness Console**](https://cardcade.seagullotine.com/) — the public, browser-based companion for the physical Mutants the Gathering decks. No account or installation is required for players.
+
+- [Digital Field Guide 0.3](https://cardcade.seagullotine.com/#guide) — quick start, game rules, mechanics, and all ten core character profiles.
+- [Deck roster](https://cardcade.seagullotine.com/#roster) — inspect the frozen 60-card lists and two separately labeled challenger candidates.
+- [Table cheat sheet](https://cardcade.seagullotine.com/#guide-table) — use at the table or print.
+- [Game feedback](https://cardcade.seagullotine.com/#playtest) — report your physical game experience. Individual comments stay private.
+
+Read the [Cardcade Readiness Console player guide](docs/cardcade/READINESS_CONSOLE.md) for access, privacy, and how feedback reaches the project. Mr. Paperback continues the physical manuals and printed products.
+
 ## Start here
 
 If you are new to the project, read these in order:
